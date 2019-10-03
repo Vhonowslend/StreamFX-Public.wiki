@@ -1,4 +1,4 @@
-For Linux users who aren't developers such as me [amicalmant] here is how I built OBS Stream Effects on Linux Mint 19.2 (based on Ubuntu = Debian):
+For Linux users who aren't developers such as [me](https://github.com/amicalmant) here is how I built OBS Stream Effects on Linux Mint 19.2 (based on Ubuntu = Debian):
 
 ## Clone obs-studio
 
