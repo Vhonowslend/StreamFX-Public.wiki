@@ -24,11 +24,15 @@ Save the file and exit.
 Check the appropriate instruction for your distribution here:
 [https://obsproject.com/wiki/install-instructions#ubuntu-installation](https://obsproject.com/wiki/install-instructions#ubuntu-installation)
 
-#1# Install
+## Install
 
 Finally, install it like this:
 `sudo dpkg -i /home/caubry/obs-studio/build/obs-studio_20191003-git-1_amd64.deb`
 
 Start the software via your menu, add a source and check the filters for the OBS Stream Effects. That's it!
 
+## Remove
+
+If you need to uninstall:
+`sudo dpkr -r obs-studio`
 
