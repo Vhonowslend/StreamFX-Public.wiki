@@ -22,7 +22,7 @@ Save the file and exit.
 ## Build your package
 
 Check the appropriate instruction for your distribution here:
-[https://obsproject.com/wiki/install-instructions#ubuntu-installation](https://obsproject.com/wiki/install-instructions#ubuntu-installation)
+[https://obsproject.com/wiki/install-instructions#linux-build-directions](https://obsproject.com/wiki/install-instructions#linux-build-directions)
 
 ## Install
 
