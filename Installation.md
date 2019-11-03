@@ -15,7 +15,7 @@ OBS Stream Effects ships with an .exe installer that will automatically search f
 These archives have their content structure exactly identical to the one required by a Windows OBS Studio installation. Extract them to the place you installed OBS Studio to (usually C:\Program Files (x86)\obs-studio) and then launch OBS Studio. You should now find the new encoders available in Output Mode Advanced.
 
 # Building together with OBS Studio (All platforms)
-1. Follow the OBS Studio compiling guide for Windows.
+1. Follow the [OBS Studio compiling guide for the platform](https://obsproject.com/wiki/install-instructions).
 2. Clone obs-stream-effects to `<obs source code>/plugins/obs-stream-effects` (should have a CMakeLists.txt at `<obs source code>/plugin/obs-stream-effects/CMakeLists.txt`).
 3. Add `add_subdirectory(obs-stream-effects)` to `<obs source code>/plugins/CMakeLists.txt`.
 4. Build OBS Studio.
