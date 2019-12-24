@@ -8,6 +8,13 @@ To ensure that you will not run into problems, make sure to disable or remove th
 * Avira: Known to cause problems with .exe installs by randomly deleting files that were just installed.
 * Avast: See Avira.
 
+# Prerequisites
+The plugin requires various other things to be installed first:
+
+## Windows
+* OBS Studio 24.0.3 or newer
+* [Microsoft Visual C++ 2019 Redistributables for x86_64/x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) 
+
 # Using the Installer (Windows only)
 OBS Stream Effects ships with an .exe installer that will automatically search for an installed OBS Studio (not a portable OBS Studio) and will install the plugin correctly there. Launch OBS Studio and all the new sources, transitions and filters are now available to you.
 
