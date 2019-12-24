@@ -4,17 +4,26 @@ There are several ways to install the plugin, each one more difficult than the p
 To ensure that you will not run into problems, make sure to disable or remove the following software before attempting an install.
 
 ## Windows:
+* OBS Studio running in 32-bit: No longer supported since about mid to late 2019.
 * Norton Antivirus: Known to cause problems with .exe and .zip installs by randomly removing or replacing files.
 * Avira: Known to cause problems with .exe installs by randomly deleting files that were just installed.
 * Avast: See Avira.
 
-# Prerequisites
-The plugin requires various other things to be installed first:
+# Software Requirements:
+For the plugin to work correctly, the following software or packages must be installed on the system:
 
-## Windows
-* Windows 10 or Windows 7 with all updates
-* OBS Studio 24.0.3 or newer
-* [Microsoft Visual C++ 2019 Redistributables for x86_64/x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) 
+## Windows:
+* Windows 10 64-bit or Windows 7 64-bit (with all updates).
+* [Open Broadcaster Software Studio](https://obsproject.com/) Version 24.0.3 or newer.
+* [Microsoft Visual C++ 2019 Redistributables](https://aka.ms/vs/16/release/vc_redist.x64.exe) for x86_64/x64/64-bit.
+
+## Linux:
+* Any 64-bit Linux compatible OS.
+* [Open Broadcaster Software Studio](https://obsproject.com/) Version 24.0.3 or newer.
+* libstdc++ that is compatible with C++17 for your distribution of Linux.
+
+## Mac:
+* Keep dreaming or build it yourself.
 
 # Using the Installer (Windows only)
 OBS Stream Effects ships with an .exe installer that will automatically search for an installed OBS Studio (not a portable OBS Studio) and will install the plugin correctly there. Launch OBS Studio and all the new sources, transitions and filters are now available to you.
