@@ -12,6 +12,7 @@ To ensure that you will not run into problems, make sure to disable or remove th
 The plugin requires various other things to be installed first:
 
 ## Windows
+* Windows 10 or Windows 7 with all updates
 * OBS Studio 24.0.3 or newer
 * [Microsoft Visual C++ 2019 Redistributables for x86_64/x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) 
 
