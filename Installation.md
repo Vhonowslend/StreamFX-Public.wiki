@@ -26,14 +26,14 @@ For the plugin to work correctly, the following software or packages must be ins
 * Keep dreaming or build it yourself.
 
 # Using the Installer (Windows only)
-OBS Stream Effects ships with an .exe installer that will automatically search for an installed OBS Studio (not a portable OBS Studio) and will install the plugin correctly there. Launch OBS Studio and all the new sources, transitions and filters are now available to you.
+StreamFX (for OBS Studio) ships with an .exe installer that will automatically search for an installed OBS Studio (not a portable OBS Studio) and will install the plugin correctly there. Launch OBS Studio and all the new sources, transitions and filters are now available to you.
 
 # Using the Zip and 7Z Archives (Windows only)
 These archives have their content structure exactly identical to the one required by a Windows OBS Studio installation. Extract them to the place you installed OBS Studio to (usually C:\Program Files (x86)\obs-studio) and then launch OBS Studio. You should now find the new encoders available in Output Mode Advanced.
 
 # Building together with OBS Studio (All platforms)
 1. Follow the [OBS Studio compiling guide for the platform](https://obsproject.com/wiki/install-instructions).
-2. Clone obs-stream-effects to `<obs source code>/plugins/obs-stream-effects` (should have a CMakeLists.txt at `<obs source code>/plugin/obs-stream-effects/CMakeLists.txt`).
-3. Add `add_subdirectory(obs-stream-effects)` to `<obs source code>/plugins/CMakeLists.txt`.
+2. Clone StreamFX (for OBS Studio) to `<obs source code>/plugins/StreamFX` (should have a CMakeLists.txt at `<obs source code>/plugin/StreamFX/CMakeLists.txt`).
+3. Add `add_subdirectory(StreamFX)` to `<obs source code>/plugins/CMakeLists.txt`.
 4. Build OBS Studio.
 
