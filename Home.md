@@ -31,3 +31,8 @@ Tired of plain 2D? Why not go with 3D then! This filter allows you to transform 
 ### New Encoders
 #### FFmpeg Encoders
 Use any and all FFmpeg supported video and audio encoders right in standard OBS Studio! If you need more control over what is actually being encoded, and what settings are used for the encode, then this is the encoder for you. All FFmpeg options are exposed, and you can even specify overrides in the Custom Settings area which are applied as is. Don't restrict yourself to simple and often awful preset, go your own way and find what works for you.
+
+# Guides
+Using the plugin may be difficult, so here are some guides to get you started with things:
+
+* [Installing the Plugin](Installation)
