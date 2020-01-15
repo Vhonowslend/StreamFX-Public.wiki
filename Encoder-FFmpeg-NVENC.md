@@ -38,8 +38,43 @@ Enables insertion of I-Frames at scenecuts which improve compression efficiency 
 ### Adaptive B-Frames
 Enables insertion of B-Frames instead of P-Frames where B-Frames were detected to be more efficient. This can lead to massive improvement in compressed footage quality, but not all players can work well with this. Look Ahead must be set to at least 2 times the number of B-Frames for this to produce better quality, otherwise it might reduce quality or not do anything.
 
+### Buffer Size
+Specifies the buffer size used for bitrate constrained compression modes over the keyframe interval. It is best set to be (Keyframe Interval in Seconds * Bitrate Target), so with a Keyframe Interval of 2 seconds and a Bitrate Target of 6000 it should be set to 12000. In case you're streaming with very limited internet, you might achieve better results with a buffer size of exactly the Bitrate Target, at the cost of quality.
 
+## Bitrate Limits
+Specifies the Target, Minimum and Maximum bitrate in bitrate-constrained rate control modes.
 
+## Quality Limits
+Specifies the Target, Minimum and Maximum quality in quality-constrained rate control modes.
 
+## Quantization PArameters
+Specifies the Quanization Parameter for I-, P- and B-Frames. In VBR mode specifies the initial I-, P- and B-Frame Quantization Parameter instead.
 
+## Adaptive Quantization
+### Spatial Adaptive Quantization
+Enables Spatial Adaptive Quantization which works on the same frame and may improve compression at the cost of overall clarity.
 
+#### Spatial Adaptive Quantization Strength
+Controls how aggressive Spatial Adaptive Quantization is. Values closer to 1 are less aggressive while values closer to 15 are super aggressive. 
+
+### Temporal Adaptive Quantization
+Enables Temporal Adaptive Quantization which works over multiple frames and may improve clarity at the cost of some GPU usage. 
+
+## Other Options
+### Maximum B-Frames
+Specifies the maximum number of B-Frames to be used while encoding. B-Frames are P-Frames which can look at a frame that is in drawn after them but decoded earlier to improve compression. 
+
+**Note:** If Adaptive B-Frames is disabled this may specify the exact number of B-Frames and is not treated as an up-to value, which may drastically reduce quality instead.  
+**Note:** Only Turing NVENC and newer have support for B-Frames in H.265/HEVC, setting the value to anything but 0 on earlier hardware will make the encoder fail to start.
+
+### B-Frame Reference Mode
+Defines the way B-Frames are referenced. This option is partially broken and best left at 'Only (# of B-Frames)/2 will be used for references' as the other value doesn't work at all.
+
+### Zero Latency
+Removes reordering delay.
+
+### Weighted Prediction
+Enables weighted prediction for encoding, but can't be used together with B-Frames. Theorethically improves quality, but does so less than B-Frames do.
+
+### Non-reference P-Frames
+Allows for creation of P-Frames that can't or aren't referenced by any other frame in order to improve compression. May have a negative impact on performance and quality.
