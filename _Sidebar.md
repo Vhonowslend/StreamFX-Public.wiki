@@ -4,4 +4,4 @@
 * [Installation](Installation)
 
 ### Encoders
-* [FFmpeg NVENC](Encoder/FFmpeg/NVENC)
+* [FFmpeg NVENC](Encoder FFmpeg NVENC)
