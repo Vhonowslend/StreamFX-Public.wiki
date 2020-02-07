@@ -6,5 +6,5 @@
 ### Encoders
 * [FFmpeg NVENC](Encoder-FFmpeg-NVENC)
 
-### Community
+### Build
 * [Building for Linux](Building-OBS-Stream-Effects-for-Linux)
