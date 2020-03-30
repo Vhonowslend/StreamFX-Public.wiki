@@ -2,7 +2,7 @@
 
 ### Guides
 * [Installation](Installation)
-* [Building From Source](Building From Source)
+* [Building from Source](Building-From-Source)
 
 ### Encoders
 * [FFmpeg NVENC](Encoder-FFmpeg-NVENC)
