@@ -1,0 +1,40 @@
+StreamFX supports two modes of building. One is standalone, which has limited platform support, and the other is to build directly with OBS Studio, which has the best platform support. Pick the one that best fits what you need.
+
+# Building With OBS Studio
+Building with OBS Studio is the easier way to build StreamFX, but it is not compatible with Anti-Cheat solutions that require signed binaries. This is however the best way to contribute to StreamFX as you can directly test changes in the resulting build.
+
+1. [Prepare OBS Studio for building on your platform.](https://obsproject.com/wiki/install-instructions)
+2. Go to `<obs studio source>/plugins` in a `git` enabled shell (like git-bash on Windows).
+3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx` and wait for it to complete.
+4. Edit the `CMakeLists.txt` in the current directory and append `add_subdirectory(streamfx)`.
+5. Configure the OBS Studio project again with CMake.
+6. Build OBS Studio.
+7. Done.
+
+# Build As Standalone
+The Standalone build method is used to generate distributable packages and is generally inferior to the other build method. However it can be used in extreme cases, and debugging is technically possible but very limited as a lot of context information for OBS Studio will be missing. Remember to clear the build directory often and start the configuration process from scratch, especially when there is a libOBS upgrade.
+
+## Windows
+### Requirements
+* Git
+* CMake 3.12
+* Visual Studio 2019 (Any)
+* (Optional) For Packaging only: InnoSetup
+
+### Steps
+1. Open a `git` enabled shell (like git-bash).
+2. Clone StreamFX into a directory of your choice using `git clone 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
+3. Clone all submodules with `git submodules update --init --recursive`.
+4. Configure the project using CMake: `cmake -H. -B"build/flux" -G"Visual Studio 16 2019" -A"x64" -T"host=x64" -DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREIFX="build/distrib"`
+    * `-DOBS_DOWNLOAD=ON` allows the project configuration step to download the necessary libOBS binaries. This is only done once, which is why you either have to clear the cache or adjust the OBS_DOWNLOAD_VERSION and OBS_DEPENDENCIES_VERSION manually.
+    * `-DCMAKE_PACKAGE_NAME=StreamFX` specifies the packaging name to use for zip, 7z and the installer.
+    * `-DCMAKE_PACKAGE_PREFIX="build/package"` specifies the location for generated archives.
+    * `-DCMAKE_INSTALL_PREFIX="build/install"` specifies the location for installable binaries. This should always be a unique directory if you intend to create installable packages, as everything in the directory will be in the package.
+5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target INSTALL`. If you did everything correctly, you should now have installable binaries in `build/install` and can continue with packaging.
+
+### Packaging
+There are three methods of packaging: 7Z archives, Zip archives and an automated installer. The first two can be directly created from within CMake, while the last one requires InnoSetup to be installed and must be manually compiled.
+
+* 7Z archive: `cmake --build "build/flux" --config RelWithDebInfo --target PACKAGE_7Z`
+* ZIP archive: `cmake --build "build/flux" --config RelWithDebInfo --target PACKAGE_ZIP`
+* Installer: Open `build/flux/installer.iss` and hit compile.
