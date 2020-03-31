@@ -25,5 +25,3 @@ Enables mipmapping which helps reduce the aliasing effect on scaled up and scale
 
 ## Screenshots & Media
 [![Thumbnail](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer.jpg) [![Thumbnail](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T16-16-50_obs64_VengefulVioletredFlee-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T16-16-50_obs64_VengefulVioletredFlee.jpg)
-
-![https://cdn.xaymar.com/private/2020-03-31/2020-03-31T01-51-17_obs64_SilverWholeBlackfly.png](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T01-51-17_obs64_SilverWholeBlackfly.png)
