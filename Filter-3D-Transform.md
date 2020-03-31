@@ -24,6 +24,6 @@ The shearing in 2D space, relative to its transformed coordinate system.
 Enables mipmapping which helps reduce the aliasing effect on scaled up and scaled down versions of the source, such as when the source is rotated. This can drastically help improve output quality, at a massive render time cost due to dynamically regenerating mip maps each frame. It should be used sparingly and only on important sources, such as chat.
 
 ## Screenshots & Media
-[![Thumbnail](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer.jpg)
+[![Thumbnail](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer.jpg) [![Thumbnail](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T16-16-50_obs64_VengefulVioletredFlee-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T16-16-50_obs64_VengefulVioletredFlee.jpg)
 
 ![https://cdn.xaymar.com/private/2020-03-31/2020-03-31T01-51-17_obs64_SilverWholeBlackfly.png](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T01-51-17_obs64_SilverWholeBlackfly.png)
