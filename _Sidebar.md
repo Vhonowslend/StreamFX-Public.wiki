@@ -1,9 +1,10 @@
 [Home](Home)
 
-### Guides
+## Guides
 * [Installation](Installation)
 * [Building from Source](Building-From-Source)
 
+## Additions
 ### Encoders
 * [FFmpeg NVENC](Encoder-FFmpeg-NVENC)
 
