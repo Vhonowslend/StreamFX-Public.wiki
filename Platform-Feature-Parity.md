@@ -25,80 +25,54 @@ StreamFX supports Windows, Linux and Mac out of the box, but may not have all fe
             <td>No</td>
         </tr>
         <tr>
-            <td rowspan=6>Filter: Blur</td>
-            <td>Filter</td>
-            <td rowspan=6 colspan=3>Yes</td>
-        </tr>
-        <tr>
-            <td>Box</td>
-        </tr>
-        <tr>
-            <td>Linear Box</td>
-        </tr>
-        <tr>
-            <td>Gaussian</td>
-        </tr>
-        <tr>
-            <td>Linear Gaussian</td>
-        </tr>
-        <tr>
-            <td>Dual Filtering</td>
-        </tr>
-        <tr>
-            <td>Filter: Color Grade</td>
-            <td>Filter</td>
+            <td colspan=2>Filter: Blur</td>
             <td colspan=3>Yes</td>
         </tr>
         <tr>
-            <td>Filter: Displacement Mapping</td>
-            <td>Filter</td>
+            <td colspan=2>Filter: Color Grade</td>
             <td colspan=3>Yes</td>
         </tr>
         <tr>
-            <td>Filter: Dynamic Mask</td>
-            <td>Filter</td>
+            <td colspan=2>Filter: Displacement Mapping</td>
             <td colspan=3>Yes</td>
         </tr>
         <tr>
-            <td>Filter: Nvidia Face Tracking</td>
-            <td>Filter</td>
+            <td colspan=2>Filter: Dynamic Mask</td>
+            <td colspan=3>Yes</td>
+        </tr>
+        <tr>
+            <td colspan=2>Filter: Nvidia Face Tracking</td>
             <td>Yes</td>
             <td colspan=2>Unsupported</td>
         </tr>
         <tr>
-            <td>Filter: Signed Distance Field Effects</td>
-            <td>Filter</td>
+            <td colspan=2>Filter: Signed Distance Field Effects</td>
             <td colspan=3>Yes</td>
         </tr>
         <tr>
-            <td>Filter: Shader</td>
-            <td>Filter</td>
+            <td colspan=2>Filter: Shader</td>
             <td colspan=3>Yes</td>
         </tr>
         <tr>
-            <td rowspan=2>Filter: 3D Transform</td>
-            <td>Filter</td>
+            <td colspan=2>Filter: 3D Transform</td>
             <td colspan=3>Yes</td>
         </tr>
         <tr>
-            <td>Mipmapping</td>
+            <td colspan=2>Source: Mirror</td>
+            <td colspan=3>Yes</td>
+        </tr>
+        <tr>
+            <td colspan=2>Source: Shader</td>
+            <td colspan=3>Yes</td>
+        </tr>
+        <tr>
+            <td colspan=2>Transition: Shader</td>
+            <td colspan=3>Yes</td>
+        </tr>
+        <tr>
+            <td colspan=2>Mipmapping</td>
             <td>Yes</td>
             <td colspan=2>No</td>
-        </tr>
-        <tr>
-            <td>Source: Mirror</td>
-            <td>Source</td>
-            <td colspan=3>Yes</td>
-        </tr>
-        <tr>
-            <td>Source: Shader</td>
-            <td>Source</td>
-            <td colspan=3>Yes</td>
-        </tr>
-        <tr>
-            <td>Transition: Shader</td>
-            <td>Transition</td>
-            <td colspan=3>Yes</td>
         </tr>
     </tbody>
 </table>
