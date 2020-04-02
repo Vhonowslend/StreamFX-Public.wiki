@@ -1,6 +1,7 @@
 ## [Home](Home)
 * [Installation](Installation)
 * [Building from Source](Building-From-Source)
+* [Platform Feature Parity](Platform-Feature-Parity)
 
 ## Features
 ### Encoders
