@@ -25,16 +25,6 @@ StreamFX supports Windows, Linux and Mac out of the box, but may not have all fe
             <td>No</td>
         </tr>
         <tr>
-            <td>prores_aw</td>
-            <td colspan=2 rowspan=3>Yes</td>
-        </tr>
-        <tr>
-            <td>nvenc_h264</td>
-        </tr>
-        <tr>
-            <td>nvenc_hevc</td>
-        </tr>
-        <tr>
             <td rowspan=6>Filter: Blur</td>
             <td>Filter</td>
             <td rowspan=6 colspan=3>Yes</td>
