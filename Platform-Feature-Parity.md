@@ -15,7 +15,8 @@ StreamFX supports Windows, Linux and Mac out of the box, but may not have all fe
         <tr>
             <td rowspan=5>FFmpeg Encoders</td>
             <td>Encoder</td>
-            <td colspan=2>Yes</td>
+            <td colspan=1>Yes</td>
+            <td colspan=1>No</td>
             <td rowspan=5>Unknown</td>
         </tr>
         <tr>
