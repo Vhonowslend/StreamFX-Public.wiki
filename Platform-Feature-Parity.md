@@ -12,16 +12,10 @@ StreamFX supports Windows, Linux and Mac out of the box, but may not have all fe
     </thead>
     <tbody>
         <tr>
-            <td rowspan=2>FFmpeg Encoders</td>
-            <td>Encoder</td>
-            <td colspan=1>Yes</td>
-            <td colspan=1>No</td>
-            <td rowspan=2>Unknown</td>
-        </tr>
-        <tr>
-            <td>Hardware Acceleration</td>
+            <td colspan=2>FFmpeg Encoders</td>
             <td>Yes</td>
-            <td>No</td>
+            <td>[No](https://github.com/Xaymar/obs-StreamFX/issues/123)</td>
+            <td>Unknown</td>
         </tr>
         <tr>
             <td colspan=2>Filter: Blur</td>
