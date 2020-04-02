@@ -4,8 +4,7 @@ StreamFX supports Windows, Linux and Mac out of the box, but may not have all fe
 <table>
     <thead>
         <tr>
-            <th>Feature</th>
-            <th>Part</th>
+            <th colspan=2>Feature</th>
             <th>Windows</th>
             <th>Linux</th>
             <th>Mac</th>
