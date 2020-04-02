@@ -14,8 +14,7 @@ StreamFX supports Windows, Linux and Mac out of the box, but may not have all fe
         <tr>
             <td colspan=2>FFmpeg Encoders</td>
             <td>Yes</td>
-            <td><a href="https://github.com/Xaymar/obs-StreamFX/issues/123">No</a></td>
-            <td>Unknown</td>
+            <td colspan=2><a href="https://github.com/Xaymar/obs-StreamFX/issues/123">No</a></td>
         </tr>
         <tr>
             <td colspan=2>Filter: Blur</td>
