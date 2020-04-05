@@ -4,7 +4,9 @@ StreamFX supports two modes of building. One is standalone, which has limited pl
 Building with OBS Studio is the easier way to build StreamFX, but it is not compatible with Anti-Cheat solutions that require signed binaries. This is however the best way to contribute to StreamFX as you can directly test changes in the resulting build.
 
 1. [Prepare OBS Studio for building on your platform.](https://obsproject.com/wiki/install-instructions)
-2. Go to `<obs studio source>/plugins` in a `git` enabled shell (like git-bash on Windows).
+2. Choose if you want the UI additions or not:
+    * Without UI: Go to `<obs studio source>/plugins` in a `git` enabled shell (like git-bash on Windows).
+    * With UI: Go to `<obs studio source>/UI/frontend-plugins` in a `git` enabled shell (like git-bash on Windows).
 3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx` and wait for it to complete.
 4. Edit the `CMakeLists.txt` in the current directory and append `add_subdirectory(streamfx)`.
 5. Configure the OBS Studio project again with CMake.
