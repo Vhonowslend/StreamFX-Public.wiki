@@ -6,10 +6,10 @@ The plugin supports both portable and static installed versions of OBS Studio, t
 * OBS Studio 64-Bit version 25.0 or newer.
 * [Microsoft Visual C++ 2019 Redistributables](https://aka.ms/vs/16/release/vc_redist.x64.exe) for x86_64/x64/64-bit.
 
-## Ubuntu
-* Ubuntu 18.04, 19.10 or newer.
+## Debian-based Linux
 * OBS Studio 64-Bit version 25.0 or newer.
 * All dependencies that OBS Studio requires (ffmpeg, x11, ...).
+* Tested distros: Ubuntu 18.04, Ubuntu 19.10.
 
 # Conflicting Software
 To ensure that you will not run into problems, make sure to disable or remove the following software before attempting an install:
@@ -31,7 +31,7 @@ Depending on if you already had an older plugin installed, the next screen is ei
 The archives allow you to manually install the plugin to a static or portable OBS Studio installation, which are relatively common. Download either .7z or .zip archive and open it in your favorite software. The location to where the files should be extracted to is different for each operating system:
 
 * Windows: `<obs studio directory>/` (usually `C:\Program Files\OBS Studio\`)
-* Ubuntu: `<home>/.config/obs-studio/` (`~/.config/obs-studio/`)
+* Debian-based Linux: `<home>/.config/obs-studio/` (`~/.config/obs-studio/`)
 
 If you've done things correctly, the next launch of OBS Studio should now have StreamFX installed.
 
