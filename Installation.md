@@ -27,7 +27,7 @@ The installer should now request for Administrator rights, which is necessary to
 
 Depending on if you already had an older plugin installed, the next screen is either a directory selection, or just the screen to start the install. On the directory selection screen you can adjust where the plugin is installed to, but by default it should automatically find where you've installed OBS Studio to, so just click Next. Finally click install, and the plugin should be installed.
 
-## Archives (Windows, Ubuntu)
+## Archives (Windows, Linux)
 The archives allow you to manually install the plugin to a static or portable OBS Studio installation, which are relatively common. Download either .7z or .zip archive and open it in your favorite software. The location to where the files should be extracted to is different for each operating system:
 
 * Windows: `<obs studio directory>/` (usually `C:\Program Files\OBS Studio\`)
