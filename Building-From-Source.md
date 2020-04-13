@@ -48,13 +48,13 @@ There are three methods of packaging: 7Z archives, Zip archives and an automated
 
 ### Steps
 1. Open a Terminal/Shell.
-2. `sudo apt install build-essentials checkinstall cmake git pkg-config libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libqt5x11extras5-dev libswresample-dev libswscale-dev libqt5svg5-dev ninja-build`
+2. `sudo apt install build-essential checkinstall cmake git pkg-config libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libqt5x11extras5-dev libswresample-dev libswscale-dev libqt5svg5-dev ninja-build`
 3. Depending on which Debian-based distro you are using:
     * Ubuntu 18.04: `sudo apt install gcc-8 g++-8`
     * Ubuntu 19.10: `sudo apt install gcc-9 g++-9`
 3. Clone StreamFX into a directory of your choice using `git clone --recursive 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
 4. Configure the project using CMake: `cmake -H. -B"build/flux" -G"Ninja" 
--DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREIFX="build/distrib"`
+-DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib"`
 5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target INSTALL`. If you did everything correctly, you should now have installable binaries in `build/install` and can continue with packaging.
 
 ### Packaging
