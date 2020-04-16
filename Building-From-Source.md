@@ -55,7 +55,7 @@ There are three methods of packaging: 7Z archives, Zip archives and an automated
 3. Clone StreamFX into a directory of your choice using `git clone --recursive 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
 4. Configure the project using CMake: `cmake -H. -B"build/flux" -G"Ninja" 
 -DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib"`
-5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target install`. If you did everything correctly, you should now have installable binaries in `build/install` and can continue with packaging.
+5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target install`. If you did everything correctly, you should now have installable binaries in `build/distrib` and can continue with packaging.
 
 ### Packaging
 There are two methods of packaging: 7Z archives and Zip archives.
@@ -67,4 +67,4 @@ There are two methods of packaging: 7Z archives and Zip archives.
     * `-DOBS_DOWNLOAD=ON` allows the project configuration step to download the necessary libOBS binaries. This is only done once, which is why you either have to clear the cache or adjust the OBS_DOWNLOAD_VERSION and OBS_DEPENDENCIES_VERSION manually.
     * `-DCMAKE_PACKAGE_NAME=StreamFX` specifies the packaging name to use for zip, 7z and the installer.
     * `-DCMAKE_PACKAGE_PREFIX="build/package"` specifies the location for generated archives.
-    * `-DCMAKE_INSTALL_PREFIX="build/install"` specifies the location for installable binaries. This should always be a unique directory if you intend to create installable packages, as everything in the directory will be in the package.
+    * `-DCMAKE_INSTALL_PREFIX="build/distrib"` specifies the location for installable binaries. This should always be a unique directory if you intend to create installable packages, as everything in the directory will be in the package.
