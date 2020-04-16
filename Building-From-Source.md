@@ -53,8 +53,13 @@ There are three methods of packaging: 7Z archives, Zip archives and an automated
     * Ubuntu 18.04: `sudo apt install gcc-8 g++-8`
     * Ubuntu 19.10: `sudo apt install gcc-9 g++-9`
 3. Clone StreamFX into a directory of your choice using `git clone --recursive 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
-4. Configure the project using CMake: `cmake -H. -B"build/flux" -G"Ninja" 
--DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib"`
+4. Configure the project using CMake, depending which distro you are using:
+    * Ubuntu 18.04:
+ `cmake -H. -B"build/flux" -G"Ninja" 
+-DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib" -DCMAKE_CXX_COMPILER=g++-8 -DCMAKE_C_COMPILER=gcc-8`
+    * Ubuntu 19.10:
+ `cmake -H. -B"build/flux" -G"Ninja" 
+-DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib" -DCMAKE_CXX_COMPILER=g++-9 -DCMAKE_C_COMPILER=gcc-9`
 5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target install`. If you did everything correctly, you should now have installable binaries in `build/distrib` and can continue with packaging.
 
 ### Packaging
