@@ -55,7 +55,7 @@ There are three methods of packaging: 7Z archives, Zip archives and an automated
 3. Clone StreamFX into a directory of your choice using `git clone --recursive 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
 4. Configure the project using CMake: `cmake -H. -B"build/flux" -G"Ninja" 
 -DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib"`
-5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target INSTALL`. If you did everything correctly, you should now have installable binaries in `build/install` and can continue with packaging.
+5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target install`. If you did everything correctly, you should now have installable binaries in `build/install` and can continue with packaging.
 
 ### Packaging
 There are two methods of packaging: 7Z archives and Zip archives.
