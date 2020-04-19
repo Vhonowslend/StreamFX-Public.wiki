@@ -26,7 +26,7 @@ The Standalone build method is used to generate distributable packages and is ge
 ### Steps
 1. Open a `git` enabled shell (like git-bash).
 2. Clone StreamFX into a directory of your choice using `git clone 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
-3. Clone all submodules with `git submodules update --init --recursive`.
+3. Clone all submodules with `git submodule update --init --recursive`.
 4. Configure the project using CMake: `cmake -H. -B"build/flux" -G"Visual Studio 16 2019" -A"x64" -T"host=x64" -DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREIFX="build/distrib"`
 5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target INSTALL`. If you did everything correctly, you should now have installable binaries in `build/install` and can continue with packaging.
 
