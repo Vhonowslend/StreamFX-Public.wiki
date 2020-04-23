@@ -5,11 +5,79 @@ Shaders allow for quick iteration and enable some effects that were previously i
 
 ## Options
 
-## Parameters
+## Syntax
+The `[]` denote optional things, while the `()` denote required things. They are only used to illustrate the structure itself, and must be removed.
+
+### Generic Parameters
+```
+uniform (type) (name)<
+  // 'true' to allow Users to see this parameters, 'false' to hide it. Enables invisible parameters which do special things with scripts.
+  [bool visible = true;]
+  // 'true' to completely disallow modification from outside. Useful for predefined parameters and values that are spread from other parameters.
+  [bool automatic = false;]
+  // Name used in the UI.
+  [string name = "Name";]
+  // Description used in the UI.
+  [string description = "Description";]
+  // DANGEROUS: Override the detected type with a specific one. Do not use unless you absolutely need it.
+  [string type = "typename";]
+  // DANGEROUS: Override the detected size with a specified one. Do not use unless you absolutely need it.
+  [int size = 1;]
+>[ = (value)];
+```
+
+### Value Parameters
+```
+uniform (type) (name)<
+  // ... continued from Generic Parameters
+  // Changes the field type to a different one.
+  [string field_type = "input";]       // Default. The classic scroller widget.
+  [string field_type = "slider";]      // Cool horizontal Slider
+  [string field_type = "enumeration";] // Reserved
+  [string field_type = "enum";]        // Reserved
+  // Suffix for the values.
+  [string suffix = " my awesome suffix";]
+  // Minimum value that can be set.
+  [(type) minimum = {...};] // Defaults to the smallest possible number.
+  // Maximum value that can be set.
+  [(type) maximum = {...};] // Defaults to the largest possible number.
+  // The step of the value.
+  [(type) step = {...};] // Defaults to 1.
+  // The scale of the value, which is applied to everything. Can be used to greatly increase the precision of an property.
+  [(type) scale = {...};] // Defaults to 1.
+>[ = (value)];
+```
+
+## Predefined Parameters
+### float4x4 ViewProj
+Camera Projection Matrix, must be used in the Vertex Shader. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
+### float4 Time
+The current time since the creation of the shader, in seconds. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
+* x: Time in seconds since the source was created.
+* y: Time in the current second.
+* z: Total seconds passed since the source was created.
+* w: Reserved
+
 ### float4 ViewSize
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
 * x: Width
 * y: Height
 * z: 1. / Width
 * w: 1. / Height
+
+### texture2d InputA
+Available only to Filters and Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be filtered or transitioned from. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
+### texture2d InputB
+Available only to Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be transitioned to. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
+### float TransitionTime
+Value from 0 to 1 that describes the current expected progress of the transition. The transition must have completed by the time this value reaches 1 or the transition is cut off.
+
+### int2 TransitionSize
+Size of the Transition in pixels. Usually the same as `ViewSize.xy`, which should be preferred.
 
 ## Screenshots & Media
