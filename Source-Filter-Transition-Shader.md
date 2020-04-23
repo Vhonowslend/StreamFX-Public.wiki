@@ -27,6 +27,8 @@ uniform (type) (name)<
 ```
 
 ### Value Parameters
+A value parameter is one of the following types: float, float#, float[], int, int#, int[], bool, float#x#.
+
 ```
 uniform (type) (name)<
   // ... continued from Generic Parameters
