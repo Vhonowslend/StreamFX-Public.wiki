@@ -1,1 +1,15 @@
-To be filled.
+# Shader Source/Filter/Transition
+StreamFX ships with three different ways to use custom shaders in OBS Studio: Source Shader, Filter Shader and Transition Shader. Each has slightly different usage, but can mostly work with almost the same shader and allows you to easily use your own or someone elses shaders in OBS Studio.
+
+Shaders allow for quick iteration and enable some effects that were previously impossible.
+
+## Options
+
+## Parameters
+### float4 ViewSize
+* x: Width
+* y: Height
+* z: 1. / Width
+* w: 1. / Height
+
+## Screenshots & Media
