@@ -27,7 +27,7 @@ uniform (type) (name)<
 ```
 
 ### Value Parameters
-A value parameter is one of the following types: float, float#, float[], int, int#, int[], bool, float#x#.
+A value parameter is one of the following types: float, float#, float[], float#x#, int, int#, int[], int#x#, uint, uint#, uint[], uint#x#, bool, bool#, bool[], bool#x#. Some types may require type and size overrides in order to be detected correctly.
 
 ```
 uniform (type) (name)<
