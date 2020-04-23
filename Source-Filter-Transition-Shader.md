@@ -20,7 +20,12 @@ uniform (type) (name)<
   // Description used in the UI.
   [string description = "Description";]
   // DANGEROUS: Override the detected type with a specific one. Do not use unless you absolutely need it.
-  [string type = "typename";]
+  [string type = "bool";] // Turn this into a boolean.
+  [string type = "float";] // Turn this into a float.
+  [string type = "int";] // Turn this into an integer.
+  [string type = "string";] // Turn this into a string.
+  [string type = "texture";] // Turn this into a texture.
+  [string type = "sampler";] // Turn this into a sampler.
   // DANGEROUS: Override the detected size with a specified one. Do not use unless you absolutely need it.
   [int size = 1;]
 >[ = (value)];
