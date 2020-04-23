@@ -15,11 +15,11 @@
 * [Dynamic Mask Filter](Filter-Dynamic-Mask)
 * [Nvidia Face Tracking Filter](Filter-Nvidia-Face-Tracking)
 * [SDF Effects Filter](Filter-SDF-Effects)
-* [Shader Filter](Source/Filter/Transition-Shader)
+* [Shader Filter](Source-Filter-Transition-Shader)
 
 ### Sources
-* [Shader Source](Source/Filter/Transition-Shader)
+* [Shader Source](Source-Filter-Transition-Shader)
 * [Source Mirror Source](Source-Mirror)
 
 ### Transitions
-* [Shader](Source/Filter/Transition-Shader)
+* [Shader](Source-Filter-Transition-Shader)
