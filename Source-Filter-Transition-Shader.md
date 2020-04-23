@@ -50,34 +50,41 @@ uniform (type) (name)<
 
 ## Predefined Parameters
 ### float4x4 ViewProj
-Camera Projection Matrix, must be used in the Vertex Shader. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+Camera Projection Matrix, must be used in the Vertex Shader. 
+
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
 ### float4 Time
-The current time since the creation of the shader, in seconds. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+The current time since the creation of the shader, in seconds. 
 
 * x: Time in seconds since the source was created.
 * y: Time in the current second.
 * z: Total seconds passed since the source was created.
 * w: Reserved
 
-### float4 ViewSize
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
+### float4 ViewSize
 * x: Width
 * y: Height
 * z: 1. / Width
 * w: 1. / Height
 
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
 ### texture2d InputA
-Available only to Filters and Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be filtered or transitioned from. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+Available only to Filters and Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be filtered or transitioned from. 
+
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
 ### texture2d InputB
-Available only to Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be transitioned to. This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+Available only to Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be transitioned to. 
+
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
 ### float TransitionTime
 Value from 0 to 1 that describes the current expected progress of the transition. The transition must have completed by the time this value reaches 1 or the transition is cut off.
 
-### int2 TransitionSize
-Size of the Transition in pixels. Usually the same as `ViewSize.xy`, which should be preferred.
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
 ## Screenshots & Media
