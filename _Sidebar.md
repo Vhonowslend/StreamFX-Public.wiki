@@ -5,7 +5,7 @@
 
 ## Features
 ### Encoders
-* [FFmpeg NVENC](Encoder-FFmpeg-NVENC)
+* [Nvidia NVENC via FFmpeg](Encoder-FFmpeg-NVENC)
 
 ### Filters
 * [3D Transform Filter](Filter-3D-Transform)
