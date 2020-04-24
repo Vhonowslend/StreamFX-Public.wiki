@@ -95,3 +95,4 @@ Value from 0 to 1 that describes the current expected progress of the transition
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
 ## Screenshots & Media
+[![Visualizer with Shaders](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.0001.png)](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.web.mp4)
