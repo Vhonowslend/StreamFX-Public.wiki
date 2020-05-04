@@ -14,7 +14,7 @@ Clone any source and apply filters to both video and audio again! This is an alt
 Hide important information that shouldn't be easily accessible with just a single filter! The Blur filter offers many different ways to blur depending on what your quality target is. Note that blurring is always a non-destructive process and the source data can be recovered if the attacker is skilled enough.
 
 #### Color Grade
-Professional Color Grading without the use of LUTs, right in OBS Studio! Weether you need to deal with a crappy Webcam, or have to increase the brightness of a game for viewers, this source can do it all. Control Shadow/Midtone/Highlight Tint, Gamma, Color Correction, Lift, Gain and Offset - all in one easy to use and very fast to render source.
+Professional Color Grading without the use of LUTs, right in OBS Studio! Whether you need to deal with a crappy Webcam, or have to increase the brightness of a game for viewers, this source can do it all. Control Shadow/Midtone/Highlight Tint, Gamma, Color Correction, Lift, Gain and Offset - all in one easy to use and very fast to render source.
 
 #### Displacement Mapping
 Move pixels around using a Normal Map! This source is rather simple, but allows for powerful effects if you can generate the Normal map you want. 
