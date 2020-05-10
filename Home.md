@@ -5,18 +5,18 @@ The continued development of this plugin is funded via [Patreon](https://www.pat
 
 ## Features
 ### New Sources, Filters and Transitions
-#### [3D Transform](Filter-3D-Transform)
-#### [Blur](Filter-Blur)
-#### [Color Grading](Filter-Color-Grading)
-#### [Displacement Map](Filter-Displacement-Map)
-#### [Dynamic Mask](Filter-Dynamic-Mask)
-#### [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking)
-#### [SDF Effects](Filter-SDF-Effects)
-#### [Shader](Source-Filter-Transition-Shader)
-#### [Source Mirror](Source-Mirror)
+* [3D Transform](Filter-3D-Transform)
+* [Blur](Filter-Blur)
+* [Color Grading](Filter-Color-Grading)
+* [Displacement Map](Filter-Displacement-Map)
+* [Dynamic Mask](Filter-Dynamic-Mask)
+* [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking)
+* [SDF Effects](Filter-SDF-Effects)
+* [Shader](Source-Filter-Transition-Shader)
+* [Source Mirror](Source-Mirror)
 
-### Encoders
-#### [NVIDIA NVENC H.264/AVC & H.265/HEVC](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) (via FFmpeg)
+### New Encoders
+* [NVIDIA NVENC H.264/AVC & H.265/HEVC](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) (via FFmpeg)
 
 # Guides
 * [Installing the Plugin](Installation)
