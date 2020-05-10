@@ -5,18 +5,28 @@ The continued development of this plugin is funded via [Patreon](https://www.pat
 
 ## Features
 ### New Sources, Filters and Transitions
-* [3D Transform](Filter-3D-Transform)
-* [Blur](Filter-Blur)
-* [Color Grading](Filter-Color-Grading)
-* [Displacement Map](Filter-Displacement-Map)
-* [Dynamic Mask](Filter-Dynamic-Mask)
-* [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking)
-* [SDF Effects](Filter-SDF-Effects)
-* [Shader](Source-Filter-Transition-Shader)
-* [Source Mirror](Source-Mirror)
+* [3D Transform](Filter-3D-Transform)  
+  Freely transform any source in 3D space.
+* [Blur](Filter-Blur)  
+  Blur out unwanted content or use it to highlight the foreground.
+* [Color Grading](Filter-Color-Grading)  
+  Video Editing like Color Grading in your OBS.
+* [Displacement Map](Filter-Displacement-Map)  
+  Simple pixel displacement with normal maps.
+* [Dynamic Mask](Filter-Dynamic-Mask)  
+  Mask any source with any other source.
+* [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking)  
+  Keep your face in the frame without manually having to crop your camera.
+* [SDF Effects](Filter-SDF-Effects)  
+  Create Shadows, Glow, Outlines on translucent sources.
+* [Shader](Source-Filter-Transition-Shader)  
+  Use your own HLSL effect files as a source, filter or transition.
+* [Source Mirror](Source-Mirror)  
+  Create a mirror of any source without any overhead, and filter both video and audio again.
 
 ### New Encoders
-* [NVIDIA NVENC H.264/AVC & H.265/HEVC (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)
+* [NVIDIA NVENC H.264/AVC & H.265/HEVC (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)  
+  High quality zero-copy NVENC for both H.264 and H.265 encoding.
 
 # Guides
 * [Installing the Plugin](Installation)
