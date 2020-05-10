@@ -51,39 +51,25 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 </tr>
 </table>
 
-### Conflicts
+#### Conflicts
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
 * Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
 
-## Via Installer ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)
+## Installer ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)
+The installer makes running the plugin easy: [download it from the latest release](https://github.com/Xaymar/obs-StreamFX/releases/latest) and just run it.
 
-## Via Packages ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)
+On a fresh install it will ask you to accept the GPLv2 license, and then ask where your OBS Studio is located. Usually this is automatically detected if you also used the OBS Studio installer. There might be a message box about directories already existing, which you can safely ignore as that is expected. Now it should install, and if you meet all of the requirements the plugin should load on the next OBS Studio launch!
+
+If you already had StreamFX installed, the installer will skip the directory selection, uninstall the old plugin, and install the new one, performing a full upgrade in place. Note that you will have to close OBS Studio during the update, or you will be in a corrupted state. Once you open up OBS Studio again it should be on the version you chose to upgrade to.
+
+## Archives ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)
+The Zip and 7Z archives allow for easy portable installs, and technically even allow for a plugin manager to easily load plugins from arbitraty directories. Download the [latest archives from the releases page](https://github.com/Xaymar/obs-StreamFX/releases/latest) and extract it as shown in the next steps.
+
+### Windows
+Extract the archives to the directory you installed or extracted OBS Studio to (usually `C:\Program Files\obs-studio`) and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
+
+### Linux
+Extract the archives to `~/.config/obs-studio/` and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
 
 ## From Source
 [Please visit this page for the guide.](https://github.com/Xaymar/obs-StreamFX/wiki/Building-From-Source)
-
-
-
-# Installation
- If you consider videos easier to follow, consider using the linked tutorial video instead.
-
-## Installer (Windows)
-The installer is the easiest way to install a static version of the plugin into a static OBS Studio install. Once you have it downloaded, launch the installer. You might now be greeted by the annoying Windows Defender SmartScreen warning, which just means that I didn't pay lots of money for an expensive code signing certificate, and you can pass through this screen by clicking "More info" and then "Run anyway".
-
-The installer should now request for Administrator rights, which is necessary to add an uninstall entry, so allow it to elevate itself. Once you do that, the installer should open and show you the license agreement which is sort of important to read, but its a lot of legalese, and you've already agreed to this when you use OBS Studio. Accepting it will allow you to install the plugin.
-
-Depending on if you already had an older plugin installed, the next screen is either a directory selection, or just the screen to start the install. On the directory selection screen you can adjust where the plugin is installed to, but by default it should automatically find where you've installed OBS Studio to, so just click Next. Finally click install, and the plugin should be installed.
-
-## Archives (Windows, Linux)
-The archives allow you to manually install the plugin to a static or portable OBS Studio installation, which are relatively common. Download either .7z or .zip archive and open it in your favorite software. The location to where the files should be extracted to is different for each operating system:
-
-* Windows: `<obs studio directory>/` (usually `C:\Program Files\OBS Studio\`)
-* Debian-based Linux: `<home>/.config/obs-studio/` (`~/.config/obs-studio/`)
-
-If you've done things correctly, the next launch of OBS Studio should now have StreamFX installed.
-
-## [Building from Source](https://github.com/Xaymar/obs-StreamFX/wiki/Building-From-Source)
-As a final alternative to everything above, you can build the plugin from source. This allows you to build the plugin on platforms that I don't officially support, such as FreeBSD and Mac - although with some limitations. Click the link above to go to the guide for building.
-
-# Releases & Downloads
-All downloads for the plugin are located [here](https://github.com/Xaymar/obs-StreamFX/releases). Click on the release you want and then download the installation binary that you want to use.
