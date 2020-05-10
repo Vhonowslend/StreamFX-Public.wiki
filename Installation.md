@@ -1,3 +1,28 @@
+# Installing StreamFX into OBS Studio
+There are two main ways to install pregenerated binaries, and two ways to compile the plugin yourself. This article goes over the former two, the latter two are explained in the build guide.
+
+##  Windows
+## Requirements
+<table>
+<tr>
+<th></th>
+<th colspan=2>![Windows](https://cdn.xaymar.com/icons/os-windows.svg) Windows</th>
+<th colspan=2>![Linux](https://cdn.xaymar.com/icons/os-linux.svg) Linux</th>
+<th colspan=2>![Mac](https://cdn.xaymar.com/icons/os-apple.svg) Mac</th>
+</tr>
+<tr>
+<td></td>
+<td>Minimum</td>
+<td>Recommended</td>
+<td>Minimum</td>
+<td>Recommended</td>
+<td>Minimum</td>
+<td>Recommended</td>
+</tr>
+</table>
+
+
+
 The plugin supports both portable and static installed versions of OBS Studio, though the former requires the use of the archive releases. First make sure you have all the requirements to run StreamFX installed, and have rebooted your system after installing the requirements.
 
 # Requirements
