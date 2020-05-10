@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/Xaymar/obs-StreamFX/master/media/logo.png)
+# ![StreamFX](https://raw.githubusercontent.com/Xaymar/obs-StreamFX/master/media/logo.png)
 Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
 
 The continued development of this plugin is funded via [Patreon](https://www.patreon.com/Xaymar), [Github Sponsorships](https://github.com/sponsor/Xaymar), and one-time donations. Patrons, Twitch Subscribers, and Github Sponsors get access to additional content, please look at the links provided to see which ones.
