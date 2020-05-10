@@ -28,5 +28,5 @@ The continued development of this plugin is funded via [Patreon](https://www.pat
 * [NVIDIA NVENC H.264/AVC & H.265/HEVC (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)  
   High quality zero-copy NVENC for both H.264 and H.265 encoding.
 
-# Guides
+## Guides
 * [Installing the Plugin](Installation)
