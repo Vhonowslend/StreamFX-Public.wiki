@@ -1,0 +1,15 @@
+# Source Mirror Source ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) (Unstable)
+Create a clone of any source or scene and filter both video and audio again! This source allows you to create duplicates with their own filters that have a near-zero impact on performance. Audio is slightly delayed due to how libOBS works, you can expect audio to be `(1 / SampleRate) * 1024 seconds` behind.
+
+## Media
+[![Source Mirror used to filter a video device again](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T17-17-13_obs64_NormalGoldenrodBilby-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T17-17-13_obs64_NormalGoldenrodBilby.jpg)
+
+## Options
+### Source
+Select the source or scene to clone.
+
+### Enable Audio
+Enables audio mirroring, which allows you to filter audio again.
+
+### Audio Layout
+Overrides the audio layout that is used for the output. Note that the audio layout usually is correctly detected, as libOBS mixes everything to the configured audio layout even if it is mono or multi-channel.
