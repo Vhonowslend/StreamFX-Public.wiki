@@ -71,5 +71,5 @@ Extract the archives to the directory you installed or extracted OBS Studio to (
 ### Linux
 Extract the archives to `~/.config/obs-studio/` and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
 
-## From Source
+## From Source ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-mac.svg)
 [Please visit this page for the guide.](https://github.com/Xaymar/obs-StreamFX/wiki/Building-From-Source)
