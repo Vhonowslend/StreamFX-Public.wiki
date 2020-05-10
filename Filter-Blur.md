@@ -2,7 +2,7 @@
 With blur you can hide information, create complex glow effects, or just enhance the background of your transparent webcam overlay! Whether you choose to put more focus on yourself by blurring the game behind the webcam, or if you just decide to hide a small area on the screen - the choice is yours! 
 
 ## Media
-[![.](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle.png)
+[![Masked background blur behind overlay](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle.png) [![Glowing text using Blur. Color Grading, Groups, Shaders and Source Mirrors](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis.jpg)
 
 ## Options
 ### Type
