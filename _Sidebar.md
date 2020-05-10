@@ -1,7 +1,9 @@
 ## [Home](Home)
+* [Platform Feature Parity](Platform-Feature-Parity)
+
+## Guides
 * [Installation](Installation)
 * [Building from Source](Building-From-Source)
-* [Platform Feature Parity](Platform-Feature-Parity)
 
 ## Features
 ### Encoders
