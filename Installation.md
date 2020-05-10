@@ -1,46 +1,69 @@
 # Installing StreamFX into OBS Studio
-There are two main ways to install pregenerated binaries, and two ways to compile the plugin yourself. This article goes over the former two, the latter two are explained in the build guide.
+There are two main ways to install pregenerated binaries, and two ways to compile the plugin yourself. This article goes over the former two, the latter two are explained in the build guide. 
 
-##  Windows
 ## Requirements
 <table>
 <tr>
 <th></th>
-<th colspan=2><img src="https://cdn.xaymar.com/icons/os-windows.svg" /> Windows</th>
-<th colspan=2><img src="https://cdn.xaymar.com/icons/os-linux.svg" /> Linux</th>
-<th colspan=2><img src="https://cdn.xaymar.com/icons/os-apple.svg" /> Mac</th>
+<td colspan=3>Minimum</td>
+<td colspan=3>Recommended</td>
 </tr>
 <tr>
 <td></td>
-<td>Minimum</td>
-<td>Recommended</td>
-<td>Minimum</td>
-<td>Recommended</td>
-<td>Minimum</td>
-<td>Recommended</td>
+<th><img src="https://cdn.xaymar.com/icons/os-windows.svg" /></th>
+<th><img src="https://cdn.xaymar.com/icons/os-linux.svg" /></th>
+<th><img src="https://cdn.xaymar.com/icons/os-apple.svg" /></th>
+<th><img src="https://cdn.xaymar.com/icons/os-windows.svg" /></th>
+<th><img src="https://cdn.xaymar.com/icons/os-linux.svg" /></th>
+<th><img src="https://cdn.xaymar.com/icons/os-apple.svg" /></th>
+</tr>
+<tr>
+<td>OS</td>
+<td>Windows 7<br/>Windows 10 1903</td>
+<td>Ubuntu 18.04<br/>(or equivalent Distro)</td>
+<td>Latest</td>
+<td>Windows 10 1903<br/>Windows 10 2004</td>
+<td>Ubuntu 20.044<br/>(or equivalent Distro)</td>
+<td>Latest</td>
+</tr>
+<tr>
+<td>CPU</td>
+<td colspan=3>AMD Ryzen 3 Dual-Core<br/>Intel 7th Gen Quad-Core</td>
+<td colspan=3>AMD Ryzen 5 Quad-Core<br/>Intel 9th Gen Hexa-Core</td>
+</tr>
+<tr>
+<td>GPU</td>
+<td colspan=6>DirectX 11 or OpenGL 4 capable GPU with more than 4GB VRAM.</td>
+</tr>
+<tr>
+<td>RAM</td>
+<td colspan=3>8GB free</td>
+<td colspan=3>16GB free</td>
+</tr>
+<tr>
+<td>Disk Space</td>
+<td colspan=6>Around 20MB free.</td>
+</tr>
+<tr>
+<td>OBS Studio</td>
+<td colspan=6>Always the newest 64-bit version.</td>
+</tr>
+<tr>
+<td>Other</td>
+<td><a href="https://aka.ms/vs/16/release/vc_redist.x64.exe">MSVC 2019 Redist</a></td>
+<td>Qt5<br/>ffmpeg<br/>OpenGL</td>
+<td>-</td>
+<td><a href="https://aka.ms/vs/16/release/vc_redist.x64.exe">MSVC 2019 Redist</a></td>
+<td>Qt5<br/>ffmpeg<br/>OpenGL</td>
+<td>-</td>
 </tr>
 </table>
 
+## Conflicts
+* Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
+* Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
 
 
-The plugin supports both portable and static installed versions of OBS Studio, though the former requires the use of the archive releases. First make sure you have all the requirements to run StreamFX installed, and have rebooted your system after installing the requirements.
-
-# Requirements
-## Windows
-* Windows 10 1903 or newer.
-* OBS Studio 64-Bit version 25.0 or newer.
-* [Microsoft Visual C++ 2019 Redistributables](https://aka.ms/vs/16/release/vc_redist.x64.exe) for x86_64/x64/64-bit.
-
-## Debian-based Linux
-* OBS Studio 64-Bit version 25.0 or newer.
-* All dependencies that OBS Studio requires (ffmpeg, x11, ...).
-* Tested distros: Ubuntu 18.04, Ubuntu 19.10.
-
-# Conflicting Software
-To ensure that you will not run into problems, make sure to disable or remove the following software before attempting an install:
-
-## Windows:
-* AntiVirus (Norton, Avira, Avast): Sometimes prevents the installer from writing files, resulting in corrupt installations. Make sure that it is deactivated during the installation process.
 
 # Installation
 This guide is also available as a [video tutorial](https://www.youtube.com/watch?v=t5Wf2FybdMg) on YouTube. If you consider videos easier to follow, consider using the linked tutorial video instead.
