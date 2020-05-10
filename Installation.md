@@ -65,11 +65,11 @@ If you already had StreamFX installed, the installer will skip the directory sel
 ## Archives ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)
 The Zip and 7Z archives allow for easy portable installs, and technically even allow for a plugin manager to easily load plugins from arbitraty directories. Download the [latest archives from the releases page](https://github.com/Xaymar/obs-StreamFX/releases/latest) and extract it as shown in the next steps.
 
-### Windows
+### ![Windows](https://cdn.xaymar.com/icons/os-windows.svg) Windows
 Extract the archives to the directory you installed or extracted OBS Studio to (usually `C:\Program Files\obs-studio`) and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
 
-### Linux
+### ![Linux](https://cdn.xaymar.com/icons/os-linux.svg) Linux 
 Extract the archives to `~/.config/obs-studio/` and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
 
-## From Source ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-mac.svg)
+## From Source ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg)
 [Please visit this page for the guide.](https://github.com/Xaymar/obs-StreamFX/wiki/Building-From-Source)
