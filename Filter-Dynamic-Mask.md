@@ -11,6 +11,9 @@ mask[A] = (base[A] + value[A][R] * source[R] + value[A][G] * source[G] + value[A
 color = color * mask
 ```
 
+## Media
+[![Dynamic Mask used to simulate Multiply blending creating a Glow](https://cdn.xaymar.com/private/2020-04-23/2020-04-23T09-30-09_obs64_TrivialStudiousTenrec-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-04-23/2020-04-23T09-30-09_obs64_TrivialStudiousTenrec.png)
+
 ## Options
 ### Input Source
 Which source should be used as the input for the mask? If left blank, will use the source itself instead.
@@ -23,6 +26,3 @@ The input value from channel <Channel> of the input source.
 
 ### Multiplier
 The final multiplier after all channels have been added to the base value.
-
-## Screenshots & Media
-[![Dynamic Mask used to simulate Multiply blending creating a Glow](https://cdn.xaymar.com/private/2020-04-23/2020-04-23T09-30-09_obs64_TrivialStudiousTenrec-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-04-23/2020-04-23T09-30-09_obs64_TrivialStudiousTenrec.png)
