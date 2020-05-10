@@ -6,9 +6,9 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 <table>
 <tr>
 <th></th>
-<th colspan=2>![Windows](https://cdn.xaymar.com/icons/os-windows.svg) Windows</th>
-<th colspan=2>![Linux](https://cdn.xaymar.com/icons/os-linux.svg) Linux</th>
-<th colspan=2>![Mac](https://cdn.xaymar.com/icons/os-apple.svg) Mac</th>
+<th colspan=2> ![Windows](https://cdn.xaymar.com/icons/os-windows.svg) Windows</th>
+<th colspan=2> ![Linux](https://cdn.xaymar.com/icons/os-linux.svg) Linux</th>
+<th colspan=2> ![Mac](https://cdn.xaymar.com/icons/os-apple.svg) Mac</th>
 </tr>
 <tr>
 <td></td>
