@@ -16,7 +16,7 @@ The continued development of this plugin is funded via [Patreon](https://www.pat
 * [Source Mirror](Source-Mirror)
 
 ### New Encoders
-* [NVIDIA NVENC H.264/AVC & H.265/HEVC](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) (via FFmpeg)
+* [NVIDIA NVENC H.264/AVC & H.265/HEVC (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)
 
 # Guides
 * [Installing the Plugin](Installation)
