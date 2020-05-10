@@ -1,5 +1,8 @@
 # Blur Filter ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) (Unstable)
-Blur allows you to smoothen an input of any kind, 
+With blur you can hide information, create complex glow effects, or just enhance the background of your transparent webcam overlay! Whether you choose to put more focus on yourself by blurring the game behind the webcam, or if you just decide to hide a small area on the screen - the choice is yours! 
+
+## Media
+[![.](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle.png)
 
 ## Options
 ### Type
@@ -34,7 +37,7 @@ A 50% faster version of Box blur which does not support Rotational or Zoom filte
 A gaussian blur kernel where all weights are determined by a normalized gaussian bell curve. Supports Area, Directional, Rotation and Zoom filtering types. It is very expensive to use.
 
 #### Gaussian Linear
-An up to 50% faster version of the Gaussian kernel, at the cost of around 40% of quality. Only supports Area and Directional blur.
+An up to 20% faster version of the Gaussian kernel, at the cost of around 50% of quality. Only supports Area and Directional blur, and isn't really worth using when you could be using Dual-Filtering.
 
 ### Dual-Filtering
-A ~99% correct approximation of the Gaussian kernel. It is incredibly lightweight compared to the real thing, and can even run on mobile early mobile GPUs in real time. The size here is set as a power of 2 (`pixels=(2^(Size+1))`), which means that the sizes it can reach are far greater than the sizes you could reach with other types of blur. You should _always_ use this blur type for Area blurs.
+A ~98% correct approximation of the Gaussian kernel. It is incredibly lightweight compared to the real thing, and can even run on mobile early mobile GPUs in real time. The size here is set as a power of 2 (`pixels=(2^(Size+1))`), which means that the sizes it can reach are far greater than the sizes you could reach with other types of blur. You should _always_ use this blur type for Area blurring.
