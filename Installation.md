@@ -29,7 +29,7 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 <td colspan=3>AMD Ryzen 5 Quad-Core<br/>Intel 9th Gen Hexa-Core</td>
 </tr><tr>
 <th>GPU</th>
-<td colspan=6>DirectX 11 or OpenGL 4 capable GPU with more than 4GB VRAM.</td>
+<td colspan=6>DirectX 11 or OpenGL 4 capable GPU with 4GB or more VRAM.</td>
 </tr><tr>
 <th>RAM</th>
 <td colspan=3>8GB free</td>
