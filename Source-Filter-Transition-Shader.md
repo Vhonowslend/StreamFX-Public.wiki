@@ -39,10 +39,9 @@ A value parameter is one of the following types: float, float#, float[], float#x
 uniform (type) (name)<
   // ... continued from Generic Parameters
   // Changes the field type to a different one.
-  [string field_type = "input";]       // Default. The classic scroller widget.
-  [string field_type = "slider";]      // Cool horizontal Slider
-  [string field_type = "enumeration";] // Reserved
-  [string field_type = "enum";]        // Reserved
+  [string field_type = "input";]       // Standard input widget with manual entry and nothing fancy.
+  [string field_type = "slider";]      // Horizontal slider with manual entry option.
+  [string field_type = "enum";]        // Dropdown with enumeration entries, see "Enumeration Parameters".
   // Suffix for the values.
   [string suffix = " my awesome suffix";]
   // Minimum value that can be set.
@@ -53,6 +52,23 @@ uniform (type) (name)<
   [(type) step = {...};] // Defaults to 1.
   // The scale of the value, which is applied to everything. Can be used to greatly increase the precision of an property.
   [(type) scale = {...};] // Defaults to 1.
+>[ = (value)];
+```
+
+
+### Enumeration Parameters
+A subset of value parameters where the selection is limited to a defined list of values, which can be defined in the shader. This can be useful to have users select from certain behavior instead of requiring them to enter numbers manually. 
+
+Entries in the list are limited to int, float and string, the three basic types of parameters. Vector types will simply act as an array of the basic type, and show a dropdown for each vector part. A float4 for example would allow the user to pick a value for r, g, b and a (or x, y, z and w).
+
+```
+uniform (type) (name)<
+  // ... continued from Generic Parameters
+  // Set the field type to enumeration.
+  [string field_type = "enum";]        // Dropdown with enumeration entries.
+  // Defines the #. enumeration entry of the list. # must be a continuously increasing number starting from 0.
+  [(type) enum_# = (value);] // The value of the enumeration entry.
+  [string enum_#_name = "(name)";] // The name of the enumeration entry, optional. If not specified, defaults to "Unnamed Entry".
 >[ = (value)];
 ```
 
