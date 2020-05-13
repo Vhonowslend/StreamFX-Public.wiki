@@ -67,7 +67,7 @@ uniform (type) (name)<
   // Set the field type to enumeration.
   [string field_type = "enum";]        // Dropdown with enumeration entries.
   // Defines the #. enumeration entry of the list. # must be a continuously increasing number starting from 0.
-  [(type) enum_# = (value);] // The value of the enumeration entry.
+  [(base type) enum_# = (value);] // The value of the enumeration entry.
   [string enum_#_name = "(name)";] // The name of the enumeration entry, optional. If not specified, defaults to "Unnamed Entry".
 >[ = (value)];
 ```
