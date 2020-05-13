@@ -2,7 +2,7 @@
 StreamFX ships with three different ways to use custom shaders in OBS Studio: Source Shader, Filter Shader and Transition Shader. Each has slightly different usage, but can mostly work with almost the same shader and allows you to easily use your own or someone elses shaders in OBS Studio. Shaders allow for quick iteration and enable some effects that were previously impossible.
 
 ## Media
-[![Glowing text using Blur. Color Grading, Groups, Shaders and Source Mirrors](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis.jpg) [![Animated Visualizer](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T06-30-41_vlc_ScientificElderlyLlama-thumbnail.jpg)](https://www.youtube.com/watch?v=zxJU__krk1w&feature=youtu.be)
+[![Glowing text using Blur. Color Grading, Groups, Shaders and Source Mirrors](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis.jpg) [![Animated Visualizer](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T06-30-41_vlc_ScientificElderlyLlama-thumbnail.jpg)](https://www.youtube.com/watch?v=zxJU__krk1w&feature=youtu.be) [![Visualizer with Shaders](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.0001.png)](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.web.mp4)
 
 ## Options
 
@@ -94,6 +94,3 @@ This is an automatically set option, ensure that the user does not see it by set
 Value from 0 to 1 that describes the current expected progress of the transition. The transition must have completed by the time this value reaches 1 or the transition is cut off.
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
-
-## Screenshots & Media
-[![Visualizer with Shaders](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.0001.png)](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.web.mp4)
