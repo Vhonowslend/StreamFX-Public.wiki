@@ -1,5 +1,10 @@
-# NVidia NVENC with FFmpeg Encoders
-The NVidia NVENC integration in FFmpeg is powerful, yet simple to use. All the settings that you usually need to specify on the command line have an easy to remember user interface that does not get in the way of the most important person: you, the user, and the owner of the device. After all, what is worse than not knowing what your device is doing?
+# NVIDIA NVENC (via FFmpeg)
+With the new NVIDIA NVENC integration through FFmpeg you can achieve greater recording and stream quality, at no extra expense. Since it simply uses the FFmpeg integration and exposes it to OBS Studio, including all the necessary zero-copy logic, you can switch your stream over, set some parameters, and get started with a higher quality stream right now!
+
+## Options
+*This encoder shares some settings between all other FFmpeg based encoders. Please take a look at this document to learn more about them.*
+
+
 
 # Getting Started
 The first step to using the encoder is to select it as an encoder. You will find both H.264/AVC and H.265/HEVC exposed to you in the Advanced Output Mode, and once you've selected which one you'd like to use, it is time to configure it.
