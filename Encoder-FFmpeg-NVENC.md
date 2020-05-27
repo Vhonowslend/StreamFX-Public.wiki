@@ -2,7 +2,23 @@
 With the new NVIDIA NVENC integration through FFmpeg you can achieve greater recording and stream quality, at no extra expense. Since it simply uses the FFmpeg integration and exposes it to OBS Studio, including all the necessary zero-copy logic, you can switch your stream over, set some parameters, and get started with a higher quality stream right now!
 
 ## Settings
-*This encoder shares some settings between all other FFmpeg based encoders. Please take a look at this document to learn more about them.*
+*This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](#) to learn more about them.*
+
+#### Preset
+Changes the default values for all encoder settings except for a few FFmpeg settings like Bitrate. The default value for fields varies between `-1` or an actual `Default` entry. This can be used as a good baseline to create customized configurations on, as most of the time the `High Quality` preset performs well enough for streaming, while the `High Performance` preset is great for Constant Quantization Parameter (CQP) recording.
+
+### H264
+Settings exclusive to H.264/AVC encoding.
+
+#### Profile
+The profile determines which features in the codec are supposed to be enabled, with each higher option requiring additional encoder work. While the `Baseline` profile has the widest support compared to `Main` or `High`, most devices released within the last 5-10 years should have no issues with `High`. Generally it is recommended to either pick `Main` if you're targeting devices around the iPhone 3 timespan, and `High` if you're targeting devices within the last 7.5 years. If the platform offers transcoding, you can freely choose the `High` profile, with some exceptions (such as Mixer and WebRTX based platforms).
+
+#### Level
+Level determines the maximum macroblocks per second, which limits the resolution and framerate, while also affecting some other things like the maximum number of B-Frames. Ideally this should be left at Automatic, or set to any value equal to or above `4.2`. Note that higher values, especially `5.1` and above require much more recent devices.
+
+### Rate Control Options
+
+
 
 
 
