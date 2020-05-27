@@ -17,12 +17,12 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 <th><img src="https://cdn.xaymar.com/icons/os-apple.svg" /></th>
 </tr><tr>
 <th>OS</th>
-<td>Windows 7<br/>Windows 10 1903</td>
-<td>Ubuntu 18.04<br/>(or equivalent Distro)</td>
+<td>Windows 7 64bit<br/>Windows 10 1903 64bit</td>
+<td>Ubuntu 18.04 64bit<br/>Ubuntu 19.10 64bit<br/>(or equivalent 64bit Distro)</td>
 <td>Latest</td>
-<td>Windows 10 1903<br/>Windows 10 2004</td>
-<td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-<td>Latest</td>
+<td>Windows 10 1909 64bit<br/>Windows 10 2004 64bit</td>
+<td>Ubuntu 20.04 64bit<br/>(or equivalent Distro)</td>
+<td>Latest 64bit</td>
 </tr><tr>
 <th>CPU</th>
 <td colspan=3>AMD Ryzen 3 Dual-Core<br/>Intel 7th Gen Quad-Core</td>
@@ -50,6 +50,8 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 <td>-</td>
 </tr>
 </table>
+
+*The above numbers show the minimum necessary to run OBS Studio, the plugin(s) and a game at the same time.*
 
 #### Conflicts
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
