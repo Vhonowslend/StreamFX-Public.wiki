@@ -51,7 +51,7 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 </tr>
 </table>
 
-*The above numbers show the minimum necessary to run OBS Studio, the plugin(s) and a game at the same time.*
+*The above numbers show the minimum necessary to run OBS Studio, the plugin(s) and a game at the same time. For multiple PC systems, the minimum requirements are enough to run stable.*
 
 #### Conflicts
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
