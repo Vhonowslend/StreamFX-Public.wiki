@@ -16,6 +16,18 @@ The profile determines which features in the codec are supposed to be enabled, w
 #### Level
 Level determines the maximum macroblocks per second, which limits the resolution and framerate, while also affecting some other things like the maximum number of B-Frames. Ideally this should be left at Automatic, or set to any value equal to or above `4.2`. Note that higher values, especially `5.1` and above require much more recent devices.
 
+### H265
+Settings exclusive to H.265/HEVC encoding.
+
+#### Profile
+The profile determines which features of the codec are available and enabled, while also affecting other restrictions. The `Main` profile is capable of 8-bit, `Main 10-bit` is capable of 10-bit, and `Range Extended` is capable of more than 10-bit. Any of these profiles are capable of 4:2:0, 4:2:2 and 4:4:4, however the [support depends on the installed hardware](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix). 
+
+#### Tier
+Bitrate limitations are controlled with the Tier and Level setting. The `Main` tier is usually meant for network streaming, while the `High` tier is more aimed towards intermediate storage.
+
+#### Level
+Just like in H264/AVC, the Level determines the maximum macroblocks and the maximum bitrate as well. This affects the maximum possible resolution and quality at any given level. Unlike H264/AVC however, the support for Levels, Tiers and Profiles depends on the power of the target device instead of the age. This setting is best left at `Automatic`, as the encoder knows what the ideal setting is for the given resolution, framerate, profile, tier and bitrate.
+
 ### Rate Control Options
 
 
