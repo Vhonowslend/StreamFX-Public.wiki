@@ -29,17 +29,24 @@ Bitrate limitations are controlled with the Tier and Level setting. The `Main` t
 Just like in H264/AVC, the Level determines the maximum macroblocks and the maximum bitrate as well. This affects the maximum possible resolution and quality at any given level. Unlike H264/AVC however, the support for Levels, Tiers and Profiles depends on the power of the target device instead of the age. This setting is best left at `Automatic`, as the encoder knows what the ideal setting is for the given resolution, framerate, profile, tier and bitrate.
 
 ### Rate Control Options
+Settings that control the final quality and size.
+
+#### Mode
+NVIDIAs NVENC offers several different options for bitrate control, such as `CBR`, `VBR`, `CQP` and `CQ`. Each mode has different targets, which have to be taken into account when selecting the mode to use:
+
+* **Constant Quantization Parameter** (CQP) is used for indistinguishable or lossless recording. It produces constant compression output, based on the values set in the Quantization Parameters, with lower values being large while also being higher quality.
+* **Constant Bitrate** (CBR) is used for streaming on older protocols where a relatively constant and controllable packet size matters a lot. CBR uses the Buffer Size and Bitrate Limits to achieve its goal. There is also a High Quality variant of this which enables additional options by default.
+* **Variable Bitrate** (VBR) is used for local archiving as well as for modern streaming protocols. It can save space when there isn't much to encode, which pushing out high quality content when it matters. VBR uses the Buffer Size, Bitrate Limits and Quantization Parameters to achieve its goal. This also comes with a High Quality variant that enables additional options by default.
+* **Constant Quality** (CQ) is, like the name implies, a constant quality encoding method with the option of having an upper bitrate limit. This mode could be considered similar to x264s CRF, and achieves comparable quality. It is enabled by setting the `Mode` to any of the VBR options, setting `Buffer Size` and `Target Bitrate` to 0, while setting the `Target Quality` to a value between 0 and 100.
 
 
 
 
 
-# Getting Started
-The first step to using the encoder is to select it as an encoder. You will find both H.264/AVC and H.265/HEVC exposed to you in the Advanced Output Mode, and once you've selected which one you'd like to use, it is time to configure it.
 
-# Encoder Options
-## Preset
-Just like the name implies, this applies a preset that is only applied of settings are left to their default value. Some settings may have a "Default" entry, others may have a value of -1 or 0 to imply a default setting, and some might not allow a default value at all and must be specified at all times.
+
+# ==== Things past here have not been updated ====
+
 
 ## Rate Control Options
 These settings control how the encoder deals with the actual encoding, such as bitrate, quantizer and other things.
