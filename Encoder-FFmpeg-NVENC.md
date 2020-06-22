@@ -11,7 +11,9 @@ Changes the default values for all encoder settings except for a few FFmpeg sett
 Settings exclusive to H.264/AVC encoding.
 
 #### Profile
-The profile determines which features in the codec are supposed to be enabled, with each higher option requiring additional encoder work. While the `Baseline` profile has the widest support compared to `Main` or `High`, most devices released within the last 5-10 years should have no issues with `High`. Generally it is recommended to either pick `Main` if you're targeting devices around the iPhone 3 timespan, and `High` if you're targeting devices within the last 7.5 years. If the platform offers transcoding, you can freely choose the `High` profile, with some exceptions (such as Mixer and WebRTX based platforms).
+The profile determines which features in the codec are supposed to be enabled, with each higher option requiring additional encoder work. While the `Baseline` profile has the widest support compared to `Main` or `High`, most devices released within the last 5-10 years should have no issues with `High`.
+
+Generally it is recommended to either pick `Main` if you're targeting devices around the iPhone 3 timespan, and `High` if you're targeting devices within the last 7.5 years. If the platform offers transcoding, you can freely choose the `High` profile, with some exceptions (such as Mixer and WebRTX based platforms).
 
 #### Level
 Level determines the maximum macroblocks per second, which limits the resolution and framerate, while also affecting some other things like the maximum number of B-Frames. Ideally this should be left at Automatic, or set to any value equal to or above `4.2`. Note that higher values, especially `5.1` and above require much more recent devices.
@@ -39,7 +41,7 @@ NVIDIAs NVENC offers several different options for bitrate control, such as `CBR
 * **Variable Bitrate** (VBR) is used for local archiving as well as for modern streaming protocols. It can save space when there isn't much to encode, which pushing out high quality content when it matters. VBR uses the Buffer Size, Bitrate Limits and Quantization Parameters to achieve its goal. This also comes with a High Quality variant that enables additional options by default.
 * **Constant Quality** (CQ) is, like the name implies, a constant quality encoding method with the option of having an upper bitrate limit. This mode could be considered similar to x264s CRF, and achieves comparable quality. It is enabled by setting the `Mode` to any of the VBR options, setting `Buffer Size` and `Target Bitrate` to 0, while setting the `Target Quality` to a value between 0 and 100.
 
-
+#### Two Pass
 
 
 
@@ -47,24 +49,6 @@ NVIDIAs NVENC offers several different options for bitrate control, such as `CBR
 
 # ==== Things past here have not been updated ====
 
-
-## Rate Control Options
-These settings control how the encoder deals with the actual encoding, such as bitrate, quantizer and other things.
-
-### Mode
-Nvidia NVENC offers multiple modes of encoding, some of which are not widely known or used. This is a basic overview of them:
-
-* Constant Quantization Parameter (CQP): Fixed quality with no compression other than the value specified as the QP. This is the best setting for recordings that are going to be used for editing later.
-* Variable Bitrate (VBR): Uses Target and Maximum bitrate to control output, usually best for home-network streaming. Also available in High Quality (VBR_HQ) which performs extra work.
-* Constant Bitrate (CBR): Uses Target Bitrate to achieve a fixed bitrate at the cost of quality and compression. Also available in High Quality (CBR_HQ) which performs extra work.
-* Low Delay High Quality Constant Bitrate (CBR_LQ_HQ): Constant Bitrate with Lookahead, Two-Pass, B-Frames and other features constrained or disabled to achieve a very low latency down to less than a single frame. Depending on the footage and settings, this can achieve quality similar to CBR or CBR_HQ.
-
-#### Alternative Modes that do not appear in the selection:
-* Target Quality: Encode to reach a certain quality while compressing areas that don't need a low compression factor to look the same. Similar to x264/x265 CRF mode. To use this you have to set:
-    * Rate Control Mode to Variable Bitrate or High Quality Variable Bitrate (latter is preferred),
-    * Bitrate Target to 0,
-    * Bitrate Maximum to 0,
-    * Quality Target to non-zero.
 
 ### Two Pass
 Enables a second pass over the video footage that adjust the compression values in a frame to produce better quality. Works together with Look Ahead to drastically improve quality on Pascal and Turing hardware. This option uses the CUDA part of the GPU for processing, so a high value costs an equal amount of GPU usage.
