@@ -7,7 +7,8 @@
 
 ## Features
 ### Encoders
-* [Nvidia NVENC via FFmpeg](Encoder-FFmpeg-NVENC)
+* [Nvidia NVENC (via FFmpeg)](Encoder-FFmpeg-NVENC)
+* [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
 
 ### Filters
 * [3D Transform Filter](Filter-3D-Transform)
