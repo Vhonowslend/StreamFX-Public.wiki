@@ -37,11 +37,40 @@ Settings that control the final quality and size.
 NVIDIAs NVENC offers several different options for bitrate control, such as `CBR`, `VBR`, `CQP` and `CQ`. Each mode has different targets, which have to be taken into account when selecting the mode to use:
 
 * **Constant Quantization Parameter** (CQP) is used for indistinguishable or lossless recording. It produces constant compression output, based on the values set in the Quantization Parameters, with lower values being large while also being higher quality.
-* **Constant Bitrate** (CBR) is used for streaming on older protocols where a relatively constant and controllable packet size matters a lot. CBR uses the Buffer Size and Bitrate Limits to achieve its goal. There is also a High Quality variant of this which enables additional options by default.
-* **Variable Bitrate** (VBR) is used for local archiving as well as for modern streaming protocols. It can save space when there isn't much to encode, which pushing out high quality content when it matters. VBR uses the Buffer Size, Bitrate Limits and Quantization Parameters to achieve its goal. This also comes with a High Quality variant that enables additional options by default.
+* **Constant Bitrate** (CBR) is used for streaming on older protocols where a relatively constant and controllable packet size matters a lot. CBR uses the Buffer Size and Bitrate Limits to achieve its goal. There is also a **High Quality** variant of this which enables additional options by default.
+* **Variable Bitrate** (VBR) is used for local archiving as well as for modern streaming protocols. It can save space when there isn't much to encode, which pushing out high quality content when it matters. VBR uses the Buffer Size, Bitrate Limits and Quantization Parameters to achieve its goal. This also comes with a **High Quality** variant that enables additional options by default.
 * **Constant Quality** (CQ) is, like the name implies, a constant quality encoding method with the option of having an upper bitrate limit. This mode could be considered similar to x264s CRF, and achieves comparable quality. It is enabled by setting the `Mode` to any of the VBR options, setting `Buffer Size` and `Target Bitrate` to 0, while setting the `Target Quality` to a value between 0 and 100.
 
 #### Two Pass
+Enables or disables the second pass, which allows for some higher quality but more costly encoding features that rely on CUDA resources and cut more into the game's framerate. In most optimized games keeping this enabled should not cause any significant change, while drastically increasing the quality of the encoded content.
+
+##### Look Ahead
+The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Values above N (N=8 on Maxwell/Pascal, N=24 on Turing) do not increase quality as much as values up to that point.
+
+#### Adaptive I-Frames
+Adaptively insert I-Frames instead of P- or B-Frames when the use of such a frame would increase quality. Similar to x264s scenecut option, and seems to work fine for streaming services like Twitch and YouTube.
+
+#### Adaptive B-Frames
+Adaptively insert B-Frames instead of P-Frames when the use of such a frame would increase quality.
+
+#### Buffer Size
+Defines the ideal upper boundary for the bitrate over twice the Keyframe Interval duration.
+
+### Limits
+#### Target Bitrate
+Ideal target bitrate to achieve, if possible.
+
+#### Maximum Bitrate
+Ideal maximum bitrate to achieve in VBR or CQ mode.
+
+#### Target Quality
+
+### Quantization Parameters
+
+#### Minimum/Maximum QP
+
+#### I/P/B-Frame QP
+
 
 
 
