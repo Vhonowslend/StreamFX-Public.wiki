@@ -53,81 +53,64 @@ Adaptively insert I-Frames instead of P- or B-Frames when the use of such a fram
 #### Adaptive B-Frames
 Adaptively insert B-Frames instead of P-Frames when the use of such a frame would increase quality.
 
-#### Buffer Size
-Defines the ideal upper boundary for the bitrate over twice the Keyframe Interval duration.
-
 ### Limits
+All the possible limits for the Rate Control modes.
+
+#### Target Quality
+Ideal quality to achieve in CQ mode. Values closer to 0 are higher quality, while values closer to 100 are worse quality. A value of 0 disables CQ mode.
+
 #### Target Bitrate
 Ideal target bitrate to achieve, if possible.
 
 #### Maximum Bitrate
 Ideal maximum bitrate to achieve in VBR or CQ mode.
 
-#### Target Quality
+#### Buffer Size
+Defines the ideal upper boundary for the bitrate over twice the Keyframe Interval duration.
 
 ### Quantization Parameters
-
 #### Minimum/Maximum QP
+Lower and upper limits for the calculated quantization parameters, which affects how much something can be compressed. May break any intended bitrate limits if used wrong.
 
 #### I/P/B-Frame QP
+Quantization parameter values for I/P/B-Frames, which have different meaning depending on the rate control method:
 
+* **CQP**: Fixed QP values for the entire encoding duration.
+* **VBR**: Initial QP values for the start of the encoding session.
 
+### Adaptive Quantization
+Adaptive Quantization helps improve bitrate distibrution over the frame (Spatial) or multiple frames (Temporal). 
 
+#### Spatial Adaptive Quantization & Strength
+Spatial Adaptive Quantization improves the bitrate distribution and/or quality slightly by redistributing bitrate towards low-complexity (flat, smooth surfaces). In some high-motion games, enabling this actually results in a lower quality - more testing is required. The strength of this redistribution can be controlled in 16 steps using the slider.
 
+#### Temporal Adaptive Quantization
+Temporal Adaptive Quantization improves the bitrate distribution and/or quality slightly by favoring I-Frames for low-motion or constant parts of a frame. This improves the quality for those parts, while freeing up some bitrate for the rest of the frame. Enabling this increases the CUDA GPU usage.
 
+### Other Options
+[Options that do not fit into any other category](https://xkcd.com/1077/).
 
-# ==== Things past here have not been updated ====
+#### Maximum B-Frames
+Sets the highest amount of B-Frames there might be at any given point it time. When "Adaptive B-Frames" and "Look Ahead" are disables, sets a fixed amount of B-Frames instead. Not all GPUs support B-Frames for H.264/AVC and H.265/HEVC, so ensure that yours does by checking with the NVIDIA customer support.
 
+#### B-Frame Reference Mode
+Controls if B-Frames can be used as reference or not, which has no performance impact and improves quality at the same time. The following options are available:
 
-### Two Pass
-Enables a second pass over the video footage that adjust the compression values in a frame to produce better quality. Works together with Look Ahead to drastically improve quality on Pascal and Turing hardware. This option uses the CUDA part of the GPU for processing, so a high value costs an equal amount of GPU usage.
+* **Disabled** (none): Disables using B-Frames as reference, which reduces quality and compression efficiency.
+* **(# of B-Frames)/2)** (middle): Enables using half the number of B-Frames, favoring the "middle" of the IPB group.
+* **Each** (each): Enables using all the B-Frames as reference, only available for H.265/HEVC. 
 
-### Look Ahead
-Specifies the number of frames to look at before encoding to make better compression decisions in VBR and CBR mode. This is similar to 2 pass encoding in x264 and x265, and will get very close to the best possible bitrate for a specific scene. This option uses the CUDA part of the GPU for processing, so a high value costs an equal amount of GPU usage. On Turing hardware this option also allows for better decision making on multiple reference frames, which can lead to drastically improved quality rivalling x264 medium and closing in on x264 slow in some games.
+#### Zero Latency
+**Requires testing.** Seems to remove reordering delay from certain types of encoding.
 
-### Adaptive I-Frames (aka scenecut, no-scenecut)
-Enables insertion of I-Frames at scenecuts which improve compression efficiency over P-Frames that would require more data. This may not be compatible with streaming and defaults to disabled for this reason. Only effective if Look Ahead is set to a value other than 0.
+#### Weighted Prediction
+Enables weighted prediction which improves quality with luminance changes when no B-Frames are enabled. Enabling this reduces encoder performance, and it is automatically disabled if B-Frames are not set to 0. B-Frames give better quality in almost all cases.
 
-### Adaptive B-Frames
-Enables insertion of B-Frames instead of P-Frames where B-Frames were detected to be more efficient. This can lead to massive improvement in compressed footage quality, but not all players can work well with this. Look Ahead must be set to at least 2 times the number of B-Frames for this to produce better quality, otherwise it might reduce quality or not do anything.
+#### Non-reference P-Frames
+**Requires testing.** Seems to reduce references to some not-so-useful P-Frames. No solid data on this yet.
 
-### Buffer Size
-Specifies the buffer size used for bitrate constrained compression modes over the keyframe interval. It is best set to be (Keyframe Interval in Seconds * Bitrate Target), so with a Keyframe Interval of 2 seconds and a Bitrate Target of 6000 it should be set to 12000. In case you're streaming with very limited internet, you might achieve better results with a buffer size of exactly the Bitrate Target, at the cost of quality.
+#### Access Unit Delimiter
+**Requires testing.** 
 
-## Bitrate Limits
-Specifies the Target, Minimum and Maximum bitrate in bitrate-constrained rate control modes.
-
-## Quality Limits
-Specifies the Target, Minimum and Maximum quality in quality-constrained rate control modes.
-
-## Quantization PArameters
-Specifies the Quanization Parameter for I-, P- and B-Frames. In VBR mode specifies the initial I-, P- and B-Frame Quantization Parameter instead.
-
-## Adaptive Quantization
-### Spatial Adaptive Quantization
-Enables Spatial Adaptive Quantization which works on the same frame and may improve compression at the cost of overall clarity.
-
-#### Spatial Adaptive Quantization Strength
-Controls how aggressive Spatial Adaptive Quantization is. Values closer to 1 are less aggressive while values closer to 15 are super aggressive. 
-
-### Temporal Adaptive Quantization
-Enables Temporal Adaptive Quantization which works over multiple frames and may improve clarity at the cost of some GPU usage. 
-
-## Other Options
-### Maximum B-Frames
-Specifies the maximum number of B-Frames to be used while encoding. B-Frames are P-Frames which can look at a frame that is in drawn after them but decoded earlier to improve compression. 
-
-**Note:** If Adaptive B-Frames is disabled this may specify the exact number of B-Frames and is not treated as an up-to value, which may drastically reduce quality instead.  
-**Note:** Only Turing NVENC and newer have support for B-Frames in H.265/HEVC, setting the value to anything but 0 on earlier hardware will make the encoder fail to start.
-
-### B-Frame Reference Mode
-Defines the way B-Frames are referenced. This option is partially broken and best left at 'Only (# of B-Frames)/2 will be used for references' as the other value doesn't work at all.
-
-### Zero Latency
-Removes reordering delay.
-
-### Weighted Prediction
-Enables weighted prediction for encoding, but can't be used together with B-Frames. Theorethically improves quality, but does so less than B-Frames do.
-
-### Non-reference P-Frames
-Allows for creation of P-Frames that can't or aren't referenced by any other frame in order to improve compression. May have a negative impact on performance and quality.
+#### Decoded Picture Buffer Size
+**Requires testing.** 
