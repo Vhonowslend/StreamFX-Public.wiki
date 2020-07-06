@@ -42,10 +42,10 @@ NVIDIAs NVENC offers several different options for bitrate control, such as `CBR
 * **Constant Quality** (CQ) is, like the name implies, a constant quality encoding method with the option of having an upper bitrate limit. This mode could be considered similar to x264s CRF, and achieves comparable quality. It is enabled by setting the `Mode` to any of the VBR options, setting `Buffer Size` and `Target Bitrate` to 0, while setting the `Target Quality` to a value between 0 and 100.
 
 #### Two Pass
-Enables or disables the second pass, which allows for some higher quality but more costly encoding features that rely on CUDA resources and cut more into the game's framerate. In most optimized games keeping this enabled should not cause any significant change, while drastically increasing the quality of the encoded content.
+Enables or disables the second pass, which allows for some higher quality but more costly encoding features that rely on CUDA resources and cut more into the game's framerate. In most optimized games keeping this enabled should not cause any significant change, while drastically increasing the quality of the encoded content. *Requires additional CUDA GPU resources.*
 
 ##### Look Ahead
-The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Values above N (N=8 on Maxwell/Pascal, N=24 on Turing) do not increase quality as much as values up to that point.
+The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Values above N (N=8 on Maxwell/Pascal, N=24 on Turing) do not increase quality as much as values up to that point. *Requires additional CUDA GPU resources.*
 
 #### Adaptive I-Frames
 Adaptively insert I-Frames instead of P- or B-Frames when the use of such a frame would increase quality. Similar to x264s scenecut option, and seems to work fine for streaming services like Twitch and YouTube.
@@ -82,10 +82,10 @@ Quantization parameter values for I/P/B-Frames, which have different meaning dep
 Adaptive Quantization helps improve bitrate distibrution over the frame (Spatial) or multiple frames (Temporal). 
 
 #### Spatial Adaptive Quantization & Strength
-Spatial Adaptive Quantization improves the bitrate distribution and/or quality slightly by redistributing bitrate towards low-complexity (flat, smooth surfaces). In some high-motion games, enabling this actually results in a lower quality - more testing is required. The strength of this redistribution can be controlled in 16 steps using the slider.
+Spatial Adaptive Quantization improves the bitrate distribution and/or quality slightly by redistributing bitrate towards low-complexity (flat, smooth surfaces). In some high-motion games, enabling this actually results in a lower quality - more testing is required. The strength of this redistribution can be controlled in 16 steps using the slider. *Requires additional CUDA GPU resources.*
 
 #### Temporal Adaptive Quantization
-Temporal Adaptive Quantization improves the bitrate distribution and/or quality slightly by favoring I-Frames for low-motion or constant parts of a frame. This improves the quality for those parts, while freeing up some bitrate for the rest of the frame. Enabling this increases the CUDA GPU usage.
+Temporal Adaptive Quantization improves the bitrate distribution and/or quality slightly by favoring I-Frames for low-motion or constant parts of a frame. This improves the quality for those parts, while freeing up some bitrate for the rest of the frame. *Requires additional CUDA GPU resources.*
 
 ### Other Options
 [Options that do not fit into any other category](https://xkcd.com/1077/).
@@ -104,7 +104,7 @@ Controls if B-Frames can be used as reference or not, which has no performance i
 **Requires testing.** Seems to remove reordering delay from certain types of encoding.
 
 #### Weighted Prediction
-Enables weighted prediction which improves quality with luminance changes when no B-Frames are enabled. Enabling this reduces encoder performance, and it is automatically disabled if B-Frames are not set to 0. B-Frames give better quality in almost all cases.
+Enables weighted prediction which improves quality with luminance changes when no B-Frames are enabled. Enabling this reduces encoder performance, and it is automatically disabled if B-Frames are not set to 0. B-Frames give better quality in almost all cases. *Requires additional CUDA GPU resources.*
 
 #### Non-reference P-Frames
 **Requires testing.** Seems to reduce references to some not-so-useful P-Frames. No solid data on this yet.
