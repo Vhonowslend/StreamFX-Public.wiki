@@ -27,7 +27,7 @@ Check the appropriate instruction for your distribution here:
 ## Install
 
 Finally, install it like this:
-`sudo dpkg -i ~/obs-studio/build/obs-studio_20191003-git-1_amd64.deb`
+`sudo dpkg -i ~/obs-studio/build/obs-studio_YYYYMMDD-git-1_amd64.deb` replacing "YYYYMMDD" by the current date (check the name in the folder).
 
 Start the software via your menu, add a source and check the filters for the OBS Stream Effects. That's it!
 
