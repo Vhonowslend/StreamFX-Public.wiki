@@ -25,8 +25,8 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 <td>Latest</td>
 </tr><tr>
 <th>CPU</th>
-<td colspan=3>AMD Ryzen 3 2C/4T<br/>Intel 7th Gen 4C/4T</td>
-<td colspan=3>AMD Ryzen 5 4C/8T<br/>Intel 9th Gen 6C/6T</td>
+<td colspan=3>AMD Ryzen 3 2 Cores / 4 Threads<br/>Intel 7th Gen 4 Cores / 4 Threads</td>
+<td colspan=3>AMD Ryzen 5 3 Cores / 6 Threads<br/>Intel 9th Gen 6 Cores / 6 Threads</td>
 </tr><tr>
 <th>GPU</th>
 <td colspan=6>DirectX 11 or OpenGL 4 capable GPU with 4GB or more VRAM.</td>
