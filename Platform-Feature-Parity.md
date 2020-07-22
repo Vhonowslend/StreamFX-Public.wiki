@@ -42,13 +42,13 @@ StreamFX supports Windows, Linux and Mac out of the box, but may not have all fe
             <td>✔</td>
         </tr>
         <tr>
-            <a href="https://github.com/Xaymar/obs-StreamFX/issues/123"><td colspan=2>FFmpeg Encoders</td>
+            <td colspan=2><a href="https://github.com/Xaymar/obs-StreamFX/issues/123">FFmpeg Encoders</a></td>
             <td>✔</td>
             <td><a href="https://github.com/Xaymar/obs-StreamFX/issues/123">❌</a></td>
             <td><a href="https://github.com/Xaymar/obs-StreamFX/issues/123">◯</a></td></a>
         </tr>
         <tr>
-            <td colspan=2>Mipmapping</td>
+            <td colspan=2><a href="https://github.com/Xaymar/obs-StreamFX/issues/129">Mipmapping</a></td>
             <td>✔</td>
             <td><a href="https://github.com/Xaymar/obs-StreamFX/issues/129">❌</a></td>
             <td><a href="https://github.com/Xaymar/obs-StreamFX/issues/129">❌</a></td>
