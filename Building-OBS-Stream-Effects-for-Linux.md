@@ -24,6 +24,10 @@ Save the file and exit.
 Check the appropriate instruction for your distribution here:
 [https://obsproject.com/wiki/install-instructions#linux-build-directions](https://obsproject.com/wiki/install-instructions#linux-build-directions)
 
+* Follow the build directions related to your system: Red Hat/Fedora, Debian-based (including Ubuntu, Linux Mint...), openSUSE, or even FreeBSD.
+* Recommended option: build it *with browser source*.
+* just skip the `git clone ...` line since you have already cloned OBS.
+
 ## Install
 
 Finally, install it like this:
