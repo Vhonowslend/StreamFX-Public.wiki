@@ -110,3 +110,19 @@ This is an automatically set option, ensure that the user does not see it by set
 Value from 0 to 1 that describes the current expected progress of the transition. The transition must have completed by the time this value reaches 1 or the transition is cut off.
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
+### int32 RandomSeed
+The seed value used for randomization, user controlled. Changing this automatically regenerates all random values.
+
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
+### float4x4 Random
+A matrix containing random values that are generated per-instance, per-activation and per-frame. Use it like this:
+```
+float4 perInst = float4(Random[0][0], Random[1][0], Random[2][0], Random[3][0]);
+float4 perActivation = float4(Random[0][1], Random[1][1], Random[2][1], Random[3][1]);
+float4 perFrame1 = float4(Random[0][2], Random[1][2], Random[2][2], Random[3][2]);
+float4 perFrame2 = float4(Random[0][3], Random[1][3], Random[2][3], Random[3][3]);
+```
+
+This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
