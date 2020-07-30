@@ -37,14 +37,14 @@ There are three methods of packaging: 7Z archives, Zip archives and an automated
 * ZIP archive: `cmake --build "build/flux" --config RelWithDebInfo --target PACKAGE_ZIP`
 * Installer: Open `build/flux/installer.iss` and hit compile.
 
-## Debian-based Linux
+## Linux (Debian, Ubuntu and comparable distros)
 ### Requirements
-* Ubuntu (see Installation)
+* Debian, Ubuntu, or comparable (see Installation)
 * Git
 * CMake 3.12
 * Ninja or make
-* (Ubuntu 18.04) GCC 8 
-* (Ubuntu 19.10) GCC 9 
+* (Ubuntu 18.04) GCC 8, Clang 8
+* (Ubuntu 20.04) GCC 9, Clang 9
 
 ### Steps
 1. Open a Terminal/Shell.
