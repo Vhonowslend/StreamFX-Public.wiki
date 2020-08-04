@@ -33,7 +33,7 @@ Like any other free project, StreamFX relies on donations to be continuously dev
 ### New Encoders
 * [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-Apple-ProRes) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
   Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
-* [NVIDIA NVENC H.264/AVC & H.265/HEVC (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+* [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 
 ## Contributing
