@@ -1,7 +1,7 @@
-# Dynamic Mask Filter
-With the 'Dynamic Mask' filter you can freely mask any source using any other source (or even itself) using any of the channels and various values you can set, and can even be used for very limited multiply blending. 
+# Dynamic Mask Filter ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)
+Dynamic Mask allows to mask any Source or Scene with any other Source or Scene, enabling very complex and stunning effects. Use Red, Green, Blue and Alpha channels separately to create multiple blended sources, or just use it as a live updateable mask for your webcam.
 
-The way it works is really simple and based on the following calculation:
+The calculation used to generate the mask is relatively simple Matrix math. It takes the given configuration options and the input mask source, then calculates a mask out of them. Then it uses a simple multiply operation to generate the final color. The full code for the operation is below:
 
 ```
 mask[R] = (base[R] + value[R][R] * source[R] + value[R][G] * source[G] + value[R][B] * source[B] + value[R] * source[A]) * multiplier[R]
