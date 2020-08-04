@@ -1,0 +1,10 @@
+# Frequently Asked Questions
+There are a number of questions that are so frequent that they've received their own commands on Discord, so this page is to lessen the use of those commands in the hope that someone will actually read this. 
+
+## What OBS software is supported by StreamFX?
+StreamFX supports all forks of OBS Studio that provide both libOBS and obs-frontend-api to plugins, as long as Qt is also being used. For example, OBS Studio and OBS.live will work fine, though the latter is known to cause extra performance loss. Streamlabs OBS is as such not compatible as they do not provide the necessary frontend calls to make the plugin work, and don't support third-party plugins.
+
+## What does ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg), ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg) and ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg) mean?
+* ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg) is used for features that are likely to break setups in unexpected ways and should not be used in production. These features are usually based on new or experimental technology and are likely to just stop working for no reason, or even break everything, and are most likely to change in the future.
+* ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg) means that the feature is considered stable enough for use in production, but not entirely safe. It will still receive new feature additions and likely some feature removels, and as such should not be fully relied on yet.
+* ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg) is used for features which are considered safe to use in production, and will only receive UI/UX improvements as well as updates for newer libOBS versions.
