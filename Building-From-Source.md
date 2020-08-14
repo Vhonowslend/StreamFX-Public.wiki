@@ -1,5 +1,15 @@
 StreamFX supports two modes of building. One is standalone, which has limited platform support, and the other is to build directly with OBS Studio, which has the best platform support. Pick the one that best fits what you need.
 
+# Prerequisites
+You will need the following in order to successfully compile the project.
+
+* A standard compliant C++17 compiler, such as:
+    * Visual Studio 2019
+    * GCC (and MinGW)
+    * Clang
+* CMake 3.16 or newer.
+* Optional: Git
+
 # Building With OBS Studio
 Building with OBS Studio is the easier way to build StreamFX, but it is not compatible with Anti-Cheat solutions that require signed binaries. This is however the best way to contribute to StreamFX as you can directly test changes in the resulting build.
 
