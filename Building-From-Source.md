@@ -27,10 +27,7 @@ Building with OBS Studio is the easier way to build StreamFX, but it is not comp
 The Standalone build method is used to generate distributable packages and is generally inferior to the other build method. However it can be used in extreme cases, and debugging is technically possible but very limited as a lot of context information for OBS Studio will be missing. Remember to clear the build directory often and start the configuration process from scratch, especially when there is a libOBS upgrade.
 
 ## Windows
-### Requirements
-* Git
-* CMake 3.12
-* Visual Studio 2019 (Any)
+### Extra Requirements
 * (Optional) For Packaging only: InnoSetup
 
 ### Steps
@@ -48,28 +45,31 @@ There are three methods of packaging: 7Z archives, Zip archives and an automated
 * Installer: Open `build/flux/installer.iss` and hit compile.
 
 ## Linux (Debian, Ubuntu and comparable distros)
-### Requirements
-* Debian, Ubuntu, or comparable (see Installation)
-* Git
-* CMake 3.12
+### Extra Requirements
 * Ninja or make
-* (Ubuntu 18.04) GCC 8, Clang 8
-* (Ubuntu 20.04) GCC 9, Clang 9
+* Depending on the target platform:
+    * GCC 8 or Clang 8 on Ubuntu 18.04
+    * GCC 9 or Clang 9 on Ubuntu 20.04, Debian Experimental
+    * GCC 10 or Clang 10 on Debian Sid/Unstable
 
 ### Steps
 1. Open a Terminal/Shell.
 2. `sudo apt install build-essential checkinstall cmake git pkg-config libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libqt5x11extras5-dev libswresample-dev libswscale-dev libqt5svg5-dev ninja-build`
-3. Depending on which Debian-based distro you are using:
+3. Depending on which distro you are using:
     * Ubuntu 18.04: `sudo apt install gcc-8 g++-8`
-    * Ubuntu 19.10: `sudo apt install gcc-9 g++-9`
+    * Ubuntu 20.04, Debian Experimental: `sudo apt install gcc-9 g++-9`
+    * Debian Unstable: `sudo apt install gcc-10 g++-10`
 3. Clone StreamFX into a directory of your choice using `git clone --recursive 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
 4. Configure the project using CMake, depending which distro you are using:
     * Ubuntu 18.04:
  `cmake -H. -B"build/flux" -G"Ninja" 
 -DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib" -DCMAKE_CXX_COMPILER=g++-8 -DCMAKE_C_COMPILER=gcc-8`
-    * Ubuntu 19.10:
+    * Ubuntu 20.04, Debian Experimental:
  `cmake -H. -B"build/flux" -G"Ninja" 
 -DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib" -DCMAKE_CXX_COMPILER=g++-9 -DCMAKE_C_COMPILER=gcc-9`
+    * Debian Unstable:
+ `cmake -H. -B"build/flux" -G"Ninja" 
+-DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib" -DCMAKE_CXX_COMPILER=g++-10 -DCMAKE_C_COMPILER=gcc-10`
 5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target install`. If you did everything correctly, you should now have installable binaries in `build/distrib` and can continue with packaging.
 
 ### Packaging
