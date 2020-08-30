@@ -30,11 +30,11 @@ Like any other free project, StreamFX relies on donations to be continuously dev
   Create a mirror of any source without any overhead, and filter both video and audio again.
 
 ### New Encoders
+* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF) ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg)  
+  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 * [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-Apple-ProRes) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
   Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
 * [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
-  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
-* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF) ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 
 ## Contributing
