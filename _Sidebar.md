@@ -14,16 +14,16 @@
 ### Filters
 * [3D Transform](Filter-3D-Transform)
 * [Blur](Filter-Blur)
-* [Color Grade](Filter-Color-Grade)
+* [Color Grading](Filter-Color-Grade)
 * [Displacement Mapping](Filter-Displacement-Mapping)
 * [Dynamic Mask](Filter-Dynamic-Mask)
 * [Nvidia Face Tracking](Filter-Nvidia-Face-Tracking)
 * [SDF Effects](Filter-SDF-Effects)
-* [Shader](Source-Filter-Transition-Shader)
+* [Shaders](Source-Filter-Transition-Shader)
 
 ### Sources
-* [Shader](Source-Filter-Transition-Shader)
+* [Shaders](Source-Filter-Transition-Shader)
 * [Source Mirror](Source-Mirror)
 
 ### Transitions
-* [Shader](Source-Filter-Transition-Shader)
+* [Shaders](Source-Filter-Transition-Shader)
