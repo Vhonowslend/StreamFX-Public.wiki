@@ -8,9 +8,9 @@
 
 ## Features
 ### Encoders
+* [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
 * [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
 * [Nvidia NVENC (via FFmpeg)](Encoder-FFmpeg-NVENC)
-* [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
 
 ### Filters
 * [3D Transform](Filter-3D-Transform)
