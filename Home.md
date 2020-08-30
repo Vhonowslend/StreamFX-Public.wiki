@@ -10,7 +10,6 @@ Like any other free project, StreamFX relies on donations to be continuously dev
 * [Installing the Plugin](Installation)
 
 ## Features
-### New Sources, Filters and Transitions
 * [3D Transform (Filter)](Filter-3D-Transform) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
   Transform any Source or Scene in 3D! *(Not a replacement for a true 3D scene, like in XSplit.)*
 * [Blur (Filter)](Filter-Blur) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
@@ -34,6 +33,8 @@ Like any other free project, StreamFX relies on donations to be continuously dev
 * [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-Apple-ProRes) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
   Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
 * [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
+* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF) ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 
 ## Contributing
