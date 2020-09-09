@@ -44,7 +44,7 @@ NVIDIAs NVENC offers several different options for bitrate control, such as `CBR
 #### Two Pass
 Enables or disables the second pass, which allows for some higher quality but more costly encoding features that rely on CUDA resources and cut more into the game's framerate. In most optimized games keeping this enabled should not cause any significant change, while drastically increasing the quality of the encoded content. *Requires additional CUDA GPU resources.*
 
-##### Look Ahead
+#### Look Ahead
 The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Values above N (N=8 on Maxwell/Pascal, N=24 on Turing) do not increase quality as much as values up to that point. *Requires additional CUDA GPU resources.*
 
 #### Adaptive I-Frames
