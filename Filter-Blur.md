@@ -1,10 +1,13 @@
 # Blur Filter ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)
 With blur you can hide information, create complex glow effects, or just enhance the background of your transparent webcam overlay! Whether you choose to put more focus on yourself by blurring the game behind the webcam, or if you just decide to hide a small area on the screen - the choice is yours! 
 
-## Media
-[![Masked background blur behind overlay](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T04-34-07_obs64_CompetentConcretePipistrelle.png) [![Glowing text using Blur. Color Grading, Groups, Shaders and Source Mirrors](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis.jpg) [![Animated Visualizer](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T06-30-41_vlc_ScientificElderlyLlama-thumbnail.jpg)](https://www.youtube.com/watch?v=zxJU__krk1w&feature=youtu.be)
+## Guides
+* [Easy BLUR EFFECT PLUGIN For ANY OBS SOURCE!](https://www.youtube.com/watch?v=xPnYSYypKPo) by Anilippi
 
-## Options
+## Examples
+* [Dynamic Mask Input](https://www.youtube.com/watch?v=WdtwrsvjfA4) by Xaymar
+
+## Settings
 ### Type
 Selects the kernel type to use for filtering, each has a unique effect on the output image.
 
