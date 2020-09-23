@@ -1,10 +1,11 @@
 # 3D Transform Filter ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)
 The '3D Transform' filter allows you to freely rotate, move, scale and shear a source in its own 3D coordinate system. Note that due to the way OBS Studio works it is not possible to have the 3D coordinate system match the one used to render the scene, that would require modification in OBS Studio itself.
 
-## Media
-[![Thumbnail](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T15-51-56_obs64_GenerousRoyalblueKilldeer.jpg) [![Thumbnail](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T16-16-50_obs64_VengefulVioletredFlee-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-03-31/2020-03-31T16-16-50_obs64_VengefulVioletredFlee.jpg)
+## Guides
+* [3D Chat](https://www.youtube.com/watch?v=XIS4YPGc3qg) by sirClever
+* [Bent Camera](https://www.youtube.com/watch?v=nXGG2-0Hrcc) by nutty
 
-## Options
+## Settings
 ### Camera: Camera (Mode)
 As with most 3D based things, you can choose from two modes: Orthographic and Perspective. Orthographic is mostly used for 2D rendering, while Perspective allows for things like Isometric views and fully 3D scenes. Pick the one that best fits your need.
 
