@@ -2,7 +2,7 @@
 With the new NVIDIA NVENC integration through FFmpeg you can achieve greater recording and stream quality, at no extra expense. Since it simply uses the FFmpeg integration and exposes it to OBS Studio, including all the necessary zero-copy logic, you can switch your stream over, set some parameters, and get started with a higher quality stream right now!
 
 ## Guides
-* [Achieve libx264 slower with NVENC on Turing/Ampere GPUs](https://blog.xaymar.com/2020/06/24/the-art-of-encoding-with-nvidia-turing-nvenc/) by Xaymar
+* [H.264 encoding similar to libx264 slower with 7th Generation NVENC](https://blog.xaymar.com/2020/06/24/the-art-of-encoding-with-nvidia-turing-nvenc/) by Xaymar
 
 ## Settings
 *This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
@@ -117,3 +117,22 @@ Enables weighted prediction which improves quality with luminance changes when n
 
 #### Decoded Picture Buffer Size
 **Requires testing.** 
+
+## Further Information
+### NVENC Generations
+There is conflicting information from NVIDIA and NVIDIA on this. Their own documentation lists only 6 different generations, but their own website says that Turing and Ampere are 7th Generation.
+
+1. Kepler?
+2. Kepler 2nd Gen?
+3. Maxwell
+4. Maxwell 2nd Generation
+5. Pascal
+6. Volta & GTX 1650
+7. TU116, TU106, TU104, TU102
+    * 1650 Super
+    * 1660 and up
+    * 20xx Series
+    * 30xx Series
+8. **Not yet released**
+
+**Sources:** [1](https://en.wikipedia.org/wiki/Nvidia_NVENC#Versions) [2](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix)
