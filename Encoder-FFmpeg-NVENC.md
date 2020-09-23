@@ -1,6 +1,9 @@
 # NVIDIA NVENC (via FFmpeg)
 With the new NVIDIA NVENC integration through FFmpeg you can achieve greater recording and stream quality, at no extra expense. Since it simply uses the FFmpeg integration and exposes it to OBS Studio, including all the necessary zero-copy logic, you can switch your stream over, set some parameters, and get started with a higher quality stream right now!
 
+## Guides
+* [Achieve libx264 slower with NVENC on Turing/Ampere GPUs](https://blog.xaymar.com/2020/06/24/the-art-of-encoding-with-nvidia-turing-nvenc/) by Xaymar
+
 ## Settings
 *This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
 
