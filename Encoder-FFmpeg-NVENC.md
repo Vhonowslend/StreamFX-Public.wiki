@@ -2,7 +2,7 @@
 With the new NVIDIA NVENC integration through FFmpeg you can achieve greater recording and stream quality, at no extra expense. Since it simply uses the FFmpeg integration and exposes it to OBS Studio, including all the necessary zero-copy logic, you can switch your stream over, set some parameters, and get started with a higher quality stream right now!
 
 ## Settings
-*This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](#) to learn more about them.*
+*This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
 
 #### Preset
 Changes the default values for all encoder settings except for a few FFmpeg settings like Bitrate. The default value for fields varies between `-1` or an actual `Default` entry. This can be used as a good baseline to create customized configurations on, as most of the time the `High Quality` preset performs well enough for streaming, while the `High Performance` preset is great for Constant Quantization Parameter (CQP) recording.
