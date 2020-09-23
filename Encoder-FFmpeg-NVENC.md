@@ -128,11 +128,7 @@ There is conflicting information from NVIDIA and NVIDIA on this. Their own docum
 4. Maxwell 2nd Generation
 5. Pascal
 6. Volta & GTX 1650
-7. TU116, TU106, TU104, TU102
-    * 1650 Super
-    * 1660 and up
-    * 20xx Series
-    * 30xx Series
+7. GTX 1650 Super and up, Turing, Ampere
 8. **Not yet released**
 
 **Sources:** [1](https://en.wikipedia.org/wiki/Nvidia_NVENC#Versions) [2](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix)
