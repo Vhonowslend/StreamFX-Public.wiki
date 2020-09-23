@@ -1,15 +1,22 @@
 # Shader Source/Filter/Transition ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) (Experimental)
 StreamFX ships with three different ways to use custom shaders in OBS Studio: Source Shader, Filter Shader and Transition Shader. Each has slightly different usage, but can mostly work with almost the same shader and allows you to easily use your own or someone elses shaders in OBS Studio. Shaders allow for quick iteration and enable some effects that were previously impossible.
 
-## Media
-[![Glowing text using Blur. Color Grading, Groups, Shaders and Source Mirrors](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T05-13-31_obs64_DopeyDarkblueIlladopsis.jpg) [![Animated Visualizer](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T06-30-41_vlc_ScientificElderlyLlama-thumbnail.jpg)](https://www.youtube.com/watch?v=zxJU__krk1w&feature=youtu.be) [![Visualizer with Shaders](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.0001.png)](https://cdn.xaymar.com/private/2020-04-24/2020-04-24T19-36-41.web.mp4)
+## Guides
 
-## Options
+## Examples
+* [Animated Visualizer v0](https://www.youtube.com/watch?v=zxJU__krk1w)
+* [Animated Visualizer v1](https://www.youtube.com/watch?v=HjZtycDo3A0)
+* [Animated Visualizer v2 and glowing Text](https://clips.twitch.tv/CoweringAbnegateCatStinkyCheese)
 
-## Syntax
+## Settings
+TODO
+
+## Writing Shaders
+
+### Syntax
 The `[]` denote optional things, while the `()` denote required things. They are only used to illustrate the structure itself, and must be removed.
 
-### Generic Parameters
+#### Generic Parameters
 ```
 uniform (type) (name)<
   // 'true' to allow Users to see this parameters, 'false' to hide it. Enables invisible parameters which do special things with scripts.
@@ -55,8 +62,7 @@ uniform (type) (name)<
 >[ = (value)];
 ```
 
-
-### Enumeration Parameters
+#### Enumeration Parameters
 A subset of value parameters where the selection is limited to a defined list of values, which can be defined in the shader. This can be useful to have users select from certain behavior instead of requiring them to enter numbers manually. 
 
 Entries in the list are limited to int, float and string, the three basic types of parameters. Vector types will simply act as an array of the basic type, and show a dropdown for each vector part. A float4 for example would allow the user to pick a value for r, g, b and a (or x, y, z and w).
@@ -72,13 +78,13 @@ uniform (type) (name)<
 >[ = (value)];
 ```
 
-## Predefined Parameters
-### float4x4 ViewProj
+### Predefined Parameters
+#### float4x4 ViewProj
 Camera Projection Matrix, must be used in the Vertex Shader. 
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-### float4 Time
+#### float4 Time
 The current time since the creation of the shader, in seconds. 
 
 * x: Time in seconds since the source was created.
@@ -88,7 +94,7 @@ The current time since the creation of the shader, in seconds.
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-### float4 ViewSize
+#### float4 ViewSize
 * x: Width
 * y: Height
 * z: 1. / Width
@@ -96,27 +102,27 @@ This is an automatically set option, ensure that the user does not see it by set
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-### texture2d InputA
+#### texture2d InputA
 Available only to Filters and Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be filtered or transitioned from. 
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-### texture2d InputB
+#### texture2d InputB
 Available only to Transitions, holds a 2D Texture of size `ViewSize.xy` with the content that is to be transitioned to. 
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-### float TransitionTime
+#### float TransitionTime
 Value from 0 to 1 that describes the current expected progress of the transition. The transition must have completed by the time this value reaches 1 or the transition is cut off.
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-### int32 RandomSeed
+#### int32 RandomSeed
 The seed value used for randomization, user controlled. Changing this automatically regenerates all random values.
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-### float4x4 Random
+#### float4x4 Random
 A matrix containing random values that are generated per-instance, per-activation and per-frame. Use it like this:
 ```
 float4 perInst = float4(Random[0][0], Random[1][0], Random[2][0], Random[3][0]);
