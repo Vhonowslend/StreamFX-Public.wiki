@@ -2,6 +2,8 @@
 These are all settings shared between all encoders implemented via FFmpeg.
 
 ## Settings
+All FFmpeg Encoder options have a default value that just accepts whatever FFmpeg thinks the default should be. For number fields, the default value can either be achieved with -1 or 0. This is due to a limitation of the libOBS properties format not allowing us to create complex user friendly UIs.
+
 ### FFmpeg Options
 #### Custom Settings
 Allows you to specify overrides of settings in the format `-key=value -key=value`. For the most part, this enables you to directly copy and paste an FFmpeg encoder command line into this field.
