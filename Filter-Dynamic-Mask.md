@@ -11,8 +11,11 @@ mask[A] = (base[A] + value[A][R] * source[R] + value[A][G] * source[G] + value[A
 color = color * mask
 ```
 
-## Media
-[![Dynamic Mask used to simulate Multiply blending creating a Glow](https://cdn.xaymar.com/private/2020-04-23/2020-04-23T09-30-09_obs64_TrivialStudiousTenrec-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-04-23/2020-04-23T09-30-09_obs64_TrivialStudiousTenrec.png)
+## Guides
+
+## Examples
+* [Smoke Effect v1](https://cdn.discordapp.com/attachments/736542683945762840/736587554069020782/2020-07-25_10-05-53.mp4) by SkeletonBow
+* [Smoke Effect v2](https://cdn.discordapp.com/attachments/736542683945762840/737966502640353320/2020-07-29_05-32-44.mp4) by SkeletonBow
 
 ## Options
 ### Input Source
