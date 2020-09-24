@@ -45,7 +45,7 @@ NVIDIAs NVENC offers several different options for bitrate control, such as `CBR
 * **Constant Quality** (CQ) is, like the name implies, a constant quality encoding method with the option of having an upper bitrate limit. This mode could be considered similar to x264s CRF, and achieves comparable quality. It is enabled by setting the `Mode` to any of the VBR options, setting `Buffer Size` and `Target Bitrate` to 0, while setting the `Target Quality` to a value between 0 and 100.
 
 #### Two Pass
-Enables or disables the second pass, which allows for some higher quality but more costly encoding features that rely on CUDA resources and cut more into the game's framerate. In most optimized games keeping this enabled should not cause any significant change, while drastically increasing the quality of the encoded content. *Requires additional CUDA GPU resources.*
+Enables/Disables a second pass over the frames, which improves bitrate distribution and may increase or decrease quality slightly. This is an expensive feature and should be turned off first if performance is an issue. *Requires additional CUDA GPU resources.*
 
 #### Look Ahead
 The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Values above N (N=8 on Maxwell/Pascal, N=24 on Turing) do not increase quality as much as values up to that point. *Requires additional CUDA GPU resources.*
