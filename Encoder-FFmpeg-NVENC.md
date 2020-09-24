@@ -122,8 +122,8 @@ Enables weighted prediction which improves quality with luminance changes when n
 ### NVENC Generations
 There is conflicting information from NVIDIA and NVIDIA on this. Their own documentation lists only 6 different generations, but their own website says that Turing and Ampere are 7th Generation.
 
-1. Kepler?
-2. Kepler 2nd Gen?
+1. CUDA-based (any GPU)
+2. Kepler
 3. Maxwell
 4. Maxwell 2nd Generation
 5. Pascal
