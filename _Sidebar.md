@@ -1,12 +1,10 @@
 ## [Home](Home)
-* [Platform Feature Parity](Platform-Feature-Parity)
 
-## Guides
+### Guides
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Installation](Installation)
 * [Building from Source](Building-From-Source)
 
-## Features
 ### Encoders
 * [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
 * [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
@@ -28,3 +26,6 @@
 
 ### Transitions
 * [Shaders](Source-Filter-Transition-Shader)
+
+### Other
+* [Platform Feature Parity](Platform-Feature-Parity)
