@@ -20,6 +20,7 @@ Building with OBS Studio is the easier way to build StreamFX, but it is not comp
 3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx` and wait for it to complete.
 4. Edit the `CMakeLists.txt` in the current directory and append `add_subdirectory(streamfx)`.
 5. Configure the OBS Studio project again with CMake.
+    * **MacOS:** It might be necessary to add the definition of `CMAKE_OSX_DEPLOYMENT_TARGET` with a value of `10.15`, see #316.
 6. Build OBS Studio.
 7. Done.
 
