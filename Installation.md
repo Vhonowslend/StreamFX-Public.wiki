@@ -18,7 +18,7 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 </tr><tr>
 <th>OS</th>
 <td>Windows 7<br/>Windows 10 1903</td>
-<td>Ubuntu 18.04<br/>Ubuntu 19.10<br/>(or equivalent Distro)</td>
+<td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
 <td>Latest</td>
 <td>Windows 10 1909<br/>Windows 10 2004</td>
 <td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
