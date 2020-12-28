@@ -20,7 +20,7 @@ The profile determines which features in the codec are supposed to be enabled, w
 Generally it is recommended to either pick `Main` if you're targeting devices around the iPhone 3 timespan, and `High` if you're targeting devices within the last 8 years. If the platform offers transcoding, you can freely choose the `High` profile, with some exceptions (such as Mixer and WebRTC based platforms).
 
 #### Level
-Level determines the maximum macroblocks per second, which limits the resolution and framerate, while also affecting some other things like the maximum number of B-Frames. Ideally this should be left at Automatic, or set to any value equal to or above `4.2`. Note that higher values, especially `5.1` and above require much more recent devices.
+Level determines the maximum macroblocks per second, which limits the resolution and framerate, while also affecting some other things like the maximum number of B-Frames. This setting is best left at `Automatic`, as the encoder knows what the ideal setting is for the given resolution, framerate, profile, tier and bitrate.
 
 ### H265
 Settings exclusive to H.265/HEVC encoding.
