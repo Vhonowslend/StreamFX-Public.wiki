@@ -1,4 +1,4 @@
-# Source Mirror Source ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) (Stable)
+# Source Mirror Source ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)
 Create a clone of any source or scene and filter both video and audio again! This source allows you to create duplicates with their own filters that have a near-zero impact on performance. Audio is slightly delayed due to how libOBS works, you can expect audio to be `(1 / SampleRate) * 1024 seconds` behind.
 
 ## Media
