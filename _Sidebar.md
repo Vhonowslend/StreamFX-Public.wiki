@@ -26,6 +26,3 @@
 
 ### Transitions
 * [Shaders](Source-Filter-Transition-Shader)
-
-### Other
-* [Platform Feature Parity](Platform-Feature-Parity)
