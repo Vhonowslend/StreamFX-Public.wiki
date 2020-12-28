@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 There are a number of questions that are so frequent that they've received their own commands on Discord, so this page is to lessen the use of those commands in the hope that someone will actually read this. 
 
 ## What OBS software is supported by StreamFX?
@@ -8,3 +7,6 @@ StreamFX supports all forks of OBS Studio that provide both libOBS and obs-front
 * ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg) is used for features that are likely to break setups in unexpected ways and should not be used in production. These features are usually based on new or experimental technology and are likely to just stop working for no reason, or even break everything, and are most likely to change in the future.
 * ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg) means that the feature is considered stable enough for use in production, but not entirely safe. It will still receive new feature additions and likely some feature removals, and as such should not be fully relied on yet.
 * ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg) is used for features which are considered safe to use in production, and will only receive UI/UX improvements as well as updates for newer libOBS versions.
+
+## How can I tell that StreamFX has been successfully installed?
+If you're using a recent version, StreamFX will appear in the OBS Studio main menu bar on the next launch of OBS Studio. If it does not appear, you should read the installation guide again and make sure that you've correctly followed it.
