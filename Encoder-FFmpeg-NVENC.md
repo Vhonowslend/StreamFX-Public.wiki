@@ -48,8 +48,20 @@ NVIDIAs NVENC offers several different options for bitrate control, such as `CBR
 #### Two Pass
 Enables/Disables a second pass over the frames, which improves bitrate distribution and may increase or decrease quality slightly. This is an expensive feature and should be turned off first if performance is an issue. *Requires additional CUDA GPU resources.*
 
+##### Performance Reference
+|     | Disabled | Quarter Res | Full Res |
+|----:|---------:|------------:|---------:|
+| FPS |      106 |          82 |       57 |
+|   % |      100 |       77.36 |    53.77 |
+
 #### Look Ahead
 The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Values above N (N=8 on Maxwell/Pascal, N=24 on Turing) do not increase quality as much as values up to that point. *Requires additional CUDA GPU resources.*
+
+##### Performance Reference
+|     |   0 |    >0 |
+|----:|----:|------:|
+| FPS | 106 |    99 |
+|   % | 100 | 93.40 |
 
 #### Adaptive I-Frames
 Adaptively insert I-Frames instead of P- or B-Frames when the use of such a frame would increase quality. Similar to x264s scenecut option, and seems to work fine for streaming services like Twitch and YouTube.
