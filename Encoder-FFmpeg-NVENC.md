@@ -31,6 +31,20 @@ The profile determines which features in the codec are supposed to be enabled, w
 
 Generally it is recommended to either pick `Main` if you're targeting devices around the iPhone 3 timespan, and `High` if you're targeting devices within the last 8 years. If the platform offers transcoding, you can freely choose the `High` profile, with some exceptions (such as Mixer and WebRTC based platforms).
 
+##### Performance Reference
+|               | baseline |  main |  high | high444 |
+|--------------:|---------:|------:|------:|--------:|
+|  FPS (p1, p2) |      108 |   106 |   106 |      74 |
+|             % |      100 | 98.15 | 98.15 |   68.52 |
+| FPS  (p3, p4) |       98 |    98 |    84 |      73 |
+|             % |      100 |   100 | 85.71 |   74.49 |
+|     FPS  (p5) |       80 |    80 |    62 |      61 |
+|             % |      100 |    10 | 77.50 |   76.25 |
+|     FPS  (p6) |       77 |    76 |    60 |      59 |
+|               |      100 | 98.70 | 77.92 |   76.62 |
+|     FPS  (p7) |       56 |    56 |    56 |      56 |
+|             % |      100 |   100 |   100 |     100 |
+
 #### Level
 Level determines the maximum macroblocks per second, which limits the resolution and framerate, while also affecting some other things like the maximum number of B-Frames. This setting is best left at `Automatic`, as the encoder knows what the ideal setting is for the given resolution, framerate, profile, tier and bitrate.
 
