@@ -11,6 +11,18 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 #### Preset
 Changes the default values for all encoder settings except for a few FFmpeg settings like Bitrate. The default value for fields varies between `-1` or an actual `Default` entry. This can be used as a good baseline to create customized configurations on, as most of the time the `High Quality` preset performs well enough for streaming, while the `High Performance` preset is great for Constant Quantization Parameter (CQP) recording.
 
+##### Performance Reference
+| FFmpeg >=4.4 |   p1 |     p2 |    p3 |    p4 |    p5 |    p6 |    p7 |
+|-------------:|-----:|-------:|------:|------:|------:|------:|------:|
+|          FPS |  106 |    106 |    98 |    98 |    79 |    76 |    56 |
+|            % |  100 |    100 | 92.45 | 92.45 | 74.53 | 71.70 | 52.83 |
+
+| FFmpeg <=4.3 | fast | medium |  slow |  hp |    hq |    bd |  ll |  llhq | llhp | lossless | losslesshp |
+|-------------:|-----:|-------:|------:|----:|------:|------:|----:|------:|-----:|---------:|-----------:|
+|          FPS |  106 |     98 |    98 | 106 |    98 |    98 | 106 |    98 |  106 |       48 |         48 |
+|            % |  100 |  92.45 | 92.45 | 100 | 92.45 | 92.45 | 100 | 92.45 |  100 |    45.28 |      45.28 |
+
+
 ### H264
 Settings exclusive to H.264/AVC encoding.
 
