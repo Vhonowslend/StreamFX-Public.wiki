@@ -9,7 +9,7 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
   Transform any Source or Scene in 3D! *(Not a replacement for a true 3D scene, like in XSplit.)*
 * [Blur (Filter)](Filter-Blur) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
   Add a blur to any source to hide unwanted content or create stunning new effects!
-* [Color Grading (Filter)](Filter-Color-Grading) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+* [Color Grading (Filter)](Filter-Color-Grade) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
   Video Editing like Color Grading in your OBS.
 * [Displacement Map (Filter)](Filter-Displacement-Map) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
   Per-pixel displacement with static normal maps.
