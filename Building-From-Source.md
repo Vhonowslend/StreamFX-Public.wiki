@@ -23,8 +23,10 @@ If you're using the scripts meant for continuous integration, you may have to do
 * CMake
 * Visual Studio 2019 or later
 * Optional: Git for Windows
+* Optional: InnoSetup (only for Packaging)
 
 ### Compiling
+1. Download or clone the source code repository.
 
 ### Packaging
 
@@ -35,11 +37,21 @@ If you're using the scripts meant for continuous integration, you may have to do
 * GCC or Clang
 * Optional: git
 
+### Compiling
+1. Download or clone the source code repository.
+
+### Packaging
+
 ## MacOS
 ### Prerequisites
 * CMake
 * Xcode
 * Optional: git
+
+### Compiling
+1. Download or clone the source code repository.
+
+### Packaging
 
 
 
@@ -63,7 +75,6 @@ The Standalone build method is used to generate distributable packages and is ge
 
 ## Windows
 ### Extra Requirements
-* (Optional) For Packaging only: InnoSetup
 
 ### Steps
 1. Open a `git` enabled shell (like git-bash).
