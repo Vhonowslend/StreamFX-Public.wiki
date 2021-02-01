@@ -1,28 +1,62 @@
-StreamFX supports two modes of building. One is standalone, which has limited platform support, and the other is to build directly with OBS Studio, which has the best platform support. Pick the one that best fits what you need.
+The StreamFX project supports two main ways of compiling on most platforms: Standalone and Bundled. Standalone is used to generate shippable packages, while Bundled is used to further develop the plugin and OBS Studio itself. Please note that Standalone building is a luxury, and not guaranteed to work - if it is broken, you're on your own.
 
-# Prerequisites
-You will need the following in order to successfully compile the project.
-
-* A standard compliant C++17 compiler, such as:
-    * Visual Studio 2019
-    * GCC (and MinGW)
-    * Clang
-* CMake 3.16 or newer.
-* Optional: Git
-
-# Building With OBS Studio
-Building with OBS Studio is the easier way to build StreamFX, but it is not compatible with Anti-Cheat solutions that require signed binaries. This is however the best way to contribute to StreamFX as you can directly test changes in the resulting build.
+# Bundled with OBS Studio
+Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
 
 1. [Prepare OBS Studio for building on your platform.](https://obsproject.com/wiki/install-instructions)
-2. Choose if you want the UI additions or not:
-    * Without UI: Go to `<obs studio source>/plugins` in a `git` enabled shell (like git-bash on Windows).
-    * With UI: Go to `<obs studio source>/UI/frontend-plugins` in a `git` enabled shell (like git-bash on Windows).
-3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx` and wait for it to complete.
-4. Edit the `CMakeLists.txt` in the current directory and append `add_subdirectory(streamfx)`.
-5. Configure the OBS Studio project again with CMake.
-    * **MacOS:** It might be necessary to add the definition of `CMAKE_OSX_DEPLOYMENT_TARGET` with a value of `10.15`, see [#316](https://github.com/Xaymar/obs-StreamFX/issues/316).
-6. Build OBS Studio.
-7. Done.
+    - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` to enable full C++17 support in Xcode.
+2. Add StreamFX to the OBS Studio project:
+    1. Navigate to either of these directories:
+         **With UI:** `<obs studio source>/UI/frontend-plugins`
+         **Without UI:** `<obs studio source>/plugins`
+    2. Open a `git` enabled shell (git-bash on windows).
+    3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
+    4. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
+3. Configure the OBS Studio build again.
+4. Done.
+
+If you're using the scripts meant for continuous integration, you may have to do [some additional changes](https://discord.com/channels/348973006581923840/374636084883095554/805715150345732096). The instructions here are primarily intended for building using CMake directly, but may work for other methods as well.
+
+# Standalone
+## Windows
+### Prerequisites
+* CMake
+* Visual Studio 2019 or later
+* Optional: Git for Windows
+
+### Compiling
+
+### Packaging
+
+
+## Linux (Generic)
+### Prerequisites
+* CMake
+* GCC or Clang
+* Optional: git
+
+## MacOS
+### Prerequisites
+* CMake
+* Xcode
+* Optional: git
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Build As Standalone
 The Standalone build method is used to generate distributable packages and is generally inferior to the other build method. However it can be used in extreme cases, and debugging is technically possible but very limited as a lot of context information for OBS Studio will be missing. Remember to clear the build directory often and start the configuration process from scratch, especially when there is a libOBS upgrade.
