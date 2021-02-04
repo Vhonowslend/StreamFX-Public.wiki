@@ -10,7 +10,7 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
 * [Blur (Filter)](Filter-Blur) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
   Add a blur to any source to hide unwanted content or create stunning new effects!
 * [Color Grading (Filter)](Filter-Color-Grade) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
-  Video Editing like Color Grading in your OBS.
+  Professional and fast real-time color grading, just like in your favourite Video Editing software!
 * [Displacement Map (Filter)](Filter-Displacement-Map) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
   Per-pixel displacement with static normal maps.
 * [Dynamic Mask (Filter)](Filter-Dynamic-Mask) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
