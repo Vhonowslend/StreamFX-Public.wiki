@@ -18,79 +18,42 @@ Bundled builds are used for further development of the plugin on any platform, a
 If you're using the scripts meant for continuous integration, you may have to do [some additional changes](https://discord.com/channels/348973006581923840/374636084883095554/805715150345732096). The instructions here are primarily intended for building using CMake directly, but may work for other methods as well.
 
 # Standalone
-## Windows
-### Prerequisites
-* CMake
-* Visual Studio 2019 or later
-* Optional: Git for Windows
-* Optional: InnoSetup (only for Packaging)
-
-### Compiling
-1. Download or clone the source code repository.
-
-### Packaging
-
-
-## Linux (Generic)
-### Prerequisites
-* CMake
-* GCC or Clang
-* Optional: git
-
-### Compiling
-1. Download or clone the source code repository.
-
-### Packaging
-
-## MacOS
-### Prerequisites
-* CMake
-* Xcode
-* Optional: git
-
-### Compiling
-1. Download or clone the source code repository.
-
-### Packaging
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Build As Standalone
-The Standalone build method is used to generate distributable packages and is generally inferior to the other build method. However it can be used in extreme cases, and debugging is technically possible but very limited as a lot of context information for OBS Studio will be missing. Remember to clear the build directory often and start the configuration process from scratch, especially when there is a libOBS upgrade.
+The standalone build method is mainly used for distributable builds, and should be considered a luxury. It is not guaranteed to work or produce functioning output, and if it is broken you should opt for the primary build method instead.
 
 ## Windows
-### Extra Requirements
+### Prerequisites / Dependencies
+- [Visual Studio 2019 (or later)](https://visualstudio.microsoft.com/vs/)
+- [CMake](https://cmake.org/)
+- [Git](https://git-scm.com/download/win)
+- [Qt 5.15.2](https://www.qt.io/)
+- Optional: [LLVM](https://releases.llvm.org/)
+- Optional: [InnoSetup](https://jrsoftware.org/isinfo.php)
 
-### Steps
-1. Open a `git` enabled shell (like git-bash).
-2. Clone StreamFX into a directory of your choice using `git clone 'https://github.com/Xaymar/obs-StreamFX.git' .` and wait for it to complete. 
-3. Clone all submodules with `git submodule update --init --recursive`.
-4. Configure the project using CMake: `cmake -H. -B"build/flux" -G"Visual Studio 16 2019" -A"x64" -T"host=x64" -DOBS_DOWNLOAD=ON -DCMAKE_PACKAGE_NAME=StreamFX -DCMAKE_PACKAGE_PREFIX="build/package" -DCMAKE_INSTALL_PREFIX="build/distrib"`
-5. Finally, build the project with `cmake --build "build/flux" --config RelWithDebInfo --target INSTALL`. If you did everything correctly, you should now have installable binaries in `build/install` and can continue with packaging.
+### Compiling
+1. Clone the repository with submodules:
+  `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
+2. Configure the project with CMake-GUI:
+	1. Click "Browse Source" and select the directory you cloned StreamFX to.
+	2. Click "Browse Build" and select the directory you cloned StreamFX to.
+	3. Append `/build` to the binary directory field.
+	4. Click "Configure", and in the new window click Finish.
+	5. Find the entry called `Qt5_DIR` and adjust it to the where `Qt5Config.cmake` is, like so: `<qt-5.15.2-dir>/lib/cmake/Qt5`.
+		Example: `C:/SDKs/Qt/5.15.2/msvc2019_64/lib/cmake/Qt5`
+	6. Click "Configure" again.
+3. Generate project files for use in Visual Studio:	
+	1. Click "Generate" to generate project files.
+	2. Click "Open Project" and Visual Studio should open.
 
 ### Packaging
-There are three methods of packaging: 7Z archives, Zip archives and an automated installer. The first two can be directly created from within CMake, while the last one requires InnoSetup to be installed and must be manually compiled.
+1. Adjust certain CMake parameters:
+    - The install path `CMAKE_INSTALL_PREFIX` should point at an empty directory.
+	- The packaging path `PACKAGE_PREFIX` should point at an _existing_ empty directory, this will contain the bundles.
+	- Optionally, `STRUCTURE_UNIFIED` can be enabled to generate a package for the unified plugin packaging format.
+2. Build the 'INSTALL' target.
+3. Build the 'PACKAGE_7Z' or 'PACKAGE_ZIP' target.
+4. Optionally, you can now let InnoSetup run the installer.iss file in the build directory.
 
-* 7Z archive: `cmake --build "build/flux" --config RelWithDebInfo --target PACKAGE_7Z`
-* ZIP archive: `cmake --build "build/flux" --config RelWithDebInfo --target PACKAGE_ZIP`
-* Installer: Open `build/flux/installer.iss` and hit compile.
-
-## Linux (Debian, Ubuntu and comparable distros)
+## Linux (Debian, Ubuntu, ...)
 ### Extra Requirements
 * Ninja or make
 * Depending on the target platform:
@@ -129,3 +92,6 @@ There are two methods of packaging: 7Z archives and Zip archives.
     * `-DCMAKE_PACKAGE_NAME=StreamFX` specifies the packaging name to use for zip, 7z and the installer.
     * `-DCMAKE_PACKAGE_PREFIX="build/package"` specifies the location for generated archives.
     * `-DCMAKE_INSTALL_PREFIX="build/distrib"` specifies the location for installable binaries. This should always be a unique directory if you intend to create installable packages, as everything in the directory will be in the package.
+
+## MacOS
+Currently not yet supported
