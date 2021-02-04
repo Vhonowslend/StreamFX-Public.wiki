@@ -39,7 +39,7 @@ Generally it is recommended to either pick `Main` if you're targeting devices ar
 | FPS  (p3, p4) |       98 |    98 |    84 |      73 |
 |             % |      100 |   100 | 85.71 |   74.49 |
 |     FPS  (p5) |       80 |    80 |    62 |      61 |
-|             % |      100 |    10 | 77.50 |   76.25 |
+|             % |      100 |   100 | 77.50 |   76.25 |
 |     FPS  (p6) |       77 |    76 |    60 |      59 |
 |               |      100 | 98.70 | 77.92 |   76.62 |
 |     FPS  (p7) |       56 |    56 |    56 |      56 |
