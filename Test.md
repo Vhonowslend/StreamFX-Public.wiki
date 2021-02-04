@@ -1,0 +1,1 @@
+![StreamFX Logo](https://raw.githubusercontent.com/Xaymar/obs-StreamFX/master/media/logo.png) Can we place text next to the image and if so how much text, will it wrap automatically, does it not do things that we expect, how does github mediawiki do this?
