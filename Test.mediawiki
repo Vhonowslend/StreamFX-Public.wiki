@@ -1,6 +1,4 @@
-<div style="display: block, float: right;">
-__TOC__ 
-</div>
+<div style="display: block, float: right;">__TOC__</div>
 
 == Level 2 ==
 
