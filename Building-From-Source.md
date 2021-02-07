@@ -7,8 +7,8 @@ Bundled builds are used for further development of the plugin on any platform, a
     - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` to enable full C++17 support in Xcode.
 2. Add StreamFX to the OBS Studio project:
     1. Navigate to either of these directories:
-         **With UI:** `<obs studio source>/UI/frontend-plugins`
-         **Without UI:** `<obs studio source>/plugins`
+         - **With UI:** `<obs studio source>/UI/frontend-plugins`
+         - **Without UI:** `<obs studio source>/plugins`
     2. Open a `git` enabled shell (git-bash on windows).
     3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
     4. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
