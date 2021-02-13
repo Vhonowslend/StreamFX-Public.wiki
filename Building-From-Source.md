@@ -11,7 +11,8 @@ Bundled builds are used for further development of the plugin on any platform, a
          - **Without UI:** `<obs studio source>/plugins`
     2. Open a `git` enabled shell (git-bash on windows).
     3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
-    4. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
+    4. Run `git submodule update --init --recursive`.
+    5. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
 3. Configure the OBS Studio build again.
 4. Done.
 
