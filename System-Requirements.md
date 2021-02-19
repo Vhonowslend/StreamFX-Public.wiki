@@ -60,7 +60,7 @@
   <tr>
     <th>OBS Studio</th>
     <td colspan=3>26.0.0 or newer</td>
-    <td colspan=3>[Latest](https://github.com/obsproject/obs-studio/releases/latest)</td>
+    <td colspan=3><a href="https://github.com/obsproject/obs-studio/releases/latest">Latest</a></td>
   </tr>
   <tr>
     <th>Other</th>
