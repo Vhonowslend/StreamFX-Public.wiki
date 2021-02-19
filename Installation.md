@@ -1,12 +1,16 @@
 ## [Please make sure that your System meets the minimum System Requirements!](https://github.com/Xaymar/obs-StreamFX/wiki/System-Requirements)
 If you encounter Issues while your System does not meet the minimum System Requirements, we reserve the right to ignore you as you have also ignored our posted minimum System Requirements. Please do your utmost best to read the [Frequently Asked Questions](Frequently-Asked-Questions), as well as the System Requirements!
 
-# Automated Installation 
+## Automated Installation 
 
 
-# Manual Installation
+## Manual Installation
 
-# [Building from Source](Building)
+
+## [Building from Source](Building)
+
+
+
 
 # Installing StreamFX into OBS Studio
 There are two main ways to install pregenerated binaries, and two ways to compile the plugin yourself. This article goes over the former two, the latter two are explained in the build guide. This guide is also available as a [video tutorial](https://www.youtube.com/watch?v=t5Wf2FybdMg) on YouTube, however the video guide is not a full guide for everything.
