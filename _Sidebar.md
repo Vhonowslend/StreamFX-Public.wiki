@@ -1,4 +1,4 @@
-## [Home](Home)
+# [Home](Home)
 
 ## Guides
 * [Frequently Asked Questions](Frequently-Asked-Questions)
@@ -26,3 +26,8 @@
 
 ## Transitions
 * [Shaders](Source-Filter-Transition-Shader)
+
+# Development
+## Building
+* [Bundled](Building#building-bundled-with-obs-studio)
+* [Standalone](https://github.com/Xaymar/obs-StreamFX/wiki/Building#building-standalone)
