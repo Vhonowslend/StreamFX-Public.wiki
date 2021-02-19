@@ -1,7 +1,7 @@
 ## Minimum
 <table>
   <tr>
-    <th></th>
+    <th>Minimum</th>
     <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-windows.svg" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-linux.svg" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-apple.svg" /><img width=250 height=1 /></th>
@@ -50,10 +50,10 @@
 ## Usable
 <table>
   <tr>
-    <th></th>
-    <th><img src="https://cdn.xaymar.com/icons/os-windows.svg" /></th>
-    <th><img src="https://cdn.xaymar.com/icons/os-linux.svg" /></th>
-    <th><img src="https://cdn.xaymar.com/icons/os-apple.svg" /></th>
+    <th>Usable</th>
+    <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-windows.svg" /><img width=250 height=1 /></th>
+    <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-linux.svg" /><img width=250 height=1 /></th>
+    <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-apple.svg" /><img width=250 height=1 /></th>
   </tr>
   <tr>
     <th>OS</th>
@@ -99,10 +99,10 @@
 ## Recommended
 <table>
   <tr>
-    <th></th>
-    <th><img src="https://cdn.xaymar.com/icons/os-windows.svg" /></th>
-    <th><img src="https://cdn.xaymar.com/icons/os-linux.svg" /></th>
-    <th><img src="https://cdn.xaymar.com/icons/os-apple.svg" /></th>
+    <th>Recommended</th>
+    <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-windows.svg" /><img width=250 height=1 /></th>
+    <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-linux.svg" /><img width=250 height=1 /></th>
+    <th><img width=250 height=1 /><img src="https://cdn.xaymar.com/icons/os-apple.svg" /><img width=250 height=1 /></th>
   </tr>
   <tr>
     <th>OS</th>
