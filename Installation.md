@@ -19,10 +19,10 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 <th>OS</th>
 <td>Windows 7<br/>Windows 10 1903</td>
 <td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-<td>Latest</td>
-<td>Windows 10 1909<br/>Windows 10 2004</td>
+<td>10.15</td>
+<td>Windows 10 20H2</td>
 <td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-<td>Latest</td>
+<td>11.x</td>
 </tr><tr>
 <th>CPU</th>
 <td colspan=3>AMD Ryzen 1000 Series Hexa-Core<br/>Intel 7th Gen Hexa-Core</td>
