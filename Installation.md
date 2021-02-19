@@ -1,57 +1,17 @@
-# Requirements
-<table>
-<tr>
-<th></th>
-<th colspan=3>Minimum</th>
-<th colspan=3>Recommended</th>
-</tr><tr>
-<th></th>
-<th><img src="https://cdn.xaymar.com/icons/os-windows.svg" /></th>
-<th><img src="https://cdn.xaymar.com/icons/os-linux.svg" /></th>
-<th><img src="https://cdn.xaymar.com/icons/os-apple.svg" /></th>
-<th><img src="https://cdn.xaymar.com/icons/os-windows.svg" /></th>
-<th><img src="https://cdn.xaymar.com/icons/os-linux.svg" /></th>
-<th><img src="https://cdn.xaymar.com/icons/os-apple.svg" /></th>
-</tr><tr>
-<th>OS</th>
-<td>Windows 7<br/>Windows 10 1903</td>
-<td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-<td>10.15</td>
-<td>Windows 10 20H2</td>
-<td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-<td>11.x</td>
-</tr><tr>
-<th>CPU</th>
-<td colspan=3>AMD Ryzen 1000 Series Hexa-Core<br/>Intel 7th Gen Hexa-Core</td>
-<td colspan=3>AMD Ryzen 3000 Series Quad-Core<br/>AMD Ryzen 5000 Series Dual Core<br/>Intel 9th Gen Quad-Core<br/>Intel 10th Gen Dual-Core</td>
-</tr><tr>
-<th>GPU</th>
-<td colspan=6>DirectX 11 or OpenGL 4 capable GPU with 4GB or more VRAM.</td>
-</tr><tr>
-<th>RAM</th>
-<td colspan=3>6GB free</td>
-<td colspan=3>12GB free</td>
-</tr><tr>
-<th>Disk Space</th>
-<td colspan=6>Around 50MB free.</td>
-</tr><tr>
-<th>OBS Studio</th>
-<td colspan=6>Always the newest 64-bit version.</td>
-</tr><tr>
-<th>Other</th>
-<td><a href="https://aka.ms/vs/16/release/vc_redist.x64.exe">MSVC 2019 Redist</a></td>
-<td>Qt5<br/>ffmpeg<br/>OpenGL</td>
-<td>-</td>
-<td><a href="https://aka.ms/vs/16/release/vc_redist.x64.exe">MSVC 2019 Redist</a></td>
-<td>Qt5<br/>ffmpeg<br/>OpenGL</td>
-<td>-</td>
-</tr>
-</table>
+# [Please make sure that your System meets the minimum System Requirements!](https://github.com/Xaymar/obs-StreamFX/wiki/System-Requirements)
+If you encounter Issues while your System does not meet the minimum System Requirements, we reserve the right to ignore you as you have also ignored our posted minimum System Requirements. Please do your utmost best to read the [Frequently Asked Questions](Frequently-Asked-Questions), as well as the System Requirements!
 
-*The above numbers show the minimum necessary to run OBS Studio, the plugin(s) and a game at the same time. For multiple PC systems, the minimum requirements are enough to run stable.*
+# Automated Installation 
+
+
+# Manual Installation
+
+# [Building from Source](Building)
 
 # Installing StreamFX into OBS Studio
 There are two main ways to install pregenerated binaries, and two ways to compile the plugin yourself. This article goes over the former two, the latter two are explained in the build guide. This guide is also available as a [video tutorial](https://www.youtube.com/watch?v=t5Wf2FybdMg) on YouTube, however the video guide is not a full guide for everything.
+
+
 
 #### Conflicts
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
@@ -73,5 +33,3 @@ Extract the archives to the directory you installed or extracted OBS Studio to (
 ### ![Linux](https://cdn.xaymar.com/icons/os-linux.svg) Linux 
 Extract the archives to `~/.config/obs-studio/` and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
 
-## From Source ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg)
-[Please visit this page for the guide.](https://github.com/Xaymar/obs-StreamFX/wiki/Building-From-Source)
