@@ -1,7 +1,6 @@
-# ![StreamFX Logo](https://raw.githubusercontent.com/Xaymar/obs-StreamFX/master/media/logo.png)
-Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
+# ![StreamFX Logo](https://raw.githubusercontent.com/Xaymar/obs-StreamFX/master/media/logo.png) [![CI](https://github.com/Xaymar/obs-StreamFX/workflows/CI/badge.svg)](https://github.com/Xaymar/obs-StreamFX/actions) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)
 
-[![CI](https://github.com/Xaymar/obs-StreamFX/workflows/CI/badge.svg)](https://github.com/Xaymar/obs-StreamFX/actions) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)
+Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
 
 ## Enjoying the benefits of StreamFX? Then support it on Github Sponsors or Patreon!
 The StreamFX project is only possible through your support, either as a [translator](https://github.com/Xaymar/obs-StreamFX/issues/36) or as a Supporter on either Patreon or Github. Your support helps keep StreamFX free from Ads, even if it's just translating a few lines per month, or 1$ per month. If continuous support isn't your thing, maybe a one-time donation via [PayPal](https://paypal.me/xaymar) is?
@@ -10,31 +9,31 @@ The StreamFX project is only possible through your support, either as a [transla
 
 ## Features
 ### New Sources/Filters/Transitions
-* [3D Transform (Filter)](Filter-3D-Transform) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
+* [3D Transform (Filter)](Filter-3D-Transform)  
   Transform any Source or Scene in 3D! *(Not a replacement for a true 3D scene, like in XSplit.)*
-* [Blur (Filter)](Filter-Blur) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
+* [Blur (Filter)](Filter-Blur)  
   Add a blur to any source to hide unwanted content or create stunning new effects!
-* [Color Grading (Filter)](Filter-Color-Grade) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+* [Color Grading (Filter)](Filter-Color-Grade)  
   Professional and fast real-time color grading, just like in your favourite Video Editing software!
-* [Displacement Map (Filter)](Filter-Displacement-Map) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
+* [Displacement Map (Filter)](Filter-Displacement-Map)  
   Per-pixel displacement with static normal maps.
-* [Dynamic Mask (Filter)](Filter-Dynamic-Mask) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
+* [Dynamic Mask (Filter)](Filter-Dynamic-Mask)  
   Perform advanced masking on any source with any other source!
-* [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking) ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg)  
+* [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking)  
   Automatically track and zoom to keep your face in the frame! *(Exclusive to NVIDIA RTX GPUs)*
-* [SDF Effects](Filter-SDF-Effects) ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg)  
+* [Signed Distance Field Effects](Filter-SDF-Effects)  
   Add inner and outer shadow, glow and outlines to any source or scene!
-* [Shader](Source-Filter-Transition-Shader) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+* [Shader](Source-Filter-Transition-Shader)  
   Use your own HLSL effect files as a source, filter or transition.
-* [Source Mirror](Source-Mirror) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+* [Source Mirror](Source-Mirror)  
   Create a mirror of any source without any overhead, and filter both video and audio again.
 
 ### New Encoders
-* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF) ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg)  
+* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
-* [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-Apple-ProRes) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+* [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-Apple-ProRes)  
   Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
-* [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)  
+* [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 
 ## Support the StreamFX project!
