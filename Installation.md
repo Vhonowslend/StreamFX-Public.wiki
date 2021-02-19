@@ -32,11 +32,11 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 <td colspan=6>DirectX 11 or OpenGL 4 capable GPU with 4GB or more VRAM.</td>
 </tr><tr>
 <th>RAM</th>
-<td colspan=3>8GB free</td>
-<td colspan=3>16GB free</td>
+<td colspan=3>6GB free</td>
+<td colspan=3>12GB free</td>
 </tr><tr>
 <th>Disk Space</th>
-<td colspan=6>Around 20MB free.</td>
+<td colspan=6>Around 50MB free.</td>
 </tr><tr>
 <th>OBS Studio</th>
 <td colspan=6>Always the newest 64-bit version.</td>
