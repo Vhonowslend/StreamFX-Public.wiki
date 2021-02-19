@@ -37,19 +37,19 @@
   </tr>
   <tr>
     <th>RAM</th>
-    <td colspan=3>8 GiB</td>
-    <td colspan=3>16 GiB</td>
+    <td colspan=3 align=right>8 GiB</td>
+    <td colspan=3 align=right>16 GiB</td>
   </tr>
   <tr>
     <th>GPU</th>
     <td colspan=3>
-      DirectX 11 / OpenGL 4 capable
+      DirectX 11 / OpenGL 4 capable<br />
       Shader Model 5 or newer
       4 GiB VRAM
     </td>
     <td colspan=3>
-      DirectX 11 / OpenGL 4 capable
-      Shader Model 5
+      DirectX 11 / OpenGL 4 capable<br />
+      Shader Model 5<br />
       8 GiB VRAM
     </td>
   </tr>
