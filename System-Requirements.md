@@ -21,9 +21,8 @@
   </tr>
   <tr>
     <th>RAM</th>
-    <td align=right>8 GiB</td>
-    <td align=right>4 GiB</td>
-    <td align=right>4 GiB</td>
+    <td align=center>8 GiB</td>
+    <td align=center colspan=2>4 GiB</td>
   </tr>
   <tr>
     <th>GPU</th>
@@ -72,7 +71,7 @@
   </tr>
   <tr>
     <th>RAM</th>
-    <td colspan=3 align=right>8 GiB</td>
+    <td colspan=3 align=center>8 GiB</td>
   </tr>
   <tr>
     <th>GPU</th>
@@ -123,7 +122,7 @@
   </tr>
   <tr>
     <th>RAM</th>
-    <td colspan=3 align=right>16 GiB</td>
+    <td colspan=3 align=center>16 GiB</td>
   </tr>
   <tr>
     <th>GPU</th>
