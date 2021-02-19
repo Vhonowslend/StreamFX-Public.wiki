@@ -21,7 +21,9 @@
   </tr>
   <tr>
     <th>RAM</th>
-    <td colspan=3 align=right>4 GiB</td>
+    <td align=right>8 GiB</td>
+    <td align=right>4 GiB</td>
+    <td align=right>4 GiB</td>
   </tr>
   <tr>
     <th>GPU</th>
