@@ -1,7 +1,4 @@
-# Installing StreamFX into OBS Studio
-There are two main ways to install pregenerated binaries, and two ways to compile the plugin yourself. This article goes over the former two, the latter two are explained in the build guide. This guide is also available as a [video tutorial](https://www.youtube.com/watch?v=t5Wf2FybdMg) on YouTube, however the video guide is not a full guide for everything.
-
-## Requirements
+# Requirements
 <table>
 <tr>
 <th></th>
@@ -52,6 +49,9 @@ There are two main ways to install pregenerated binaries, and two ways to compil
 </table>
 
 *The above numbers show the minimum necessary to run OBS Studio, the plugin(s) and a game at the same time. For multiple PC systems, the minimum requirements are enough to run stable.*
+
+# Installing StreamFX into OBS Studio
+There are two main ways to install pregenerated binaries, and two ways to compile the plugin yourself. This article goes over the former two, the latter two are explained in the build guide. This guide is also available as a [video tutorial](https://www.youtube.com/watch?v=t5Wf2FybdMg) on YouTube, however the video guide is not a full guide for everything.
 
 #### Conflicts
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
