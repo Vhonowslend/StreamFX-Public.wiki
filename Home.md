@@ -3,6 +3,11 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
 
 [![CI](https://github.com/Xaymar/obs-StreamFX/workflows/CI/badge.svg)](https://github.com/Xaymar/obs-StreamFX/actions) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)
 
+## Already enjoying the benefits of StreamFX? Then support it on Github Sponsors or Patreon!
+The StreamFX project is only possible through your support, either as a [translator](https://github.com/Xaymar/obs-StreamFX/issues/36) or as a Supporter on either Patreon or Github. Your support helps keep StreamFX free from Ads, even if it's just translating a few lines per month, or 1$ per month. If continuous support isn't your thing, maybe a one-time donation via [PayPal](https://paypal.me/xaymar) is?
+
+[![Patreon](https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg)](https://patreon.com/xaymar) [![button-github](https://user-images.githubusercontent.com/437395/106463119-48412400-6497-11eb-9934-baed8e0bdd73.png)](https://github.com/sponsors/xaymar)
+
 ## Features
 ### New Sources/Filters/Transitions
 * [3D Transform (Filter)](Filter-3D-Transform) ![Unstable](https://streamfx.xaymar.com/media/states/state-unstable.svg)  
