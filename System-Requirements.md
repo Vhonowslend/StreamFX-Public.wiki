@@ -78,7 +78,7 @@
 ## Usable
 
 ## Recommended
-<table>
+<table width="100%">
   <tr>
     <th></th>
     <th><img src="https://cdn.xaymar.com/icons/os-windows.svg" /></th>
