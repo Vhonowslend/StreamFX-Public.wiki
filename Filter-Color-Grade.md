@@ -1,4 +1,4 @@
-# Color Grading Filter ![Windows](https://cdn.xaymar.com/icons/os-windows.svg)![Linux](https://cdn.xaymar.com/icons/os-linux.svg)![Mac](https://cdn.xaymar.com/icons/os-apple.svg) ![Stable](https://streamfx.xaymar.com/media/states/state-stable.svg)
+# Color Grading Filter  ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg)
 Professional color grading directly in OBS Studio - control everything from Lift all the way to full color correction, including shadows, midtones and highlights! Fix your washed out webcam colors, or improve the game footage quality live - what you do with it is up to you.
 
 ## Guides
