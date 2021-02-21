@@ -5,9 +5,9 @@ If you encounter Issues while your System does not meet the minimum System Requi
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
 * Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
 
-## Automated Installation
+## Automated Installation ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
 
-### ![Windows](https://cdn.xaymar.com/icons/os-windows.svg) Windows
+### ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
 The installer makes running the plugin easy: [download it from the latest release](https://github.com/Xaymar/obs-StreamFX/releases/latest) and just run it.
 
 On a fresh install it will ask you to accept the GPLv2 license, and then ask where your OBS Studio is located. Usually this is automatically detected if you also used the OBS Studio installer. There might be a message box about directories already existing, which you can safely ignore as that is expected. Now it should install, and if you meet all of the requirements the plugin should load on the next OBS Studio launch!
