@@ -3,6 +3,13 @@ There are a number of questions that are so frequent that they've received their
 ## What OBS software is supported by StreamFX?
 StreamFX supports all forks of OBS Studio that provide both libOBS and obs-frontend-api to plugins, as long as Qt is also being used. For example, OBS Studio and OBS.live will work fine, though the latter is known to cause extra performance loss. Streamlabs OBS is as such not compatible as they do not provide the necessary frontend calls to make the plugin work, and don't support third-party plugins.
 
+## How can I tell what platforms are supported?
+As StreamFX supports multiple platforms natively, we've added the following symbols to the descriptions:
+
+* ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) denotes availability on Windows.
+* ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) denotes availability on Linux.
+* ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) denotes availability on MacOS.
+
 ## What does ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg), ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) and ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) mean?
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) is used for features that are likely to break setups in unexpected ways and should not be used in production. These features are usually based on new or experimental technology and are likely to just stop working for no reason, or even break everything, and are most likely to change in the future.
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) means that the feature is considered stable enough for use in production, but not entirely safe. It will still receive new feature additions and likely some feature removals, and as such should not be fully relied on yet.
