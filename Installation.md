@@ -14,16 +14,13 @@ On a fresh install it will ask you to accept the GPLv2 license, and then ask whe
 
 If you already had StreamFX installed, the installer will skip the directory selection, uninstall the old plugin, and install the new one, performing a full upgrade in place. Note that you will have to close OBS Studio during the update, or you will be in a corrupted state. Once you open up OBS Studio again it should be on the version you chose to upgrade to.
 
-## Manual Installation
+## Manual Installation ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
 The Zip and 7Z archives allow for easy portable installs, and technically even allow for a plugin manager to easily load plugins from arbitraty directories. Download the [latest archives from the releases page](https://github.com/Xaymar/obs-StreamFX/releases/latest) and extract it as shown in the next steps.
 
-### ![Windows](https://cdn.xaymar.com/icons/os-windows.svg) Windows
+### ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
 Extract the archives to the directory you installed or extracted OBS Studio to (usually `C:\Program Files\obs-studio`) and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
 
-### ![Linux](https://cdn.xaymar.com/icons/os-linux.svg) Linux 
+### ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux 
 Extract the archives to `~/.config/obs-studio/` and then launch OBS Studio. If you meet all of the requirements, the plugin should now load.
 
-
-## [Building from Source](Building)
-
-
+## [Building from Source](Building) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
