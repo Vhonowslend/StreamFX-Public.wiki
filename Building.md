@@ -1,5 +1,3 @@
-The StreamFX project supports two main ways of compiling on most platforms: Standalone and Bundled. Standalone is used to generate shippable packages, while Bundled is used to further develop the plugin and OBS Studio itself. Please note that Standalone building is a luxury, and not guaranteed to work - if it is broken, you're on your own.
-
 # Building: Bundled with OBS Studio
 Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
 
