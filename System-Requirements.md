@@ -1,4 +1,4 @@
-## Minimum
+# Minimum
 <table>
   <tr>
     <th><img width=100 height=1 />Minimum</th>
@@ -48,7 +48,7 @@
   </tr>
 </table>
 
-## Usable
+# Usable
 <table>
   <tr>
     <th><img width=100 height=1 />Usable</th>
@@ -97,7 +97,7 @@
   </tr>
 </table>
 
-## Recommended
+# Recommended
 <table>
   <tr>
     <th><img width=100 height=1 />Recommended</th>
