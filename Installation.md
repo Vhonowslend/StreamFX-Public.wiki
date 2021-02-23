@@ -30,11 +30,13 @@ The Zip and 7Z archives allow for easy portable installs, and technically even a
 
 ### ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
 1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
-2. Extract the archive to `/Library/Application Support/obs-studio/plugins`.
-3. Open Finder and go to `/Library/Application Support/obs-studio/plugins/StreamFX/bin`.
-4. Right click (or "command click") on `StreamFX.so` and select `Open`.
-5. In the window that should pop up, select `Open`. If the `Open` option is not there, choose the `Cancel` option - this means we need to add even more steps to MacOS installation.
-6. Done, you can now launch OBS Studio and StreamFX should load.
+2. Open the recently downloaded archive and extract its contents to `/Library/Application Support/obs-studio/plugins/StreamFX`.
+    - Technically the actual directory to extract to is `/Library/Application Support/obs-studio/plugins`, but for some unknown reason Apple decides to hide the top level directory in archives.
+3. Open OBS Studio and wait for it to show a dialog about loading `StreamFX.so`, click cancel, then quit OBS Studio.
+4. Open Finder and go to `/Library/Application Support/obs-studio/plugins/StreamFX/bin`.
+5. Right click (or "command click") on `StreamFX.so` and select `Open`.
+7. In the window that should pop up, select `Open`. If the `Open` option is not there, choose the `Cancel` option - this means we need to add even more steps to MacOS installation.
+8. Done, you can now launch OBS Studio and StreamFX should load.
 
 ## [Building from Source](Building) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 If all other options failed, you can always attempt to build the project from source. While this option is much more difficult for beginners, it allows you to mess with many more things. Perhaps it is your entry into a world of wondering why the code doesn't compile despite it looking correct, and parsing cryptic errors and warnings.
