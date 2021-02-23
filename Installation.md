@@ -33,9 +33,10 @@ The Zip and 7Z archives allow for easy portable installs, and technically even a
 2. Open the recently downloaded archive and extract its contents to `/Library/Application Support/obs-studio/plugins/StreamFX`.
     - Technically the actual directory to extract to is `/Library/Application Support/obs-studio/plugins`, but for some unknown reason Apple decides to hide the top level directory in archives.
 3. Open OBS Studio and wait for it to show a dialog about loading `StreamFX.so`, click cancel, then quit OBS Studio.
-4. Open Finder and go to `/Library/Application Support/obs-studio/plugins/StreamFX/bin`.
-5. Right click (or "command click") on `StreamFX.so` and select `Open`.
-7. In the window that should pop up, select `Open`. If the `Open` option is not there, choose the `Cancel` option - this means we need to add even more steps to MacOS installation.
+4. Open Finder and go to 
+5. Right click (or "command click") on `StreamFX.so` and select `Open`, which should show a window about unverified developer/untrusted binaries.
+7. In the window that appears, select `Open` in order to allow the file to be loaded by other applications.
+    - If the window does not appear, you have to manually tell MacOS that OBS Studio will open it. This can be done with the `Open With` -> `Other...` menu, where you just select `OBS` and hit ok.
 8. Done, you can now launch OBS Studio and StreamFX should load.
 
 ## [Building from Source](Building) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
