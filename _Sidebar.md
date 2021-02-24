@@ -1,8 +1,7 @@
 ## [Home](Home)
-
-### Guides
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Installation](Installation)
+* [System Requirements](System-Requirements)
 
 ### Encoders
 * [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
