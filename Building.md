@@ -91,7 +91,7 @@ As an additional option for building the plugin, it can be built in a "Standalon
     - You can either install it via Homebrew: `brew install qt5`
     - Or download prebuilt Qt5 binaries from [the OBS Project](https://github.com/obsproject/obs-deps/releases/latest).
 3. Start configuring the project.
-    - In `cmake`, use `-H` to point it at the source and `-B` to point it at the build directory.
+    - In `cmake`, use `-S` to point it at the source and `-B` to point it at the build directory.
     - In `cmake-gui`, click "Browse Source" and "Browse Build" to select source and build directory respectively, and then click Configure.
 4. Configure for Qt5:
     - `cmake`: Add `-DQt5_DIR="path to qt5"`, where "path to qt5" is replaced by the actual path.
