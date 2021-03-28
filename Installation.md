@@ -8,11 +8,12 @@ If you encounter Issues while your System does not meet the minimum System Requi
 ## Automated Installation ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 
 ### ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
-The installer makes running the plugin easy: [download it from the latest release](https://github.com/Xaymar/obs-StreamFX/releases/latest) and just run it.
-
-On a fresh install it will ask you to accept the GPLv2 license, and then ask where your OBS Studio is located. Usually this is automatically detected if you also used the OBS Studio installer. There might be a message box about directories already existing, which you can safely ignore as that is expected. Now it should install, and if you meet all of the requirements the plugin should load on the next OBS Studio launch!
-
-If you already had StreamFX installed, the installer will skip the directory selection, uninstall the old plugin, and install the new one, performing a full upgrade in place. Note that you will have to close OBS Studio during the update, or you will be in a corrupted state. Once you open up OBS Studio again it should be on the version you chose to upgrade to.
+1. Download the `.exe` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Windows.
+2. Double-Click the downloaded file to run the Installer.
+    * If Microsoft SmartScreen is Enabled, you will encounter a pop-up titled "Windows protected your PC". This pop-up informs you that the executable you just downloaded is unsigned, and running it comes at no warranty from Microsoft. To continue past it, click `More info` and then `Run anyway`.
+    * If Windows Defender is active, you might encounter another pop-up titled "Open File - Security Warning". This pop-up informs you that the executable you just tried to run is unsigned. To continue click `Run`.
+    * Finally if UAC is Enabled, you will encounter another pop-up titled `User Account Control`. This pop-up informs you that the executable you wanted to run requires Administrator rights to modify the System. The Installer requires Administrator rights due to the default location of plug-ins for OBS Studio being located in a protected directory. In other to continue, click `Yes`.
+3. Follow the Installer as it guides you through the installation.
 
 ### ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
 1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
