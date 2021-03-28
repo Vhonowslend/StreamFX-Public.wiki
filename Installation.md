@@ -5,7 +5,7 @@ If you encounter Issues while your System does not meet the minimum System Requi
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
 * Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
 
-## Automated Installation ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
+## Automated Installation ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 
 ### ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
 The installer makes running the plugin easy: [download it from the latest release](https://github.com/Xaymar/obs-StreamFX/releases/latest) and just run it.
@@ -13,6 +13,12 @@ The installer makes running the plugin easy: [download it from the latest releas
 On a fresh install it will ask you to accept the GPLv2 license, and then ask where your OBS Studio is located. Usually this is automatically detected if you also used the OBS Studio installer. There might be a message box about directories already existing, which you can safely ignore as that is expected. Now it should install, and if you meet all of the requirements the plugin should load on the next OBS Studio launch!
 
 If you already had StreamFX installed, the installer will skip the directory selection, uninstall the old plugin, and install the new one, performing a full upgrade in place. Note that you will have to close OBS Studio during the update, or you will be in a corrupted state. Once you open up OBS Studio again it should be on the version you chose to upgrade to.
+
+### ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
+1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
+2. Option-Click on the .pkg file, then select `Open With` and then select `Installer`.
+   * This will cause a window to appear, asking you to confirm that you want to trust this file. To continue with the guide, you have to select `Open`.
+3. An Installer should now appear, which will guide you through the installation process.
 
 ## Manual Installation ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 The Zip and 7Z archives allow for easy portable installs, and technically even allow for a plugin manager to easily load plugins from arbitrary directories.
