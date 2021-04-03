@@ -93,7 +93,7 @@ The number of frames to "look ahead", achieved by increasing the encoding delay 
 Adaptively insert I-Frames instead of P- or B-Frames when the use of such a frame would increase quality. Similar to x264s scenecut option, and seems to work fine for streaming services like Twitch and YouTube.
 
 #### Adaptive B-Frames
-Adaptively insert B-Frames instead of P-Frames when the use of such a frame would increase quality.
+Adaptively insert B-Frames instead of P-Frames, or P-Frames instead of B-Frames, when the use of such a frame would increase quality.
 
 ### Limits
 All the possible limits for the Rate Control modes.
