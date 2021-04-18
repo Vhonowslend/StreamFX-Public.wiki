@@ -16,8 +16,6 @@ The StreamFX project is only possible through your support, either as a [transla
   Add a blur to any source to hide unwanted content or create stunning new effects!
 * ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Color Grading (Filter)](Filter-Color-Grade)  
   Professional and fast real-time color grading, just like in your favourite Video Editing software!
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Displacement Map (Filter)](Filter-Displacement-Map)  
-  Per-pixel displacement with static normal maps.
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Dynamic Mask (Filter)](Filter-Dynamic-Mask)  
   Perform advanced masking on any source with any other source!
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking)  
