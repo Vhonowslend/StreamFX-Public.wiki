@@ -12,7 +12,6 @@
 * [3D Transform](Filter-3D-Transform)
 * [Blur](Filter-Blur)
 * [Color Grading](Filter-Color-Grade)
-* [Displacement Mapping](Filter-Displacement-Mapping)
 * [Dynamic Mask](Filter-Dynamic-Mask)
 * [Nvidia Face Tracking](Filter-Nvidia-Face-Tracking)
 * [SDF Effects](Filter-SDF-Effects)
