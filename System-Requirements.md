@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <th>OBS Studio</th>
-    <td colspan=3>26.1.x</td>
+    <td colspan=3>27.0.0</td>
   </tr>
   <tr>
     <th>Other</th>
@@ -87,7 +87,7 @@
   </tr>
   <tr>
     <th>OBS Studio</th>
-    <td colspan=3>26.1.x</td>
+    <td colspan=3>27.0.0</td>
   </tr>
   <tr>
     <th>Other</th>
