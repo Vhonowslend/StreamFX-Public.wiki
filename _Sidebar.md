@@ -16,6 +16,8 @@
 * [Nvidia Face Tracking](Filter-Nvidia-Face-Tracking)
 * [SDF Effects](Filter-SDF-Effects)
 * [Shaders](Source-Filter-Transition-Shader)
+* [Video Denoising](Filter-Video-Denoising)
+* [Video Super Resolution](Filter-Video-Super-Resolution)
 
 ### Sources
 * [Shaders](Source-Filter-Transition-Shader)
