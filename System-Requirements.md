@@ -1,7 +1,7 @@
 # Minimum
 <table>
   <tr>
-    <th><img width=100 height=1 />Minimum</th>
+    <th><img width=100 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS" /><img width=250 height=1 /></th>
@@ -51,7 +51,7 @@
 # Usable
 <table>
   <tr>
-    <th><img width=100 height=1 />Usable</th>
+    <th><img width=100 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS" /><img width=250 height=1 /></th>
@@ -100,7 +100,7 @@
 # Recommended
 <table>
   <tr>
-    <th><img width=100 height=1 />Recommended</th>
+    <th><img width=100 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux" /><img width=250 height=1 /></th>
     <th><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS" /><img width=250 height=1 /></th>
