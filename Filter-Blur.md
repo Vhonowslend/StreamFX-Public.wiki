@@ -43,4 +43,4 @@ A gaussian blur kernel where all weights are determined by a normalized gaussian
 An up to 20% faster version of the Gaussian kernel, at the cost of around 50% of quality. Only supports Area and Directional blur, and isn't really worth using when you could be using Dual-Filtering.
 
 ### Dual-Filtering
-A ~98% correct approximation of the Gaussian kernel. It is incredibly lightweight compared to the real thing, and can even run on mobile early mobile GPUs in real time. The size here is set as a power of 2 (`pixels=(2^(Size+1))`), which means that the sizes it can reach are far greater than the sizes you could reach with other types of blur. You should _always_ use this blur type for Area blurring.
+A ~98% correct approximation of the Gaussian kernel. It is incredibly lightweight compared to the real thing, and can even run on mobile early mobile GPUs in real time. The size is set as `pow(pow(2, N), 2)`, so it is very granular in control - however at the same time it is insanely more performant than Gaussian Blur at comparable sizes.
