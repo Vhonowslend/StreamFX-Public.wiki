@@ -1,7 +1,13 @@
 There are a number of questions that are so frequent that they've received their own commands on Discord, so this page is to lessen the use of those commands in the hope that someone will actually read this. 
 
 ## What OBS software is supported by StreamFX?
-StreamFX supports all forks of OBS Studio that provide both libOBS and obs-frontend-api to plugins, as long as Qt is also being used. For example, OBS Studio and OBS.live will work fine, though the latter is known to cause extra performance loss. Streamlabs OBS is as such not compatible as they do not provide the necessary frontend calls to make the plugin work, and don't support third-party plugins.
+StreamFX supports all forks of OBS Studio that provide both libOBS and obs-frontend-api to plugins, as long as Qt is also being used. For example, OBS Studio will work fine. 
+
+### StreamElements OBS.live
+While StreamElements OBS.live works, it is not officially supported, and usually takes several days to weeks before it catches up with the latest release of OBS Studio. If you run into issues using StreamElements OBS.live, the recommendation is to not use StreamElements OBS.live and instead just use the normal OBS Studio client.
+
+### Streamlabs OBS
+As Streamlabs has decided to push their own Ecosystem into the OBS landscape while ignoring the existing ecosystem, Streamlabs OBS ended up incompatible with every third-party plugin by default. You will have to harass their Social Media and Support instead of the StreamFX volunteer support.
 
 ## How can I tell what platforms are supported?
 As StreamFX supports multiple platforms natively, we've added the following symbols to the descriptions:
