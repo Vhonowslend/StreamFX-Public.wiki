@@ -31,16 +31,16 @@ Enables masking which does nothing more than blend between a fully blurred image
 
 ## Kernels (Types, Subtypes)
 ### Box
-The simplest blur kernel in which all pixels have a weight of `1 / Size`. Supports Area, Directional, Rotational and Zoom filtering types.
+Named after its distinctive `Box` like shape, it is very simple to calculate but also does not look great. It supports all filter types.
 
 #### Box Linear
-A 50% faster version of Box blur which does not support Rotational or Zoom filtering types. Prefer this if you only need Area or Directional Blur, as it is visually identical.
+A slightly more optimized version of `Box`, which sacrifices accuracy for a 50% performance gain. It only supports Area and Directional filter types.
 
 ### Gaussian
+
+
 A gaussian blur kernel where all weights are determined by a normalized gaussian bell curve. Supports Area, Directional, Rotation and Zoom filtering types. It is very expensive to use.
 
-#### Gaussian Linear
-An up to 20% faster version of the Gaussian kernel, at the cost of around 50% of quality. Only supports Area and Directional blur, and isn't really worth using when you could be using Dual-Filtering.
 
 ### Dual-Filtering
-A ~98% correct approximation of the Gaussian kernel. It is incredibly lightweight compared to the real thing, and can even run on mobile early mobile GPUs in real time. The size is set as `pow(pow(2, N), 2)`, so it is very granular in control - however at the same time it is insanely more performant than Gaussian Blur at comparable sizes.
+A ~98% correct approximation of the Gaussian kernel. It is incredibly lightweight compared to the real thing, and can even run on mobile early mobile GPUs in real time. The size is set as `pow(2, N)`, so it is very granular in control - however at the same time it is insanely more performant than Gaussian Blur at comparable sizes.
