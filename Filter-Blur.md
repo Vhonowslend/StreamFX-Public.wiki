@@ -37,10 +37,7 @@ Named after its distinctive `Box` like shape, it is very simple to calculate but
 A slightly more optimized version of `Box`, which sacrifices accuracy for a 50% performance gain. It only supports Area and Directional filter types.
 
 ### Gaussian
-
-
-A gaussian blur kernel where all weights are determined by a normalized gaussian bell curve. Supports Area, Directional, Rotation and Zoom filtering types. It is very expensive to use.
-
+The well known Gaussian Blur very often used for cheap cinematic effects, which results in a very smooth image. Supports all filter types, but is extremely expensive to render.
 
 ### Dual-Filtering
-A ~98% correct approximation of the Gaussian kernel. It is incredibly lightweight compared to the real thing, and can even run on mobile early mobile GPUs in real time. The size is set as `pow(2, N)`, so it is very granular in control - however at the same time it is insanely more performant than Gaussian Blur at comparable sizes.
+A very fast approximation of Gaussian Blur which can draw very large blur sizes with ease, but lacks finer controls. The size is controlled in `pow(2, N)` steps, so at a size of 4 it already equals a Gaussian Blur size of 16, while being significantly faster. Should be preferred if fine control over blur size is not required.
