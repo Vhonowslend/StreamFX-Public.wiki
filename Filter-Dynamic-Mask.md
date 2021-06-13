@@ -11,6 +11,14 @@ mask[A] = (base[A] + value[A][R] * source[R] + value[A][G] * source[G] + value[A
 color = color * mask
 ```
 
+<details><summary>Version Information</summary>
+
+**Added:** 0.7.0  
+**Deprecated:** Never  
+**Removed:** Never  
+
+</details>
+
 ## Guides
 
 ## Examples
