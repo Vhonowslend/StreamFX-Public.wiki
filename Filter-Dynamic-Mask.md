@@ -13,7 +13,7 @@ color = color * mask
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.7.0  
+**Added:** 0.7  
 **Deprecated:** Never  
 **Removed:** Never  
 
