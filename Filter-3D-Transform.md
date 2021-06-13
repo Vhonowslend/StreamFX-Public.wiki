@@ -2,6 +2,14 @@
 
 The '3D Transform' filter allows you to freely rotate, move, scale and shear a source in its own 3D coordinate system. Note that due to the way OBS Studio works it is not possible to have the 3D coordinate system match the one used to render the scene, that would require modification in OBS Studio itself.
 
+<details><summary>Version Information</summary>
+
+**Added:** 0.1  
+**Deprecated:** Never  
+**Removed:** Never  
+
+</details>
+
 ## Guides
 * [3D Chat](https://www.youtube.com/watch?v=XIS4YPGc3qg) by sirClever
 * [Bent Camera](https://www.youtube.com/watch?v=nXGG2-0Hrcc) by nutty
