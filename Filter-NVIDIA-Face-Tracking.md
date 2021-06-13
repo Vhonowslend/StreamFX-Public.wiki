@@ -1,5 +1,5 @@
 # NVIDIA Face Tracking (Filter) ![Windows](https://cdn.xaymar.com/icons/os-windows.svg) ![Experimental](https://streamfx.xaymar.com/media/states/state-experimental.svg)
-<Insert helpful blip here>
+Perfectly frame your face without requiring manual cropping, through the power of Machine Learning! This filter simulates what it is like to have a professional camera operator follow your every move on stage, replacing the need to manually crop the video feed.
 
 <details><summary>Version Information</summary>
 
