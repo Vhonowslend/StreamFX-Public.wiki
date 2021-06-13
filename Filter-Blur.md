@@ -1,6 +1,14 @@
 # Blur Filter ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg)
 With blur you can hide information, create complex glow effects, or just enhance the background of your transparent webcam overlay! Whether you choose to put more focus on yourself by blurring the game behind the webcam, or if you just decide to hide a small area on the screen - the choice is yours! 
 
+<details><summary>Version Information</summary>
+
+**Added:** 0.2  
+**Deprecated:** Never  
+**Removed:** Never  
+
+</details>
+
 ## Guides
 * [Easy BLUR EFFECT PLUGIN For ANY OBS SOURCE!](https://www.youtube.com/watch?v=xPnYSYypKPo) by Anilippi
 
