@@ -1,7 +1,13 @@
 # Video Denoising Filter ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
 TODO
 
-**Added in Version:** 0.11
+<details><summary>Version Information</summary>
+
+**Added:** 0.11  
+**Deprecated:** Never  
+**Removed:** Never  
+
+</details>
 
 ## Guides
 
