@@ -1,4 +1,4 @@
-# Video Super Resolution Filter ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
+# Video Super Resolution Filter ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
 TODO
 
 <details><summary>Version Information</summary>
