@@ -1,4 +1,4 @@
-# Video Denoising Filter ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
+# Video Denoising Filter ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
 TODO
 
 <details><summary>Version Information</summary>
