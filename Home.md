@@ -26,6 +26,8 @@ The StreamFX project is only possible through your support, either as a [transla
   Use your own HLSL effect files as a source, filter or transition.
 * ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Source Mirror](Source-Mirror)  
   Create a mirror of any source without any overhead, and filter both video and audio again.
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Video Super-Resolution](Filter-Video-Super-Resolution)  
+  Upscale any Source to any Resolution with the help of Super-Resolution scaling!
 
 ### New Encoders
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF)  
