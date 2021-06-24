@@ -32,5 +32,5 @@ Select which provided upscaler functionality should be used to scale up the foot
 ## NVIDIA Video Super-Resolution, powered by NVIDIA Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
 TODO
 
-Requires a Tensor-capable GPU (Turing 2060 or higher, Ampere 3060 or higher), as well as the latest [NVIDIA Video Effects SDK Redistributable](https://www.nvidia.com/en-gb/geforce/broadcasting/broadcast-sdk/resources/).
+Requires a Tensor-capable GPU (Turing 2060 or higher, Ampere 3060 or higher), as well as the latest [NVIDIA Video Effects SDK Redistributable](https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-sdk/resources/).
 
