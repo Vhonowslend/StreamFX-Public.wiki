@@ -10,7 +10,8 @@ With blur you can hide information, create complex glow effects, or just enhance
 </details>
 
 ## Guides
-* [Easy BLUR EFFECT PLUGIN For ANY OBS SOURCE!](https://www.youtube.com/watch?v=xPnYSYypKPo) by Anilippi
+* [Easy BLUR EFFECT PLUGIN For ANY OBS SOURCE!](https://www.youtube.com/watch?v=xPnYSYypKPo) by Andilippi
+* [INSANE BACKDROP BLUR EFFECT FOR OBS! - Frosted Glass Effect](https://www.youtube.com/watch?v=8CCbQbjHvCU) by Andilippi
 
 ## Examples
 * [Dynamic Mask Input](https://www.youtube.com/watch?v=WdtwrsvjfA4) by Xaymar
