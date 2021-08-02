@@ -12,6 +12,9 @@ StreamFX ships with three different ways to use custom shaders in OBS Studio: So
 ## Guides
 
 ## Examples
+
+(note: links are currently dead)
+
 * [Animated Visualizer v0](https://www.youtube.com/watch?v=zxJU__krk1w)
 * [Animated Visualizer v1](https://www.youtube.com/watch?v=HjZtycDo3A0)
 * [Animated Visualizer v2 and glowing Text](https://clips.twitch.tv/CoweringAbnegateCatStinkyCheese)
