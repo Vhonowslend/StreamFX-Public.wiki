@@ -17,7 +17,7 @@ If you encounter Issues while your System does not meet the minimum System Requi
 
 ### ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
 1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
-2. Option-Click on the .pkg file, then select `Open With` and then select `Installer`.
+2. Option-Click on the .pkg file, then select `Open With` and then select `Installer`. Don't double click it.
    * This will cause a window to appear, asking you to confirm that you want to trust this file. To continue with the guide, you have to select `Open`.
 3. An Installer should now appear, which will guide you through the installation process.
 
