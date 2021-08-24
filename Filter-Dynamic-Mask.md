@@ -11,6 +11,8 @@ mask[A] = (base[A] + value[A][R] * source[R] + value[A][G] * source[G] + value[A
 color = color * mask
 ```
 
+In the above matrix math, the *Base Value* of any Channel is described as `base[#]`. This is then added to the Red/Green/Blue/Alpha *Input Value* of the Channel multiplied by the *Input Source* for the given channel. That step is repeated for all four channels, and then multiplied by the Multiplier for the given channel. Finally the mask is multiplied with the actual Source the filter was applied to, resulting in the masking effect.
+
 <details><summary>Version Information</summary>
 
 **Added:** 0.7  
