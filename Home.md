@@ -30,6 +30,8 @@ The StreamFX project is only possible through your support, either as a [transla
   Upscale any Source to any Resolution with the help of Super-Resolution scaling!
 
 ### New Encoders
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
+  The future of video encoding is here with the software AV1 encoder from AOMedia! Drop to crazy low bitrates while maintaining watchable footage compared to H.264, H.265 and VP9.
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-Apple-ProRes)  
