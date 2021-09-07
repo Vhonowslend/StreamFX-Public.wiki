@@ -12,7 +12,7 @@
 
 ## Settings
 
-### Presets
+### AV1
 
 #### Usage
 The intended usage of the encoder, with each option having its own benefits and drawbacks:
@@ -21,6 +21,56 @@ The intended usage of the encoder, with each option having its own benefits and 
 - **Real Time**: Favor low encoding time over quality, which might result in much worse video quality.
 - **All Intra-Frame**: Encode Intra-Frames only, also known as Intra-only encoding.
 
-#### CPU Usage
-Target CPU usage which the encoder should attempt to reach, with higher CPU usage being linked to higher quality encoding. Note that going too high might end up in extreme amounts of encoding lag and skipped frames.
+#### Profile
 
+#### CPU Usage
+
+### Rate Control
+
+#### Mode
+
+#### Look-Ahead
+
+### Rate Control / Limits
+
+#### Bitrate
+
+#### Bitrate Undershoot
+
+#### Bitrate Overshoot
+
+#### Quality
+
+#### Minimum Quantizer
+
+#### Maximum Quantizer
+
+### Rate Control / Buffer
+
+#### Size
+
+#### Initial Size
+
+#### Optimal Size
+
+### Key-Frame Options
+
+#### Interval Type
+
+#### Interval
+
+### Advanced
+
+#### Threads
+
+#### Per-Row Multi-Threading
+
+#### Tile Columns
+
+#### Tile Rows
+
+### Advanced / Tune
+
+#### Metric
+
+#### Content
