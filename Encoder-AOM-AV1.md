@@ -13,7 +13,6 @@
 ## Settings
 
 ### AV1
-
 #### Usage
 The intended usage of the encoder, with each option having its own benefits and drawbacks:
 
@@ -26,13 +25,11 @@ The intended usage of the encoder, with each option having its own benefits and 
 #### CPU Usage
 
 ### Rate Control
-
 #### Mode
 
 #### Look-Ahead
 
 ### Rate Control / Limits
-
 #### Bitrate
 
 #### Bitrate Undershoot
@@ -46,7 +43,6 @@ The intended usage of the encoder, with each option having its own benefits and 
 #### Maximum Quantizer
 
 ### Rate Control / Buffer
-
 #### Size
 
 #### Initial Size
@@ -54,14 +50,13 @@ The intended usage of the encoder, with each option having its own benefits and 
 #### Optimal Size
 
 ### Key-Frame Options
-
 #### Interval Type
 
 #### Interval
 
 ### Advanced
-
 #### Threads
+Controls the maximum number of threads allocated by the AOM library for encoding, with the real number of threads potentially being lower than the specified amount. Leaving this at 0 automatically calculates the ideal maximum number of threads based on the machine it runs on.
 
 #### Per-Row Multi-Threading
 
@@ -70,7 +65,6 @@ The intended usage of the encoder, with each option having its own benefits and 
 #### Tile Rows
 
 ### Advanced / Tune
-
 #### Metric
 
 #### Content
