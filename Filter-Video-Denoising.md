@@ -1,1 +1,1 @@
-# Moved: [Denoising](Denoising)
+**Moved:** [Denoising](Denoising)
