@@ -1,1 +1,1 @@
-**Moved:** [Upscaling](Upscaling)
+**Moved:** [Upscaling (Filter)](Filter-Upscaling)
