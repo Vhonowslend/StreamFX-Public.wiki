@@ -11,11 +11,11 @@
 
 ### Filters
 * [3D Transform](Filter-3D-Transform)
+* [Auto-Framing](Filter-Auto-Framing)
 * [Blur](Filter-Blur)
 * [Color Grading](Filter-Color-Grade)
 * [Denoising](Filter-Denoising)
 * [Dynamic Mask](Filter-Dynamic-Mask)
-* [Nvidia Face Tracking](Filter-Nvidia-Face-Tracking)
 * [SDF Effects](Filter-SDF-Effects)
 * [Shaders](Source-Filter-Transition-Shader)
 * [Upscaling](Filter-Upscaling)
