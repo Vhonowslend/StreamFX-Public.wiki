@@ -1,5 +1,5 @@
-# Video Super-Resolution (Filter) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
-Upscale any content to higher resolution(s) with Super-Resolution! Whether it's a cheap Camera, low res game content, old stream recordings or even Art, Super-Resolution can help you achieve that extra bit of High Definition in your scenes. 
+# Upscaling (Filter) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
+Supercharge your content with high quality upscaling with many different algorithms! Whether it's a cheap Camera, low res game content, old stream recordings or even Art, this filter can help you achieve that extra bit of High Definition in your scenes. 
 
 **⚠ This feature is not available if none of the supported Super-Resolution providers are available. ⚠**
 
