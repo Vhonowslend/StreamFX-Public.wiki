@@ -1,0 +1,1 @@
+**Moved:** [Auto-Framing (Filter)](Filter-Auto-Framing)
