@@ -1,1 +1,1 @@
-**Moved:** [Denoising](Denoising)
+**Moved:** [Denoising (Filter)](Filter-Denoising)
