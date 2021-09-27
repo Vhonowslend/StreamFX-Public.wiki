@@ -13,12 +13,12 @@
 * [3D Transform](Filter-3D-Transform)
 * [Blur](Filter-Blur)
 * [Color Grading](Filter-Color-Grade)
+* [Denoising](Filter-Denoising)
 * [Dynamic Mask](Filter-Dynamic-Mask)
 * [Nvidia Face Tracking](Filter-Nvidia-Face-Tracking)
 * [SDF Effects](Filter-SDF-Effects)
 * [Shaders](Source-Filter-Transition-Shader)
-* [Video Denoising](Filter-Video-Denoising)
-* [Video Super-Resolution](Filter-Video-Super-Resolution)
+* [Upscaling](Filter-Upscaling)
 
 ### Sources
 * [Shaders](Source-Filter-Transition-Shader)
