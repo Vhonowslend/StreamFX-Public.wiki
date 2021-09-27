@@ -11,23 +11,25 @@ The StreamFX project is only possible through your support, either as a [transla
 ## Features
 ### New Sources/Filters/Transitions
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [3D Transform (Filter)](Filter-3D-Transform)  
-  Transform any Source or Scene in 3D! *(Not a replacement for a true 3D scene, like in XSplit.)*
+  Transform any Source or Scene in 3D! *(Does not replace a true 3D scene! Use XSplit, vMix or other tools for that.)*
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Auto-Framing](Filter-Auto-Framing)  
+  Automatically track and zoom to keep your face in the frame!
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Blur (Filter)](Filter-Blur)  
   Add a blur to any source to hide unwanted content or create stunning new effects!
 * ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Color Grading (Filter)](Filter-Color-Grade)  
   Professional and fast real-time color grading, just like in your favourite Video Editing software!
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Denoising](Filter-Denoising)  
+  Clear up noisy footage and give your Sources a higher quality look!
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Dynamic Mask (Filter)](Filter-Dynamic-Mask)  
   Perform advanced masking on any source with any other source!
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [NVIDIA Face Tracking](Filter-NVIDIA-Face-Tracking)  
-  Automatically track and zoom to keep your face in the frame! *(Exclusive to NVIDIA RTX GPUs)*
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Signed Distance Field Effects](Filter-SDF-Effects)  
   Add inner and outer shadow, glow and outlines to any source or scene!
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Shader](Source-Filter-Transition-Shader)  
   Use your own HLSL effect files as a source, filter or transition.
 * ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Source Mirror](Source-Mirror)  
   Create a mirror of any source without any overhead, and filter both video and audio again.
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Video Super-Resolution](Filter-Video-Super-Resolution)  
-  Upscale any Source to any Resolution with the help of Super-Resolution scaling!
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Upscaling](Filter-Upscaling)  
+  Upscale any Source to any Resolution, to gain that extra bit of HD!
 
 ### New Encoders
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
