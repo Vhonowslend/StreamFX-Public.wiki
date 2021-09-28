@@ -1,5 +1,7 @@
 # Denoising Filter ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
-TODO
+Tired of noisy output from your Camera? Then look no further than this filter! It reduces noise while leaving most of the details in tact, perfect for your no-light streams, IRL walks or any other kind of noisy footage.
+
+**⚠ This feature is not available if none of the supported Super-Resolution providers are available. ⚠**
 
 <details><summary>Version Information</summary>
 
