@@ -14,12 +14,15 @@ Tired of noisy output from your Camera? Then look no further than this filter! I
 ## Guides
 
 ## Settings
+### NVIDIA® Denoising
+#### Strength
+How strong should the denoising effect be? Weaker effects preserve texture more, while stronger effects may turn a rough surface into a perfectly smooth one. 
 
 ### Advanced
 #### Provider
 Select which provided denoising functionality should be used to clean up the footage. See further down for the available denoising providers.
 
 ## Supported Providers
-### NVIDIA Video Noise Removal, powered by NVIDIA Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
+### NVIDIA® Denoising, powered by NVIDIA® Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
 Requires a Tensor capable GPU, such as Turing or Ampere. Only available when the correct [NVIDIA Video Effects SDK Redistributable](https://www.nvidia.com/en-gb/geforce/broadcasting/broadcast-sdk/resources/) is installed.
 
