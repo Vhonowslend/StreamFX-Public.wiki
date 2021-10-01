@@ -16,8 +16,6 @@ Supercharge your content with high quality upscaling with many different algorit
 ## Settings
 
 ### NVIDIA® Video Super-Resolution
-Available when the chosen Provider is "NVIDIA Video Super-Resolution".
-
 #### Strength
 How strongly should the effect be applied? Stronger effects require cleaner, less noisy inputs to look good, while lower values may not look quite as good with a high quality input.
 
