@@ -15,7 +15,7 @@ Supercharge your content with high quality upscaling with many different algorit
 
 ## Settings
 
-### NVIDIA Video Super-Resolution
+### NVIDIA® Video Super-Resolution
 Available when the chosen Provider is "NVIDIA Video Super-Resolution".
 
 #### Strength
@@ -29,5 +29,5 @@ The scale of the output in percent, with high values also limiting the maximum i
 Select which provided upscaler functionality should be used to scale up the footage. See further down for the available super resolution providers.
 
 # Supported Providers
-## NVIDIA Video Super-Resolution, powered by NVIDIA Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
+## NVIDIA® Video Super-Resolution, powered by NVIDIA® Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
 Enhance your video quality with AI! This provider can upscale content to 4K as well as remove encoding artifacts, so you can always get great quality regardless of the source. Requires a Tensor-capable GPU (Turing 2060 or higher, Ampere 3060 or higher), as well as the latest [NVIDIA Video Effects SDK Redistributable](https://www.nvidia.com/broadcast-sdk-resources/).
