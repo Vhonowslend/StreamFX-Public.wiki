@@ -186,7 +186,6 @@ You can measure impact of options this way:
 
 1. Generate a colored noise file which usually is problematic for every encoder:
     ```
-    ffmpeg -hide_banner -f lavfi -i color=#7e7e7e:size=3840x2160:rate=60:duration=60s,noise=alls=100:allf=t+u,format=nv12 -c:v ffv1 E:\yuv.yuv
     ffmpeg -hide_banner -f lavfi -y -i color=#7e7e7e:size=3840x1080:rate=60:duration=60s,noise=alls=100:allf=t+u -color_range pc -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v ffv1 <path to file>.mov
     ```
 2. Test each option for impact with the following command (adjust as necessary):
