@@ -184,12 +184,13 @@ There is conflicting information from NVIDIA and NVIDIA on this. Their own docum
 ### Performance Measurements
 You can measure impact of options this way:
 
-1. Generate a raw YUV file onto a super fast M.2 SSD, ideally capable of raw transfer speed of more than 2 GiB/s:
+1. Generate a colored noise file which usually is problematic for every encoder:
     ```
-    ffmpeg -hide_banner -f lavfi -i color=white:size=3840x2160:rate=60:duration=60s,noise=alls=100:allf=t+u,format=nv12 -c:v rawvideo E:\yuv.yuv
+    ffmpeg -hide_banner -f lavfi -i color=#7e7e7e:size=3840x2160:rate=60:duration=60s,noise=alls=100:allf=t+u,format=nv12 -c:v ffv1 E:\yuv.yuv
+    ffmpeg -hide_banner -f lavfi -y -i color=#7e7e7e:size=3840x1080:rate=60:duration=60s,noise=alls=100:allf=t+u -color_range pc -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v ffv1 <path to file>.mov
     ```
 2. Test each option for impact with the following command (adjust as necessary):
     ```
-    ffmpeg -hide_banner -s 3840x2160 -r 60 -pix_fmt nv12 -i E:\yuv.yuv -c:v h264_nvenc -preset p7 -tune hq -g 120 -b:v 20000k -maxrate 20000k -bufsize 40000k -rc cbr -rc-lookahead 32 -multipass 2 -no-scenecut 0 -b_adapt 1 -spatial-aq 1 -temporal-aq 1 -nonref_p 1 -aq-strength 7 -b_ref_mode middle -bf 4 -f null -
+    ffmpeg -hide_banner -i <path to file>.mov -c:v h264_nvenc -preset p7 -tune hq -g 120 -b:v 20000k -maxrate 20000k -bufsize 40000k -rc cbr -rc-lookahead 32 -multipass 2 -no-scenecut 0 -b_adapt 1 -spatial-aq 1 -temporal-aq 1 -nonref_p 1 -aq-strength 7 -b_ref_mode middle -bf 4 -f null -
     ```
 3. Write down the fps=# part after encoding is done.
