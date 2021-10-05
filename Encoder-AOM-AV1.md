@@ -1,7 +1,5 @@
 # AV1 (via AOM) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
 
-### ⚠ AV1 encoding requires a recent FFmpeg version with AV1 support! ⚠
-While the encoder itself does not require FFmpeg, OBS Studio uses FFmpeg to mux output files. This means that you will need to replace your system or app-specific FFmpeg version with one that support AV1 muxing. At the time of writing this, OBS Studio does not ship with an FFmpeg version that supports AV1 muxing. [A guide for upgrading FFmpeg is available here.](Guide-OBS-Studio-FFmpeg-Upgrade)
 
 <details><summary>Version Information</summary>
 
@@ -10,6 +8,9 @@ While the encoder itself does not require FFmpeg, OBS Studio uses FFmpeg to mux 
 **Removed:** Never  
 
 </details>
+
+### ⚠ AV1 encoding requires a recent FFmpeg version with AV1 support! ⚠
+While the encoder itself does not require FFmpeg, OBS Studio uses FFmpeg to mux output files. This means that you will need to replace your system or app-specific FFmpeg version with one that support AV1 muxing. At the time of writing this, OBS Studio does not ship with an FFmpeg version that supports AV1 muxing. [A guide for upgrading FFmpeg is available here.](Guide-OBS-Studio-FFmpeg-Upgrade)
 
 ## Guides
 
