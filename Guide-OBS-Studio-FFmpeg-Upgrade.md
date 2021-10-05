@@ -1,6 +1,9 @@
 # How to upgrade OBS Studio's FFmpeg
 In order to support some of its features, OBS Studio opted to use an [older FFmpeg version with some patches](https://github.com/obsproject/FFmpeg/tree/n4.2.4-plus-srt-and-flv-fixes), built without many of the FFmpeg features. While this does mean a smaller installation size, it also means you are missing out on new features, fixes and improvements that come with newer versions and full builds of FFmpeg. But that doesn't restrict you from modifying your own OBS Studio towards the future!
 
+### ⚠ This is a destructive process with potential harsh side effects! ⚠
+Modifying core OBS Studio files without rebuilding OBS Studio entirely is a dangerous process that voids all support promises the authors of OBS Studio and StreamFX make. Only do this if you actually know what you're doing, such as with portable OBS Studio versions instead of system-wide ones.
+
 ## Windows ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
 ### FFmpeg 4.4
 0. Ensure OBS Studio has been closed first.
