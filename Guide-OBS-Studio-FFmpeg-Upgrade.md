@@ -8,7 +8,7 @@ In order to support some of its features, OBS Studio opted to use an [older FFmp
 2. In the OBS Studio installation directory, now enter `bin` and then `64bit`.
 3. Verify that `avcodec-58.dll` exists in this directory, if so you can continue with step 4.
 4. Download FFmpeg version 4.4 **shared GPLv3** from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) or [BtbN](https://github.com/BtbN/FFmpeg-Builds/releases).
-5. From the archive, only extract matching `.dll` files into the directory you opened in step 2, and replace all.
+5. From the archive, only extract `.dll` files into the directory you opened in step 2, and replace all matching files.
 6. Now launch OBS Studio and enjoy the updated FFmpeg with all the "optional" components and features!
 
 ## Linux ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
