@@ -1,4 +1,4 @@
-## [Home](Home)
+# [Home](Home)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Installation](Installation)
 * [System Requirements](System-Requirements)
@@ -27,10 +27,10 @@
 ### Transitions
 * [Shaders](Source-Filter-Transition-Shader)
 
-## Guides
+# Guides
 * [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
 
-## Development
+# Development
 ### Building
 * [Bundled](Building#building-bundled-with-obs-studio)
 * [Standalone](https://github.com/Xaymar/obs-StreamFX/wiki/Building#building-standalone)
