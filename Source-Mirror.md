@@ -3,9 +3,13 @@ Create a clone of any source or scene and filter both video and audio again! Thi
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.4  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.4     |
+| Unstable   | N/A     |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
