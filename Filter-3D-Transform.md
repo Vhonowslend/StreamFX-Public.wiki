@@ -4,9 +4,13 @@ The '3D Transform' filter allows you to freely rotate, move, scale and shear a s
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.1  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.1     |
+| Unstable   | 0.8     |
+| Stable     | 0.11    |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
