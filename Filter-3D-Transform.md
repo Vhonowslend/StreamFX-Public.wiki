@@ -65,3 +65,43 @@ Enables or disables Mip-mapping which can reduce unwanted aliasing on transforme
 
 #### Rotation Order
 The order in which the rotation matrices are applied to the mesh. Can have drastic effects on the result of the rotation settings.
+
+## Scripting
+Everything you need to know to control this with Scripts.
+
+### Settings
+- int `Camera.Mode`   
+    `0`: Orthographic
+    `1`: Perspective
+    `2`: Corner Pin
+- float `Camera.FieldOfView`
+- float `Position.X`
+- float `Position.Y`
+- float `Position.Z`
+- float `Scale.X`
+- float `Scale.Y`
+- float `Shear.X`
+- float `Shear.Y`
+- float `Rotation.X`
+- float `Rotation.Y`
+- float `Rotation.Z`
+- int `Rotation.Order`  
+    `0`: X, then Y, then Z
+    `1`: X, then Z, then Y
+    `2`: Y, then X, then Z
+    `3`: Y, then Z, then X
+    `4`: Z, then X, then Y
+    `5`: Z, then Y, then X
+- float `Corners.TopLeft.X`
+- float `Corners.TopLeft.Y`
+- float `Corners.TopRight.X`
+- float `Corners.TopRight.Y`
+- float `Corners.BottomLeft.X`
+- float `Corners.BottomLeft.Y`
+- float `Corners.BottomRight.X`
+- float `Corners.BottomRight.Y`
+- bool `Mipmapping`
+
+### Signals
+
+### Procedures
