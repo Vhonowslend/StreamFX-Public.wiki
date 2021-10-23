@@ -15,23 +15,53 @@ The '3D Transform' filter allows you to freely rotate, move, scale and shear a s
 * [Bent Camera](https://www.youtube.com/watch?v=nXGG2-0Hrcc) by nutty
 
 ## Settings
-### Camera: Camera (Mode)
-As with most 3D based things, you can choose from two modes: Orthographic and Perspective. Orthographic is mostly used for 2D rendering, while Perspective allows for things like Isometric views and fully 3D scenes. Pick the one that best fits your need.
+### Camera
 
-### Camera: Field of View
-The FOV slider is only available in Perspective mode, and can be used to further distort and scale the 3D scene used for the filter. By default it is set to 90 which will perfectly fit the input source.
+#### Mode
+How should the mesh for transformation be generated and rendered?
 
-### Position
-The position in 3D space, relative to its own coordinate system. The position is not relative to the global coordinate system in libOBS due to several limitations which make this impossible.
+|         Mode | Description                                                                                                          | Camera Origin |
+|-------------:|----------------------------------------------------------------------------------------------------------------------|---------------|
+|   Corner Pin | Directly define the mesh to render.                                                                                  | `(0, 0, 0)`   |
+| Orthographic | Used for 2D Rendering. This generates a mesh based on given Parameters and renders it using Orthographic projection. | `(0, 0, 0)`   |
+|  Perspective | Used for 3D Rendering. This generates a mesh based on given Parameters and renders it using Perspective projection.  | `(0, 0, -1)`  |
 
-### Rotation
-The rotation in 3D space, relative to its own coordinate system.
+#### Field of View
+Horizontal FOV for the Perspective Camera in ° (Degrees). A Field of View of 90° will fit the original mesh perfectly.
 
-### Scale
-The scale in 2D space, relative to its transformed coordinate system.
+### Parameters
+Available with Perspective or Orthographic projection. Parameters are applied in the order shown here.
 
-### Shear
-The shearing in 2D space, relative to its transformed coordinate system.
+#### Position
+The position of the generated mesh center in World Space. X is Left/Right, Y is Up/Down, Z is Forward/Backward.
 
-### Mipmapping
-Enables mipmapping which helps reduce the aliasing effect on scaled up and scaled down versions of the source, such as when the source is rotated. This can drastically help improve output quality, at a massive render time cost due to dynamically regenerating mip maps each frame. It should be used sparingly and only on important sources, such as chat.
+#### Scale
+The scale of the generated mesh, relative to the original size. The default of `(100%, 100%)` is the same size as the original input.
+
+#### Shear
+The shear factor of the generated mesh, relative to the unscaled size of the input. X controls horizontal shear, Y controls vertical shear.
+
+#### Rotation
+The rotation of the generated mesh in ° (Degrees). The default of `(0°, 0°, 0°)` will face the Camera.
+
+### Corners
+Available with Corner Pin.
+
+#### Top Left
+Relative coordinates of the Top Left corner in % (Percent). The default of `(-100%, -100%)` is the top left corner of the filter.
+
+#### Top Right
+Relative coordinates of the Top Right corner in % (Percent). The default of `(100%, -100%)` is the top right corner of the filter.
+
+#### Bottom Left
+Relative coordinates of the Bottom Left corner in % (Percent). The default of `(-100%, 100%)` is the bottom left corner of the filter.
+
+#### Bottom Right
+Relative coordinates of the Bottom Right corner in % (Percent). The default of `(100%, 100%)` is the bottom right corner of the filter.
+
+### Advanced
+#### Mip-mapping
+Enables or disables Mip-mapping which can reduce unwanted aliasing on transformed sources. As this generates new mip-maps per frame with takes some amount of GPU time, it should be used sparingly and only when needed.
+
+#### Rotation Order
+The order in which the rotation matrices are applied to the mesh. Can have drastic effects on the result of the rotation settings.
