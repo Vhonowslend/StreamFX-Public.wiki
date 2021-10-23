@@ -4,6 +4,7 @@ Tired of noisy output from your Camera? Then look no further than this filter! I
 **⚠ This feature is not available if none of the supported providers are available. ⚠**
 
 <details><summary>Version Information</summary>
+
 | Status     | Version |
 |------------|---------|
 | Added      | 0.11    |
