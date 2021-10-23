@@ -71,9 +71,9 @@ Everything you need to know to control this with Scripts.
 
 ### Settings
 - int `Camera.Mode`   
-    `0`: Orthographic
-    `1`: Perspective
-    `2`: Corner Pin
+    `0`: Orthographic  
+    `1`: Perspective  
+    `2`: Corner Pin  
 - float `Camera.FieldOfView`
 - float `Position.X`
 - float `Position.Y`
@@ -86,12 +86,12 @@ Everything you need to know to control this with Scripts.
 - float `Rotation.Y`
 - float `Rotation.Z`
 - int `Rotation.Order`  
-    `0`: X, then Y, then Z
-    `1`: X, then Z, then Y
-    `2`: Y, then X, then Z
-    `3`: Y, then Z, then X
-    `4`: Z, then X, then Y
-    `5`: Z, then Y, then X
+    `0`: X, then Y, then Z  
+    `1`: X, then Z, then Y  
+    `2`: Y, then X, then Z  
+    `3`: Y, then Z, then X  
+    `4`: Z, then X, then Y  
+    `5`: Z, then Y, then X  
 - float `Corners.TopLeft.X`
 - float `Corners.TopLeft.Y`
 - float `Corners.TopRight.X`
