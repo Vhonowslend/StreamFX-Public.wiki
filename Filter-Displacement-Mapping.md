@@ -2,8 +2,12 @@ The Displacement Map filter will be removed in a future release once texture sup
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.1  
-**Deprecated:** 0.7  
-**Removed:** 0.11  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.1     |
+| Unstable   | N/A     |
+| Stable     | N/A     |
+| Deprecated | 0.7     |
+| Removed    | 0.11    |
 
 </details>
