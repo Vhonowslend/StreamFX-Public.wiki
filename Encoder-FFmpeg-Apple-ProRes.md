@@ -3,9 +3,13 @@ Apple ProRes is a high quality intermediate codec used for insanely fast editing
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.8  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.8     |
+| Unstable   | 0.9     |
+| Stable     | 0.10    |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
