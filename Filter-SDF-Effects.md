@@ -8,8 +8,12 @@ Note that the SDF filter can be quite GPU intensive so keep an eye on GPU usage 
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.5  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.5     |
+| Unstable   | N/A     |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
