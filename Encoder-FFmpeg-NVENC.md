@@ -3,9 +3,13 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.8  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.8     |
+| Unstable   | 0.9     |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
