@@ -31,6 +31,8 @@ The StreamFX project is only possible through your support, either as a [transla
   Create a mirror of any source without any overhead, and filter both video and audio again.
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Upscaling](Filter-Upscaling)  
   Upscale any Source to any Resolution, to gain that extra bit of HD!
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Virtual Greenscreen](Filter-Virtual-Greenscreen)  
+  No Greenscreen? No Problem! With this filter you can say good bye to the bulky green cloth.
 
 ### New Encoders
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
