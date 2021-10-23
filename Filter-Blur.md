@@ -3,9 +3,13 @@ With blur you can hide information, create complex glow effects, or just enhance
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.2  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.2     |
+| Unstable   | 0.8     |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
