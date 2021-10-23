@@ -15,9 +15,13 @@ In the above matrix math, the *Base Value* of any Channel is described as `base[
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.7  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.7     |
+| Unstable   | N/A     |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
