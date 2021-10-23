@@ -19,6 +19,7 @@
 * [SDF Effects](Filter-SDF-Effects)
 * [Shaders](Source-Filter-Transition-Shader)
 * [Upscaling](Filter-Upscaling)
+* [Virtual Greenscreen](Filter-Virtual-Greenscreen)
 
 ### Sources
 * [Shaders](Source-Filter-Transition-Shader)
