@@ -6,8 +6,8 @@ Create a clone of any source or scene and filter both video and audio again! Thi
 | Status     | Version |
 |------------|---------|
 | Added      | 0.4     |
-| Unstable   | N/A     |
-| Stable     | N/A     |
+| Unstable   | 0.7     |
+| Stable     | 0.8     |
 | Deprecated | N/A     |
 | Removed    | N/A     |
 
