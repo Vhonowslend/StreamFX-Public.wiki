@@ -3,9 +3,13 @@ StreamFX ships with three different ways to use custom shaders in OBS Studio: So
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.5  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.5     |
+| Unstable   | N/A     |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
