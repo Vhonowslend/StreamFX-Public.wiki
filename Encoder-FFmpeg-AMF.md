@@ -3,9 +3,13 @@
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.10  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.10    |
+| Unstable   | 0.10    |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
