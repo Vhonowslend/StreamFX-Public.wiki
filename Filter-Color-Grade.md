@@ -2,10 +2,13 @@
 Professional color grading directly in OBS Studio - control everything from Lift all the way to full color correction, including shadows, midtones and highlights! Fix your washed out webcam colors, or improve the game footage quality live - what you do with it is up to you.
 
 <details><summary>Version Information</summary>
-
-**Added:** 0.7.1  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.7.1   |
+| Unstable   | 0.9     |
+| Stable     | 0.10    |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
