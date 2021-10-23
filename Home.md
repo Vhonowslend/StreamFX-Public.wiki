@@ -11,7 +11,7 @@ The StreamFX project is only possible through your support, either as a [transla
 
 ## Features
 ### New Sources/Filters/Transitions
-* ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [3D Transform (Filter)](Filter-3D-Transform)  
+* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [3D Transform (Filter)](Filter-3D-Transform)  
   Transform any Source or Scene in 3D! *(Does not replace a true 3D scene! Use XSplit, vMix or other tools for that.)*
 * ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Auto-Framing](Filter-Auto-Framing)  
   Automatically track and zoom to keep your face in the frame!
