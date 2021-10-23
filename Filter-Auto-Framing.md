@@ -3,9 +3,13 @@ Perfectly frame your face without requiring manual cropping, through the power o
 
 <details><summary>Version Information</summary>
 
-**Added:** 0.8  
-**Deprecated:** Never  
-**Removed:** Never  
+| Status     | Version |
+|------------|---------|
+| Added      | 0.8     |
+| Unstable   | N/A     |
+| Stable     | N/A     |
+| Deprecated | N/A     |
+| Removed    | N/A     |
 
 </details>
 
