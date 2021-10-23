@@ -1,5 +1,5 @@
 # AV1 (via AOM) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
-
+The (current) future of video encoding makes its debut into StreamFX with libAOM. 
 
 <details><summary>Version Information</summary>
 
