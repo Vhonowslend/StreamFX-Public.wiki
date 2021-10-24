@@ -6,7 +6,7 @@ All FFmpeg Encoder options have a default value that just accepts whatever FFmpe
 
 ### FFmpeg Options
 #### Custom Settings
-Allows you to specify overrides of settings in the format `-key=value -key=value`. For the most part, this enables you to directly copy and paste an FFmpeg encoder command line into this field.
+Allows you to specify settings in the format `-key=value -key=value` to enhance or override settings shown in the UI. The settings available to you to configure is everything of the used encoder plus everything defined by AVCodecContext.
 
 #### Number of Threads
 Specifies the _maximum_ number of threads that an Encoder may use, if it has threading capabilities. This option will be hidden for encoders which don't use threads or manage their own threads entirely.
