@@ -5,7 +5,7 @@ Perfectly frame your face without requiring manual cropping, through the power o
 
 | Status     | Version |
 |------------|---------|
-| Added      | 0.8     |
+| Added      | 0.11    |
 | Unstable   | N/A     |
 | Stable     | N/A     |
 | Deprecated | N/A     |
