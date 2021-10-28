@@ -14,9 +14,6 @@ Professional color grading directly in OBS Studio - control everything from Lift
 
 ## Guides
 
-## Examples
-* [Audio Visualizer with Glow](https://www.youtube.com/watch?v=zxJU__krk1w&feature=youtu.be)
-
 ## Settings
 All options are applied in the order they appear in, which means that you may need multiple color grading filters in order to do everything.
 
