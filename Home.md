@@ -11,27 +11,27 @@ The StreamFX project is only possible through your support, either as a [transla
 
 ## Features
 ### New Sources/Filters/Transitions
-* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [3D Transform](Filter-3D-Transform)  
+* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [3D Transform (Filter)](Filter-3D-Transform)  
   Transform any Source or Scene in 3D! *(Does not replace a true 3D scene! Use XSplit, vMix or other tools for that.)*
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Auto-Framing](Filter-Auto-Framing)  
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Auto-Framing (Filter)](Filter-Auto-Framing)  
   Automatically track and zoom to keep your face in the frame!
-* ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Blur](Filter-Blur)  
+* ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Blur (Filter)](Filter-Blur)  
   Add a blur to any source to hide unwanted content or create stunning new effects!
-* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Color Grading](Filter-Color-Grade)  
+* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Color Grading (Filter)](Filter-Color-Grade)  
   Professional and fast real-time color grading, just like in your favourite Video Editing software!
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Denoising](Filter-Denoising)  
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Denoising (Filter)](Filter-Denoising)  
   Clear up noisy footage and give your Sources a higher quality look!
-* ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Dynamic Mask](Filter-Dynamic-Mask)  
+* ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [Dynamic Mask (Filter)](Filter-Dynamic-Mask)  
   Perform advanced masking on any source with any other source!
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Signed Distance Field Effects](Filter-SDF-Effects)  
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Signed Distance Field Effects (Filter)](Filter-SDF-Effects)  
   Add inner and outer shadow, glow and outlines to any source or scene!
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Shader](Source-Filter-Transition-Shader)  
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Shader (Source, Filter, Transition)](Source-Filter-Transition-Shader)  
   Use your own HLSL effect files as a source, filter or transition.
-* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Source Mirror](Source-Mirror)  
+* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Source Mirror (Source)](Source-Mirror)  
   Create a mirror of any source without any overhead, and filter both video and audio again.
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Upscaling](Filter-Upscaling)  
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Upscaling (Filter)](Filter-Upscaling)  
   Upscale any Source to any Resolution, to gain that extra bit of HD!
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Virtual Greenscreen](Filter-Virtual-Greenscreen)  
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [Virtual Greenscreen (Filter)](Filter-Virtual-Greenscreen)  
   No Greenscreen? No Problem! With this filter you can say good bye to the bulky green cloth.
 
 ### New Encoders
