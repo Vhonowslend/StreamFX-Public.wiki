@@ -30,7 +30,7 @@ Ideal if you only need to track a single face and don't expect to show more peop
 When one person just isn't enough, there's Group tracking. It allows tracking many people at once with high accuracy, and combines all tracked people into a single massive frame. Great for couch-coop, talk shows, multi-person podcasts, etc. The limit on how many people can be tracked depends on the Hardware and Provider used. **(Only available with Providers that support multiple regions of interest.)**
 
 #### Frequency
-How often should Tracking be performed? Lower values increase tracking precision, but also increase system usage.
+The frequency of Tracking, in `s`econds or `Hz` (default if not specified). Lower frequencies reduce system usage, but also decrease tracking quality. Tracking quality can be balanced out with prediction and smoothing.
 
 ### Motion Options
 Motion related options.
