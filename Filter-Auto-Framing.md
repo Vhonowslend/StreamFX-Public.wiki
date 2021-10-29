@@ -17,6 +17,28 @@ Perfectly frame your face without requiring manual cropping, through the power o
 
 ## Options
 
+### Tracking Options
+
+#### Mode
+
+#### Frequency
+
+### Motion Options
+
+#### Smoothing
+
+#### Prediction
+
+### Framing Options
+
+#### Stability
+
+#### Padding
+
+#### Offset
+
+#### Aspect Ratio
+
 ### Advanced
 #### Provider
 Select which provided upscaler functionality should be used to scale up the footage. See further down for the available tracking providers.
