@@ -18,16 +18,16 @@ Automatically frame your face, through the power of Machine Learning! This filte
 ## Options
 
 ### Tracking Options
-All options related to Tracking and Tracking capabilities.
+Any option related to Tracking.
 
 #### Mode
-Tracking can be done in several modes, each with their own advantages and drawbacks. 
+The filter supports multiple Tracking modes, each with their own advantages and drawbacks. Depending on what kind of stream or layout you're planning, either mode may be work for you.
 
 ##### Solo
-Ideal for creators which don't need to have more than a single person be in the video feed. This mode tracks only a single face, and depending on the Provider might improve stability of tracking drastically.
+Ideal if you only need to track a single face and don't expect to show more people in the video frame. Depending on the Provider used, this mode may be more lightweight while also being more precise compare to other modes.
 
 ##### Group
-If one is not enough, Group tracking combines many people into one frame with relatively high accuracy. Great for couch-coop with video feeds.
+When one person just isn't enough, there's Group tracking. It allows tracking many people at once with high accuracy, and combines all tracked people into a single massive frame. Great for couch-coop, talk shows, multi-person podcasts, etc. The limit on how many people can be tracked depends on the Hardware and Provider used.
 
 #### Frequency
 How often Tracking should be performed (in seconds)? Lower values increase tracking precision, but also increase system usage.
