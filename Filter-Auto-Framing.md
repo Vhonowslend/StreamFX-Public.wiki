@@ -21,7 +21,7 @@ Automatically frame your face, through the power of Machine Learning! This filte
 Any option related to Tracking.
 
 #### Mode
-The filter supports multiple Tracking modes, each with their own advantages and drawbacks. Depending on what kind of stream or layout you're planning, either mode may be work for you.
+The filter supports multiple Tracking modes, each with their own advantages and drawbacks. Depending on what kind of stream or layout you're planning, either mode may work for you.
 
 ##### Solo
 Ideal if you only need to track a single face and don't expect to show more people in the video frame. Depending on the Provider used, this mode may be more lightweight while also being more precise compare to other modes.
