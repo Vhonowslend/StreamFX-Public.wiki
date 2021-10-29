@@ -27,7 +27,7 @@ The filter supports multiple Tracking modes, each with their own advantages and 
 Ideal if you only need to track a single face and don't expect to show more people in the video frame. Depending on the Provider used, this mode may be more lightweight while also being more precise compare to other modes.
 
 ##### Group
-When one person just isn't enough, there's Group tracking. It allows tracking many people at once with high accuracy, and combines all tracked people into a single massive frame. Great for couch-coop, talk shows, multi-person podcasts, etc. The limit on how many people can be tracked depends on the Hardware and Provider used.
+When one person just isn't enough, there's Group tracking. It allows tracking many people at once with high accuracy, and combines all tracked people into a single massive frame. Great for couch-coop, talk shows, multi-person podcasts, etc. The limit on how many people can be tracked depends on the Hardware and Provider used. **(Only available with Providers that support multiple regions of interest.)**
 
 #### Frequency
 How often should Tracking be performed? Lower values increase tracking precision, but also increase system usage.
@@ -45,6 +45,7 @@ How much motion should be predicted when movement is detected (in Percent)? This
 Framing related options.
 
 #### Stability
+An additional level of smoothing and prediction, but applied to the final frame. Can further hide imperfections that are normally not visible to the human eye.
 
 #### Padding
 The padding for each tracked frame in `px` or `%`, with the latter being relative to the tracked frame size.
