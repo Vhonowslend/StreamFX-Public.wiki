@@ -62,4 +62,4 @@ Select which provided tracking functionality should be used to scale up the foot
 
 # Supported Providers
 ## NVIDIA® Face Tracking, powered by NVIDIA® Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
-Requires a Tensor-capable GPU (Turing 2060 or higher, Ampere 3060 or higher), as well as the latest [NVIDIA AR SDK Redistributable](https://www.nvidia.com/broadcast-sdk-resources/).
+Supports 'Group' mode with up to 8 people. Requires a Tensor-capable GPU (Turing 2060 or higher, Ampere 3060 or higher), as well as the latest [NVIDIA AR SDK Redistributable](https://www.nvidia.com/broadcast-sdk-resources/).
