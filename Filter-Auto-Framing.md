@@ -36,11 +36,10 @@ How often Tracking should be performed? Lower values increase tracking precision
 Motion related options.
 
 #### Smoothing
-
+How much smoothing should be applied to detected movement (in Percent)? Very small movements not visible to the human eye can end up being very distracting when they are picked up, which can be filtered out with smoothing.
 
 #### Prediction
-Motion prediction can be used to improve the accuracy of tracking significantly when the frequency of tracking is lower than the framerate.
-
+How much motion should be predicted when movement is detected (in Percent)? This can significantly improve the quality of tracking when the frequency of tracking is reduced, but too much will have a negative impact on tracking quality.
 
 ### Framing Options
 Framing related options.
