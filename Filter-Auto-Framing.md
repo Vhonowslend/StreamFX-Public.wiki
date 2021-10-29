@@ -54,7 +54,7 @@ The padding for each tracked frame in `px` or `%`, with the latter being relativ
 The offset for each tracked frame in `px` or `%`, with the latter being relative to the tracked frame size.
 
 #### Aspect Ratio
-Ideal Aspect Ratio for the framed area which will contain all tracked people. Can be selected from a drop down or manually entered in either `X:Y` or as `X` where `X` is the result of `X/Y`. If left empty, will default to the Aspect Ratio of the source the filter was applied to.
+Ideal Aspect Ratio for the framed area which will contain all tracked people. Can be selected from a drop down or manually entered as either `X:Y` or as `X` where `X` is the result of `X/Y`. If left empty, will default to the Aspect Ratio of the source the filter was applied to.
 
 ### Advanced
 #### Provider
