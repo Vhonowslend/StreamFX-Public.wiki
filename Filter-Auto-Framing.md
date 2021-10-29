@@ -45,7 +45,7 @@ How much motion should be predicted when movement is detected (in Percent)? This
 Framing related options.
 
 #### Stability
-An additional level of smoothing and prediction, but applied to the final frame. Can further hide imperfections that are normally not visible to the human eye.
+How much smoothing should be applied to the final frame? This can further reduce visible artifacts from imperceptible movements, but too high values may have significantly more negative impact than motion smoothing would. 
 
 #### Padding
 The padding for each tracked frame in `px` or `%`, with the latter being relative to the tracked frame size.
