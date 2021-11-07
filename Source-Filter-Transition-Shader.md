@@ -26,7 +26,8 @@ StreamFX ships with three different ways to use custom shaders in OBS Studio: So
 ## Settings
 TODO
 
-## Writing Shaders
+## Shader Language
+The Shader integration uses OBS's Shading Language, [which is documented here](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language). The Shader integration uses specific uniforms as well as annotations to determine what something is.
 
 ### Syntax
 The `[]` denote optional things, while the `()` denote required things. They are only used to illustrate the structure itself, and must be removed.
