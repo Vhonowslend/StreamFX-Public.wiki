@@ -60,4 +60,22 @@ A limited subset of semantics are supported, other keywords will not work.
 | `TEXCOORD` | `TEXCOORD`    | Metadata only | Either `float32`, `float32[2]` or `float32[4]`. |
 | `VERTEXID` | `VERTEXID`    | Metadata only |                                                 |
 
+## Sampler States
+A sampler state controls how a texture is sampled by future operations on it. Sampler States are global and can't be passed as parameters or modified while the vertex or fragment shader run. Sampler Sates have the following settings:
+
+##### `Filter`
+| Name                              | Magnification | Minification | Mip-Mapping |
+|-----------------------------------|---------------|--------------|-------------|
+| `Point`, `MIN_MAG_MIP_POINT`      | Point         | Point        | Point       |
+| `Linear`, `MIN_MAG_MIP_LINEAR`    | Linear        | Linear       | Linear      |
+| `MIN_MAG_POINT_MIP_LINEAR`        | Point         | Point        | Linear      |
+| `MIN_POINT_MAG_LINEAR_MIP_POINT`  | Linear        | Point        | Point       |
+| `MIN_POINT_MAG_MIP_LINEAR`        | Linear        | Point        | Linear      |
+| `MIN_LINEAR_MAG_MIP_POINT`        | Point         | Linear       | Point       |
+| `MIN_LINEAR_MAG_POINT_MIP_LINEAR` | Point         | Linear       | Linear      |
+| `MIN_MAG_LINEAR_MIP_POINT`        | Linear        | Linear       | Point       |
+##### `AddressU`, `AddressV` and `AddressW`
+##### `MinLOD` and `MaxLOD`
+##### `MaxAnisotropy`
+##### `BorderColor`
 
