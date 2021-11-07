@@ -154,6 +154,16 @@ The baseline for the shader language libOBS uses is HLSL, [for which you can fin
 ### Data
 Similar to HLSL, OBS-SL supports storage, transfer and modification of data.
 
+#### Storage Specifiers
+Storage specifiers seem to only be used by the OpenGL backend.
+
+| Name      | DirectX | OpenGL    | Notes |
+|-----------|---------|-----------|-------|
+| `uniform` |         | `uniform` |       |
+| `const`   |         | `const`   |       |
+| `inout`   |         | `inout`   |       |
+| `out`     |         | `out`     |       |
+
 #### Types
 | Name            | DirectX        | OpenGL          |
 |-----------------|----------------|-----------------|
@@ -176,18 +186,8 @@ Similar to HLSL, OBS-SL supports storage, transfer and modification of data.
 | `texture_rect`  | N/A            | `sampler2DRect` |
 | `sampler_state` | `SamplerState` | Metadata only   |
 
-### Arrays
+#### Arrays
 At the time of writing this, Arrays are only supported when DirectX is being used by libOBS. The [patch](https://github.com/obsproject/obs-studio/pull/4864) to make it available in OpenGL was retracted at the request of the current OBS Project team.
-
-### Storage Specifiers
-Storage specifiers seem to only be used by the OpenGL backend.
-
-| Name      | DirectX | OpenGL    | Notes |
-|-----------|---------|-----------|-------|
-| `uniform` |         | `uniform` |       |
-| `const`   |         | `const`   |       |
-| `inout`   |         | `inout`   |       |
-| `out`     |         | `out`     |       |
 
 ### Keywords
 A limited subset of keywords are supported, other keywords may work if they match across both langauges.
@@ -198,7 +198,7 @@ A limited subset of keywords are supported, other keywords may work if they matc
 | `TARGET`   | `SV_Target`   | N/A                 |
 | `VERTEXID` | `SV_VertexID` | `uint(gl_VertexID)` |
 
-### Vertex/Fragment Input/Output Semantics
+### Input/Output Semantics
 A limited subset of semantics are supported, other keywords will not work.
 
 | Name       | DirectX       | OpenGL        | Notes                                           |
