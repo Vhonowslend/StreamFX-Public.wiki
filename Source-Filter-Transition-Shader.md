@@ -147,3 +147,26 @@ float4 perFrame2 = float4(Random[0][3], Random[1][3], Random[2][3], Random[3][3]
 ```
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
+
+## libOBS Semi-HLSL
+libOBS works with a customized version of HLSL that is not quite compliant with official HLSL for any DirectX version. It attempts to make sure that the shaders compile fine in all of its supported Graphics APIs, and sacrifices functionality and versatility for it. This means that many effects that would be easily possible with HLSL or GLSL directly will not work 
+
+### Types
+| Name            | DirectX        | OpenGL          |
+|-----------------|----------------|-----------------|
+| `float`         | `float`        | `float`         |
+| `float2`        | `float2`       | `vec2`          |
+| `float3`        | `float3`       | `vec3`          |
+| `float4`        | `float4`       | `vec4`          |
+| `float3x3`      | `float3x3`     | `mat3x3`        |
+| `float3x4`      | `float3x4`     | `mat3x4`        |
+| `float4x4`      | `float4x4`     | `mat4x4`        |
+| `int`           | `int`          | `int`           |
+| `int2`          | `int2`         | `ivec2`         |
+| `int3`          | `int3`         | `ivec3`         |
+| `int4`          | `int4`         | `ivec4`         |
+| `texture2d`     | `Texture2D`    | `sampler2D`     |
+| `texture3d`     | `Texture3D`    | `sampler3D`     |
+| `texture_cube`  | `TextureCube`  | `samplerCube`   |
+| `texture_rect`  | N/A            | `sampler2DRect` |
+| `sampler_state` | `SamplerState` | Metadata only   |
