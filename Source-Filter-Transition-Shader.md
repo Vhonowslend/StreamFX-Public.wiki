@@ -177,3 +177,24 @@ The libOBS Shader parser only supports the following data Types, and nothing els
 
 ### Arrays
 Arrays are only supported in DirectX, and a [patch](https://github.com/obsproject/obs-studio/pull/4864) to make it available had to be retracted at the request of the new OBS Project team. 
+
+### Keywords
+A limited subset of keywords are supported, other keywords may work if they match across both langauges.
+
+| Name       | DirectX       | OpenGL              |
+|------------|---------------|---------------------|
+| `POSITION` | `SV_Position` | `gl_FragCoord`      |
+| `TARGET`   | `SV_Target`   | N/A                 |
+| `VERTEXID` | `SV_VertexID` | `uint(gl_VertexID)` |
+
+### Vertex/Fragment Input/Output Semantics
+A limited subset of semantics are supported, other keywords will not work.
+
+| Name       | DirectX       | OpenGL        |
+|------------|---------------|---------------|
+| `POSITION` | `SV_Position` | Metadata only |
+| `NORMAL`   | `NORMAL`      | Metadata only |
+| `COLOR`    | `COLOR`       | Metadata only |
+| `TANGENT`  | `TANGENT`     | Metadata only |
+| `TEXCOORD` | `TEXCOORD`    | Metadata only |
+| `VERTEXID` | `VERTEXID`    | Metadata only |
