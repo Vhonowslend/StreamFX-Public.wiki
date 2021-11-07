@@ -30,6 +30,7 @@
 
 # Guides
 * [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
+* [OBS Shading Language](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language)
 
 # Development
 ### Building
