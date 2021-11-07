@@ -190,11 +190,11 @@ A limited subset of keywords are supported, other keywords may work if they matc
 ### Vertex/Fragment Input/Output Semantics
 A limited subset of semantics are supported, other keywords will not work.
 
-| Name       | DirectX       | OpenGL        |
-|------------|---------------|---------------|
-| `POSITION` | `SV_Position` | Metadata only |
-| `NORMAL`   | `NORMAL`      | Metadata only |
-| `COLOR`    | `COLOR`       | Metadata only |
-| `TANGENT`  | `TANGENT`     | Metadata only |
-| `TEXCOORD` | `TEXCOORD`    | Metadata only |
-| `VERTEXID` | `VERTEXID`    | Metadata only |
+| Name       | DirectX       | OpenGL        | Notes                                           |
+|------------|---------------|---------------|-------------------------------------------------|
+| `POSITION` | `SV_Position` | Metadata only | Provided as `float32[4]`                        |
+| `NORMAL`   | `NORMAL`      | Metadata only | Provided as `float32[4]`                        |
+| `COLOR`    | `COLOR`       | Metadata only | Provided as `uint8_unorm[4]`                    |
+| `TANGENT`  | `TANGENT`     | Metadata only | Provided as `float32[4]`                        |
+| `TEXCOORD` | `TEXCOORD`    | Metadata only | Either `float32`, `float32[2]` or `float32[4]`. |
+| `VERTEXID` | `VERTEXID`    | Metadata only |                                                 |
