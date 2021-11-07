@@ -93,3 +93,17 @@ Maximum anisotropy to allow for sampling, as a number in the range of 0..255.
 
 ##### `BorderColor`
 Border color when the AddressU/V/W mode is set to Border. Only applicable on DirectX, as the BorderColor is not set on OpenGL.
+
+## StreamFX Preprocessor
+Since v0.11.0, StreamFX contains a simple preprocessor to slightly improve compatibility. 
+
+### Defines
+##### `GS_DEVICE_DIRECT3D` and `GS_DEVICE_DIRECT3D_11`
+Defined when the backend is Direct3D.
+
+##### `GS_DEVICE_OPENGL`
+Defined when the backend is OpenGL.
+
+### Directives
+#### `#include "PATH"`
+Includes the file `PATH` by replacing this line with the content of the file `PATH`. `PATH` can either be an absolute path, or a path relative to the current shader file.
