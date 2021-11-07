@@ -148,12 +148,13 @@ float4 perFrame2 = float4(Random[0][3], Random[1][3], Random[2][3], Random[3][3]
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
 
-## libOBS Semi-HLSL
-libOBS works with a customized version of HLSL that is not quite compliant with official HLSL for any DirectX version. It attempts to make sure that the shaders compile fine in all of its supported Graphics APIs, and sacrifices functionality and versatility for it. This means that many effects that would be easily possible with HLSL or GLSL directly will not work always, or might require careful design considerations. 
+## libOBS's Shader Language
+The baseline for the shader language libOBS uses is HLSL, [for which you can find documentation here](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl). libOBS modifies this so it works across all of its supported graphics APIs, sacrificing functionality and versatility for compatibility. As a result, some effects that would be possible with ease in GLSL or HLSL directly do not work in libOBS's shader language. For the sake of all future documentation, the langauge will be referred to as OBS-SL, since it mixes and matches many different langauge constructs into one.
 
-### Data Types
-The libOBS Shader parser only supports the following data Types, and nothing else.
+### Data
+Similar to HLSL, OBS-SL supports storage, transfer and modification of data.
 
+#### Types
 | Name            | DirectX        | OpenGL          |
 |-----------------|----------------|-----------------|
 | `bool`          | `bool`         | `bool`          |
@@ -176,7 +177,17 @@ The libOBS Shader parser only supports the following data Types, and nothing els
 | `sampler_state` | `SamplerState` | Metadata only   |
 
 ### Arrays
-Arrays are only supported in DirectX, and a [patch](https://github.com/obsproject/obs-studio/pull/4864) to make it available had to be retracted at the request of the new OBS Project team. 
+At the time of writing this, Arrays are only supported when DirectX is being used by libOBS. The [patch](https://github.com/obsproject/obs-studio/pull/4864) to make it available in OpenGL was retracted at the request of the current OBS Project team.
+
+### Storage Specifiers
+Storage specifiers seem to only be used by the OpenGL backend.
+
+| Name      | DirectX | OpenGL    | Notes |
+|-----------|---------|-----------|-------|
+| `uniform` |         | `uniform` |       |
+| `const`   |         | `const`   |       |
+| `inout`   |         | `inout`   |       |
+| `out`     |         | `out`     |       |
 
 ### Keywords
 A limited subset of keywords are supported, other keywords may work if they match across both langauges.
@@ -198,3 +209,5 @@ A limited subset of semantics are supported, other keywords will not work.
 | `TANGENT`  | `TANGENT`     | Metadata only | Provided as `float32[4]`                        |
 | `TEXCOORD` | `TEXCOORD`    | Metadata only | Either `float32`, `float32[2]` or `float32[4]`. |
 | `VERTEXID` | `VERTEXID`    | Metadata only |                                                 |
+
+
