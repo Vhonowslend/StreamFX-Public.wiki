@@ -151,10 +151,9 @@ This is an automatically set option, ensure that the user does not see it by set
 ## libOBS Semi-HLSL
 libOBS works with a customized version of HLSL that is not quite compliant with official HLSL for any DirectX version. It attempts to make sure that the shaders compile fine in all of its supported Graphics APIs, and sacrifices functionality and versatility for it. This means that many effects that would be easily possible with HLSL or GLSL directly will not work always, or might require careful design considerations. 
 
-### Types
-The libOBS Shader parser only supports the following data Types, and no other.
+### Data Types
+The libOBS Shader parser only supports the following data Types, and nothing else.
 
-#### Basic
 | Name            | DirectX        | OpenGL          |
 |-----------------|----------------|-----------------|
 | `bool`          | `bool`         | `bool`          |
@@ -175,3 +174,6 @@ The libOBS Shader parser only supports the following data Types, and no other.
 | `texture_cube`  | `TextureCube`  | `samplerCube`   |
 | `texture_rect`  | N/A            | `sampler2DRect` |
 | `sampler_state` | `SamplerState` | Metadata only   |
+
+### Arrays
+Arrays are only supported in DirectX, and a [patch](https://github.com/obsproject/obs-studio/pull/4864) to make it available had to be retracted at the request of the new OBS Project team. 
