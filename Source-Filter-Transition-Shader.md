@@ -167,15 +167,9 @@ The libOBS Shader parser only supports the following data Types, and no other.
 | `int3`          | `int3`         | `ivec3`         |
 | `int4`          | `int4`         | `ivec4`         |
 | `string`        | `string`       | `string`        |
-
-#### Matrices
-| Name            | DirectX        | OpenGL          |
-|-----------------|----------------|-----------------|
 | `float3x3`      | `float3x3`     | `mat3x3`        |
 | `float3x4`      | `float3x4`     | `mat3x4`        |
 | `float4x4`      | `float4x4`     | `mat4x4`        |
-
-#### Textures / Samplers
 | `texture2d`     | `Texture2D`    | `sampler2D`     |
 | `texture3d`     | `Texture3D`    | `sampler3D`     |
 | `texture_cube`  | `TextureCube`  | `samplerCube`   |
