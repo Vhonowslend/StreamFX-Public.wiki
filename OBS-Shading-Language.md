@@ -74,8 +74,22 @@ A sampler state controls how a texture is sampled by future operations on it. Sa
 | `MIN_LINEAR_MAG_MIP_POINT`        | Point         | Linear       | Point       |
 | `MIN_LINEAR_MAG_POINT_MIP_LINEAR` | Point         | Linear       | Linear      |
 | `MIN_MAG_LINEAR_MIP_POINT`        | Linear        | Linear       | Point       |
-##### `AddressU`, `AddressV` and `AddressW`
-##### `MinLOD` and `MaxLOD`
-##### `MaxAnisotropy`
-##### `BorderColor`
+| `Anisotropy`                      | Anisotropic   | Anisotropic  | Anisotropic |
 
+##### `AddressU`, `AddressV` and `AddressW`
+| Name             | Description                                                                         |
+|------------------|-------------------------------------------------------------------------------------|
+| `Wrap`, `Repeat` | Wrap the UVW coordinates to be within 0..1.                                         |
+| `Clamp`, `None`  | Clamp the UVW coordinates to within 0..1.                                           |
+| `Mirror`         | Mirror the UVW coordinates when one of them goes out of the 0..1 range.             |
+| `Border`         | Fill everything outside of UVW 0..1 with the BorderColor. (Not available on OpenGL) |
+| `MirrorOnce`     | Mirror the UVW coordinates once when one of them goes out of the 0..1 range.        |
+
+##### `MinLOD` and `MaxLOD`
+Minimum and maximum LOD available to sample operations. Must be a number in the range 0..255.
+
+##### `MaxAnisotropy`
+Maximum anisotropy to allow for sampling, as a number in the range of 0..255.
+
+##### `BorderColor`
+Border color when the AddressU/V/W mode is set to Border. Only applicable on DirectX, as the BorderColor is not set on OpenGL.
