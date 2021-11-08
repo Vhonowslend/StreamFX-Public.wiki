@@ -65,7 +65,7 @@ Relative coordinates of the Bottom Right corner in % (Percent). The default of `
 
 ### Advanced
 #### Mip-mapping
-Enables or disables Mip-mapping which can reduce unwanted aliasing on transformed sources. As this generates new mip-maps per frame with takes some amount of GPU time, it should be used sparingly and only when needed.
+Mip-mapping smoothes out texture aliasing by producing smaller sized textures, at the cost of some additional render time. While it drastically improves visual quality, it should be used sparingly due to the high overhead it has. It is also only supported on DirectX.
 
 #### Rotation Order
 The order in which the rotation matrices are applied to the mesh. Can have drastic effects on the result of the rotation settings.
