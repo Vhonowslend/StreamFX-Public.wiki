@@ -89,7 +89,7 @@ A sampler state controls how a texture is sampled by future operations on it. Sa
 Minimum and maximum LOD available to sample operations. Must be a number in the range 0..255.
 
 ##### `MaxAnisotropy`
-Maximum anisotropy to allow for sampling, as a number in the range of 0..255.
+Maximum anisotropy to allow for sampling, as a number in the range of 1..16.
 
 ##### `BorderColor`
 Border color when the AddressU/V/W mode is set to Border. Only applicable on DirectX, as the BorderColor is not set on OpenGL.
