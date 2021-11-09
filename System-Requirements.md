@@ -26,10 +26,15 @@
   </tr>
   <tr>
     <th>GPU</th>
-    <td colspan=3>
-      DirectX 11 / OpenGL 4 capable<br />
-      Shader Model 5<br />
-      4 GiB VRAM
+    <td>
+      DirectX 11 / OpenGL 3<br />
+      Shader Model 4<br />
+      2 GiB VRAM
+    </td>
+    <td colspan=2>
+      OpenGL 3<br />
+      Shader Model 4<br />
+      2 GiB VRAM
     </td>
   </tr>
   <tr>
@@ -75,10 +80,15 @@
   </tr>
   <tr>
     <th>GPU</th>
-    <td colspan=3>
-      DirectX 11 / OpenGL 4 capable<br />
+    <td>
+      DirectX 11 / OpenGL 4<br />
       Shader Model 5<br />
-      6 GiB VRAM
+      4 GiB VRAM
+    </td>
+    <td colspan=2>
+      OpenGL 4<br />
+      Shader Model 5<br />
+      4 GiB VRAM
     </td>
   </tr>
   <tr>
@@ -126,10 +136,15 @@
   </tr>
   <tr>
     <th>GPU</th>
-    <td colspan=3>
-      DirectX 11 / OpenGL 4 capable<br />
+    <td>
+      DirectX 11 / OpenGL 4<br />
       Shader Model 5<br />
-      8 GiB VRAM
+      6 GiB VRAM
+    </td>
+    <td colspan=2>
+      OpenGL 4<br />
+      Shader Model 5<br />
+      6 GiB VRAM
     </td>
   </tr>
   <tr>
