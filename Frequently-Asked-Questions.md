@@ -19,8 +19,9 @@ StreamFX supports all forks of OBS Studio that provide both libOBS and obs-front
 ### StreamElements OBS.live
 While StreamElements OBS.live works, it is not officially supported, and usually takes several days to weeks before it catches up with the latest release of OBS Studio. If you run into issues using StreamElements OBS.live, the recommendation is to not use StreamElements OBS.live and instead just use the normal OBS Studio client.
 
-### Streamlabs OBS
-As Streamlabs has decided to push their own Ecosystem into the OBS landscape while ignoring the existing ecosystem, Streamlabs OBS ended up incompatible with every third-party plugin by default. You will have to contact their Social Media and Support instead of the StreamFX volunteer support.
+### Streamlabs Desktop (STD)
+##### Streamlabs OBS (SLOBS)
+As Streamlabs has decided to push their own Ecosystem into the OBS landscape while ignoring the existing ecosystem, Streamlabs Desktop (previously Streamlabs OBS) ended up incompatible with every third-party plugin by default. You will have to contact their Social Media and Support instead of the StreamFX volunteer support.
 
 ## How can I tell that StreamFX has been successfully installed?
 If you're using a recent version, StreamFX will appear in the OBS Studio main menu bar on the next launch of OBS Studio. If it does not appear, you should read the installation guide again and make sure that you've correctly followed it.
