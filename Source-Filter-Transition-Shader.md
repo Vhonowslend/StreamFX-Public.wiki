@@ -64,7 +64,7 @@ uniform (type) (name)<
   // Changes the field type to a different one.
   [string field_type = "input";]       // Standard input widget with manual entry and nothing fancy.
   [string field_type = "slider";]      // Horizontal slider with manual entry option.
-  [string field_type = "enum";]        // Dropdown with enumeration entries, see "Enumeration Parameters".
+  [string field_type = "enum";]        // Dropdown with enumeration entries, see "Value Enumeration".
   // Suffix for the values.
   [string suffix = " my awesome suffix";]
   // Minimum value that can be set.
@@ -78,7 +78,7 @@ uniform (type) (name)<
 >[ = (value)];
 ```
 
-#### Enumeration Parameters
+#### Value Enumeration
 A subset of value parameters where the selection is limited to a defined list of values, which can be defined in the shader. This can be useful to have users select from certain behavior instead of requiring them to enter numbers manually. 
 
 Entries in the list are limited to int, float and string, the three basic types of parameters. Vector types will simply act as an array of the basic type, and show a dropdown for each vector part. A float4 for example would allow the user to pick a value for r, g, b and a (or x, y, z and w).
@@ -90,6 +90,32 @@ uniform (type) (name)<
   [string field_type = "enum";]        // Dropdown with enumeration entries.
   // Defines the #. enumeration entry of the list. # must be a continuously increasing number starting from 0.
   [(base type) enum_# = (value);] // The value of the enumeration entry.
+  [string enum_#_name = "(name)";] // The name of the enumeration entry, optional. If not specified, defaults to "Unnamed Entry".
+>[ = (value)];
+```
+
+### Texture Parameters
+A texture parameter specifies a static image, or a different source to be provided to your shader.
+
+```
+uniform texture2d (name)<
+  // ... continued from Generic Parameters
+  // Changes the field type to a different one.
+  [string field_type = "input";]       // Standard input widget with manual entry and nothing fancy.
+  [string field_type = "enum";]        // Dropdown with enumeration entries, see "Texture Enumeration".
+>[ = (value)];
+```
+
+#### Texture Enumeration
+Extended from Texture Parameters, enumerations allow you to specify a predefined list of allowed textures that users can use with your shader. You specify a list of entries with file names relative to your shader, from which the user can then choose from.
+
+```
+uniform texture2d (name)<
+  // ... continued from Texture Parameters
+  // Set the field type to enumeration.
+  [string field_type = "enum";]        // Dropdown with enumeration entries.
+  // Defines the #. enumeration entry of the list. # must be a continuously increasing number starting from 0.
+  [string enum_# = (value);] // The relative path to the file that should be loaded as a texture.
   [string enum_#_name = "(name)";] // The name of the enumeration entry, optional. If not specified, defaults to "Unnamed Entry".
 >[ = (value)];
 ```
