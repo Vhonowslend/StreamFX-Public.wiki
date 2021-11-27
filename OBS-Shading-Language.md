@@ -120,8 +120,8 @@ Includes the file `PATH` by replacing this line with the content of the file `PA
 ## Known Problems
 The following problems are known to occur with OBS-SL, due to the parser being extremely simple.
 
-###### `float4 my_func(float4 array[4])`
+`float4 my_func(float4 array[4])`  
 The array parser is not invoked by the function parameter parser, so the result is the error: `Expected ',' or ')'`.
 
-###### `#define A (X)`  
+`#define A (X)`  
 This will be parsed as if you wrote `#define A(X)`, and as such results in the error: `Expecting identifier`.
