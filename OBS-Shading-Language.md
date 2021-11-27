@@ -121,6 +121,9 @@ Includes the file `PATH` by replacing this line with the content of the file `PA
 The following problems are known to occur with OBS-SL, due to the parser being extremely simple.
 
 ### Pre-Processor
+#### `#if defined() ... #endif`
+Not supported, so you just get the error: `#endif outside of #if/#else/#elif`.
+
 #### `#define A (X)`  
 This will be parsed as if you wrote `#define A(X)`, and as such results in the error: `Expecting identifier`.
 
