@@ -1,4 +1,4 @@
-# Apple ProRes (via FFmpeg) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) 
+# Apple ProRes (via FFmpeg) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) 
 Apple ProRes is a high quality intermediate codec used for insanely fast editing performance, at the cost of extreme CPU, Memory and Disk requirements compared to other codecs. The implemenation here is derived from reverse engineered work, which many claim to be inferior, but that has yet to actually be proven with proper data and comparison.
 
 <details><summary>Version Information</summary>
