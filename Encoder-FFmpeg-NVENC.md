@@ -93,7 +93,7 @@ Enables/Disables a second pass over the frames, which improves bitrate distribut
 |   % |      100 |       77.36 |    53.77 |
 
 #### Look Ahead
-The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Higher values do not necessarily mean better quality. *Requires additional CUDA GPU resources.*
+The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Increasing the number past a certain point results in diminishing returns, but the exact point is undefined and depends on Hardware used as well as content encoded. *Requires additional CUDA GPU resources.*
 
 ##### Performance Reference
 |     |   0 |    >0 |
