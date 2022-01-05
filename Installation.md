@@ -14,8 +14,8 @@ If you encounter Issues while your System does not meet the minimum System Requi
     * If Windows Defender is active, you might encounter another pop-up titled "Open File - Security Warning". This pop-up informs you that the executable you just tried to run is unsigned. To continue click `Run`.
 3. You will now be asked if you wish to install StreamFX for "all users" (static installation) or "me only" (portable installation).
     * Static: If you installed OBS Studio using the official installer (.exe, .msi, ...) pick "all users", which will present you with the User Account Control dialog. This pop-up informs you that the executable you wanted to run requires Administrator rights to modify the System. The Installer requires Administrator rights due to the default location of plug-ins for OBS Studio being located in a protected directory. In order to continue, click `Yes`.
-    * Portable: If you installed OBS Studio using an archive (.zip, .7z, ...), pick "me only" and point the installer at your portable installation location.
-4. Follow the Installer as it guides you through the installation.
+    * Portable: If you installed OBS Studio using an archive (.zip, .7z, ...), pick "me only". This will lock away the Static installation method later on.
+4. Follow the remaining steps in the Installer.
 
 ### ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
 1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
