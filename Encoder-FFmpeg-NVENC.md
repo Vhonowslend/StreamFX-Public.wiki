@@ -24,17 +24,13 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 Changes the default values for all encoder settings except for a few FFmpeg settings like Bitrate. The default value for fields varies between `-1` or an actual `Default` entry. This can be used as a good baseline to create customized configurations on, as most of the time the `High Quality` preset performs well enough for streaming, while the `High Performance` preset is great for Constant Quantization Parameter (CQP) recording.
 
 ##### Performance Reference
-|    1920x1080 NV12 CBR on RTX 3090    |  P1 | P2  | P3  | P4  | P5  | P6  | P7  |
-|:------------------------------------:|:---:|-----|-----|-----|-----|-----|-----|
-| High Quality<br>No Multipass         | 458 | 460 | 315 | 317 | 237 | 235 | 235 |
-| High Quality<br>1/4th Size Multipass | 384 | 386 | 384 | 371 | 318 | 313 | 315 |
-| High Quality<br>Full Size Multipass  | 241 | 241 | 241 | 236 | 212 | 212 | 211 |
+|    1920x1080 NV12 CBR on RTX 3090    | P1<br>HP | P2  | P3  | P4<br>HQ | P5  | P6  | P7  |
+|:------------------------------------:|:--------:|-----|-----|----------|-----|-----|-----|
+| High Quality<br>No Multipass         | 458      | 460 | 315 | 317      | 237 | 235 | 235 |
+| High Quality<br>1/4th Size Multipass | 384      | 386 | 384 | 371      | 318 | 313 | 315 |
+| High Quality<br>Full Size Multipass  | 241      | 241 | 241 | 236      | 212 | 212 | 211 |
 
-| FFmpeg <=4.3 | fast | medium |  slow |  hp |    hq |    bd |  ll |  llhq | llhp | lossless | losslesshp |
-|-------------:|-----:|-------:|------:|----:|------:|------:|----:|------:|-----:|---------:|-----------:|
-|          FPS |  106 |     98 |    98 | 106 |    98 |    98 | 106 |    98 |  106 |       48 |         48 |
-|            % |  100 |  92.45 | 92.45 | 100 | 92.45 | 92.45 | 100 | 92.45 |  100 |    45.28 |      45.28 |
-
+*The above numbers are for reference and are not guarantees, as even small differences can change a lot of numbers.*
 
 ### H264
 Settings exclusive to H.264/AVC encoding.
