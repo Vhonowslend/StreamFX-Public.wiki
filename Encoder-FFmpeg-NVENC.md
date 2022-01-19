@@ -25,7 +25,7 @@ Changes the default values for all encoder settings except for a few FFmpeg sett
 
 ##### Performance Reference
 |    1920x1080 NV12 CBR on RTX 3090    | P1<br>HP | P2  | P3  | P4<br>HQ | P5  | P6  | P7  |
-|:------------------------------------:|:--------:|-----|-----|----------|-----|-----|-----|
+|:-------------------------------------|---------:|----:|----:|---------:|----:|----:|----:|
 | High Quality<br>No Multipass         | 458      | 460 | 315 | 317      | 237 | 235 | 235 |
 | High Quality<br>1/4th Size Multipass | 384      | 386 | 384 | 371      | 318 | 313 | 315 |
 | High Quality<br>Full Size Multipass  | 241      | 241 | 241 | 236      | 212 | 212 | 211 |
