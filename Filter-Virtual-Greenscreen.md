@@ -15,6 +15,7 @@
 </details>
 
 ## Guides
+* [OBS Background Removal Filter WITHOUT A Green Screen!](https://www.youtube.com/watch?v=3UNhCrFXGZw) by nutty
 
 ## Settings
 
