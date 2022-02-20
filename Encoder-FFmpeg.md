@@ -8,8 +8,8 @@ All FFmpeg Encoder options have a default value that just accepts whatever FFmpe
 #### Custom Settings
 Allows you to specify settings in the format `-key=value -key=value` to enhance or override settings shown in the UI. The settings available to you to configure is everything of the used encoder plus everything defined by AVCodecContext.
 
-#### Number of Threads
+#### Number of Threads (`-threads`) 
 Specifies the _maximum_ number of threads that an Encoder may use, if it has threading capabilities. This option will be hidden for encoders which don't use threads or manage their own threads entirely.
 
-#### GPU
+#### GPU (`-gpu`)
 Change which GPU is used for the encoding process. Only the default GPU (-1) is supported for zero-copy encoding, and values above -1 select that GPU index. GPU order might not match the order in which they are installed in the system due to the Operating System and the Driver changing the order.
