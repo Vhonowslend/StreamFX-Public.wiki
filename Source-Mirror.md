@@ -13,9 +13,6 @@ Create a clone of any source or scene and filter both video and audio again! Thi
 
 </details>
 
-## Media
-[![Source Mirror used to filter a video device again](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T17-17-13_obs64_NormalGoldenrodBilby-thumbnail.jpg)](https://cdn.xaymar.com/private/2020-05-10/2020-05-10T17-17-13_obs64_NormalGoldenrodBilby.jpg)
-
 ## Options
 ### Source
 Select the source or scene to clone.
