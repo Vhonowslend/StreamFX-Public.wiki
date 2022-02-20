@@ -28,9 +28,9 @@
 ### Transitions
 * [Shaders](Source-Filter-Transition-Shader)
 
-# Guides
-* [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
+# Guides & More
 * [OBS Shading Language](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language)
+* [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
 
 # Development
 ### Building
