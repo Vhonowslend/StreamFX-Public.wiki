@@ -20,74 +20,51 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 ## Settings
 *This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
 
-#### Preset
-Changes the default values for all encoder settings except for a few FFmpeg settings like Bitrate. The default value for fields varies between `-1` or an actual `Default` entry. This can be used as a good baseline to create customized configurations on, as most of the time the `High Quality` preset performs well enough for streaming, while the `High Performance` preset is great for Constant Quantization Parameter (CQP) recording.
+#### Preset (`-preset`)
+Changes the default values for all encoder settings except for a few FFmpeg settings like Bitrate, which can give a good baseline for your own configuration. The default value for fields varies between `-1`, `0` or an actual `Default` entry due to limitation with OBS's properties UI.
 
-##### Performance Reference
-|    1920x1080 NV12 CBR on RTX 3090    | P1<br>HP | P2  | P3  | P4<br>HQ | P5  | P6  | P7  |
-|:-------------------------------------|---------:|----:|----:|---------:|----:|----:|----:|
-| High Quality<br>No Multipass         | 458      | 460 | 315 | 317      | 237 | 235 | 235 |
-| High Quality<br>1/4th Size Multipass | 384      | 386 | 384 | 371      | 318 | 313 | 315 |
-| High Quality<br>Full Size Multipass  | 241      | 241 | 241 | 236      | 212 | 212 | 211 |
-
-*The above numbers are for reference and are not guarantees, as even small differences can change a lot of numbers.*
+#### Tune (`-tune`)
+Defines the tune which the encoder should have, if supported by the hardware. *Available with FFmpeg 4.4 and OBS Studio 27.2.x.*
 
 ### H264
 Settings exclusive to H.264/AVC encoding.
 
-#### Profile
+#### Profile (`-profile`)
 The profile determines which features in the codec are supposed to be enabled, with each higher option requiring additional encoder work. While the `Baseline` profile has the widest support compared to `Main` or `High`, most devices released within the last 5-10 years should have no issues with `High`.
 
 Generally it is recommended to either pick `Main` if you're targeting devices around the iPhone 3 timespan, and `High` if you're targeting devices within the last 8 years. If the platform offers transcoding, you can freely choose the `High` profile, with some exceptions (such as Mixer and WebRTC based platforms).
 
-##### Performance Reference
-|               | baseline |  main |  high | high444 |
-|--------------:|---------:|------:|------:|--------:|
-|  FPS (p1, p2) |      108 |   106 |   106 |      74 |
-|             % |      100 | 98.15 | 98.15 |   68.52 |
-| FPS  (p3, p4) |       98 |    98 |    84 |      73 |
-|             % |      100 |   100 | 85.71 |   74.49 |
-|     FPS  (p5) |       80 |    80 |    62 |      61 |
-|             % |      100 |   100 | 77.50 |   76.25 |
-|     FPS  (p6) |       77 |    76 |    60 |      59 |
-|               |      100 | 98.70 | 77.92 |   76.62 |
-|     FPS  (p7) |       56 |    56 |    56 |      56 |
-|             % |      100 |   100 |   100 |     100 |
-
-#### Level
+#### Level (`-level`)
 Level determines the maximum macroblocks per second, which limits the resolution and framerate, while also affecting some other things like the maximum number of B-Frames. This setting is best left at `Automatic`, as the encoder knows what the ideal setting is for the given resolution, framerate, profile, tier and bitrate.
 
 ### H265
 Settings exclusive to H.265/HEVC encoding.
 
-#### Profile
+#### Profile (`-profile`)
 The profile determines which features of the codec are available and enabled, while also affecting other restrictions. The `Main` profile is capable of 8-bit, `Main 10-bit` is capable of 10-bit, and `Range Extended` is capable of more than 10-bit. Any of these profiles are capable of 4:2:0, 4:2:2 and 4:4:4, however the [support depends on the installed hardware](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix). 
 
-#### Tier
+#### Tier (`-tier`)
 Bitrate limitations are controlled with the Tier and Level setting. The `Main` tier is usually meant for network streaming, while the `High` tier is more aimed towards intermediate storage.
 
-#### Level
+#### Level (`-level`)
 Just like in H264/AVC, the Level determines the maximum macroblocks and the maximum bitrate as well. This affects the maximum possible resolution and quality at any given level. Unlike H264/AVC however, the support for Levels, Tiers and Profiles depends on the power of the target device instead of the age. This setting is best left at `Automatic`, as the encoder knows what the ideal setting is for the given resolution, framerate, profile, tier and bitrate.
 
 ### Rate Control Options
 Settings that control the final quality and size.
 
-#### Mode
+#### Mode (`-rc`)
 NVIDIAs NVENC offers several different options for bitrate control, such as `CBR`, `VBR`, `CQP` and `CQ`. Each mode has different targets, which have to be taken into account when selecting the mode to use:
 
 * **Constant Quantization Parameter** (CQP) is used for indistinguishable or lossless recording. It produces constant compression output, based on the values set in the Quantization Parameters, with lower values being large while also being higher quality.
 * **Constant Bitrate** (CBR) is used for streaming on older protocols where a relatively constant and controllable packet size matters a lot. CBR uses the Buffer Size and Bitrate Limits to achieve its goal. There is also a **High Quality** variant of this which enables additional options by default.
 * **Variable Bitrate** (VBR) is used for local archiving as well as for modern streaming protocols. It can save space when there isn't much to encode, which pushing out high quality content when it matters. VBR uses the Buffer Size, Bitrate Limits and Quantization Parameters to achieve its goal. This also comes with a **High Quality** variant that enables additional options by default.
-* **Constant Quality** (CQ) is, like the name implies, a constant quality encoding method with the option of having an upper bitrate limit. This mode could be considered similar to x264s CRF, and achieves comparable quality. It is enabled by setting the `Mode` to any of the VBR options, setting `Buffer Size` and `Target Bitrate` to 0, while setting the `Target Quality` to a value between 0 and 100.
+* **Constant Quality** (CQ) is, like the name implies, a constant quality encoding method with the option of having an upper bitrate limit. This mode could be considered similar to x264s CRF, and can achieve comparable quality. It is enabled by setting the `Mode` to any of the VBR options, setting `Buffer Size` and `Target Bitrate` to 0, while setting the `Target Quality` to a value between 0 and 100.
 
-#### Two Pass
-Enables/Disables a second pass over the frames, which improves bitrate distribution and may increase or decrease quality slightly. This is an expensive feature and should be turned off first if performance is an issue. *Requires additional CUDA GPU resources.*
+#### Two Pass (`-2pass`)
+Enables/Disables a second pass over the frames, which improves bitrate distribution and may increase or decrease quality slightly. This is an expensive feature and should be turned off first if performance is an issue. *Available with OBS Studio 27.1 and earlier, or FFmpeg 4.3 and earlier. Requires additional CUDA GPU resources.*
 
-##### Performance Reference
-|     | Disabled | Quarter Res | Full Res |
-|----:|---------:|------------:|---------:|
-| FPS |      106 |          82 |       57 |
-|   % |      100 |       77.36 |    53.77 |
+#### Multi-Pass (`-multipass`)
+Take control
 
 #### Look Ahead
 The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Increasing the number past a certain point results in diminishing returns, but the exact point is undefined and depends on Hardware used as well as content encoded. *Requires additional CUDA GPU resources.*
@@ -194,3 +171,33 @@ You can measure impact of options this way:
     ffmpeg -hide_banner -s 1920x1080 -r 60/1 -pix_fmt yuv420p -color_range pc -colorspace bt709 -color_primaries bt709 -color_trc bt709 -i <FILE>.y4m -c:v h264_nvenc -preset p7 -tune hq -g 120 -b:v 20000k -maxrate 20000k -bufsize 40000k -rc cbr -rc-lookahead 32 -multipass 2 -no-scenecut 0 -b_adapt 1 -spatial-aq 1 -temporal-aq 1 -nonref_p 1 -aq-strength 7 -b_ref_mode middle -bf 4 -f null -
     ```
 3. Write down the fps=# part after encoding is done.
+
+#### Measurements
+*The numbers below are for reference and are not guarantees, as even small differences can change a lot of numbers.*
+
+##### Presets with Multi-Pass
+|    1920x1080 NV12 CBR on RTX 3090    | P1<br>HP | P2  | P3  | P4<br>HQ | P5  | P6  | P7  |
+|:-------------------------------------|---------:|----:|----:|---------:|----:|----:|----:|
+| High Quality<br>No Multipass         | 458      | 460 | 315 | 317      | 237 | 235 | 235 |
+| High Quality<br>1/4th Size Multipass | 384      | 386 | 384 | 371      | 318 | 313 | 315 |
+| High Quality<br>Full Size Multipass  | 241      | 241 | 241 | 236      | 212 | 212 | 211 |
+
+##### Profiles with Presets
+|               | baseline |  main |  high | high444 |
+|--------------:|---------:|------:|------:|--------:|
+|  FPS (p1, p2) |      108 |   106 |   106 |      74 |
+|             % |      100 | 98.15 | 98.15 |   68.52 |
+| FPS  (p3, p4) |       98 |    98 |    84 |      73 |
+|             % |      100 |   100 | 85.71 |   74.49 |
+|     FPS  (p5) |       80 |    80 |    62 |      61 |
+|             % |      100 |   100 | 77.50 |   76.25 |
+|     FPS  (p6) |       77 |    76 |    60 |      59 |
+|               |      100 | 98.70 | 77.92 |   76.62 |
+|     FPS  (p7) |       56 |    56 |    56 |      56 |
+|             % |      100 |   100 |   100 |     100 |
+
+##### Multi-Pass
+|     | Disabled | Quarter Res | Full Res |
+|----:|---------:|------------:|---------:|
+| FPS |      106 |          82 |       57 |
+|   % |      100 |       77.36 |    53.77 |
