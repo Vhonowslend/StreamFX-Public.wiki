@@ -15,9 +15,6 @@ Automatically frame your face, through the power of Machine Learning! This filte
 
 </details>
 
-## Guides
-* [FACE TRACKING In OBS Using The STREAMFX PLUGIN](https://www.youtube.com/watch?v=i1SeCHmkRKM) by Andilippi
-
 ## Options
 
 ### Tracking Options
