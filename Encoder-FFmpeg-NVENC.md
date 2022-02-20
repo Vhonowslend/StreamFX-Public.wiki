@@ -79,7 +79,7 @@ Adaptively insert B-Frames instead of P-Frames, or P-Frames instead of B-Frames,
 All the possible limits for the Rate Control modes.
 
 #### Target Quality (`-cq`)
-Ideal quality to achieve in CQ mode. Values closer to 0 are higher quality, while values closer to 100 are worse quality. A value of 0 disables CQ mode.
+The quality to attempt to achieve in VBR encoding, with values closer towards 1.0 being indistinguishable from the original. Values below 1 disable the quality control and let the driver handle the ideal quality level.
 
 #### Target Bitrate (`-b`)
 Ideal target bitrate to achieve, if possible.
