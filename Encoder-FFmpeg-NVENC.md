@@ -166,25 +166,19 @@ You can measure impact of options this way:
 *The numbers below are for reference and are not guarantees, as even small differences can change a lot of numbers.*
 
 ##### Presets with Multi-Pass
-|    1920x1080 NV12 CBR on RTX 3090    | P1<br>HP | P2  | P3  | P4<br>HQ | P5  | P6  | P7  |
-|:-------------------------------------|---------:|----:|----:|---------:|----:|----:|----:|
-| High Quality<br>No Multipass         | 458      | 460 | 315 | 317      | 237 | 235 | 235 |
-| High Quality<br>1/4th Size Multipass | 384      | 386 | 384 | 371      | 318 | 313 | 315 |
-| High Quality<br>Full Size Multipass  | 241      | 241 | 241 | 236      | 212 | 212 | 211 |
+| 1920x1080 NV12, CBR, HQ<br>H.264 on RTX 3090 | P1<br>HP | P2  | P3  | P4<br>HQ | P5  | P6  | P7  |
+|:---------------------------------------------|---------:|----:|----:|---------:|----:|----:|----:|
+| High Quality<br>No Multipass                 | 458      | 460 | 315 | 317      | 237 | 235 | 235 |
+| High Quality<br>1/4th Size Multipass         | 384      | 386 | 384 | 371      | 318 | 313 | 315 |
+| High Quality<br>Full Size Multipass          | 241      | 241 | 241 | 236      | 212 | 212 | 211 |
 
 ##### Profiles with Presets
-|               | baseline |  main |  high | high444 |
-|--------------:|---------:|------:|------:|--------:|
-|  FPS (p1, p2) |      108 |   106 |   106 |      74 |
-|             % |      100 | 98.15 | 98.15 |   68.52 |
-| FPS  (p3, p4) |       98 |    98 |    84 |      73 |
-|             % |      100 |   100 | 85.71 |   74.49 |
-|     FPS  (p5) |       80 |    80 |    62 |      61 |
-|             % |      100 |   100 | 77.50 |   76.25 |
-|     FPS  (p6) |       77 |    76 |    60 |      59 |
-|               |      100 | 98.70 | 77.92 |   76.62 |
-|     FPS  (p7) |       56 |    56 |    56 |      56 |
-|             % |      100 |   100 |   100 |     100 |
+| 1920x1080, CBR, HQ<br>H.264 on RTX 3090       | P1 HP | P2  | P3  | P4 HQ | P5  | P6  | P7  |
+|-----------------------------------------------|-------|-----|-----|-------|-----|-----|-----|
+| High 4:4:4 Predictive                         | 448   | 448 | 315 | 311   | 235 | 235 | 234 |
+| High                                          | 489   | 488 | 315 | 311   | 235 | 235 | 234 |
+| Main                                          | 487   | 485 | 391 | 388   | 297 | 298 | 293 |
+| Baseline                                      | 763   | 760 | 409 | 411   | 308 | 298 | 293 |
 
 ##### Multi-Pass
 |     | Disabled | Quarter Res | Full Res |
