@@ -13,9 +13,6 @@ Apple ProRes is a high quality intermediate codec used for insanely fast editing
 
 </details>
 
-## Guides
-* [High Quality Recording](https://blog.xaymar.com/guides/high-quality-recordings/) by Xaymar
-
 ## Settings
 *This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
 
