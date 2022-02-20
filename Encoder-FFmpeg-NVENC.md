@@ -13,10 +13,6 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 
 </details>
 
-## Guides
-* [High Quality Recording](https://www.xaymar.com/guides/obs/high-quality-recording/) by Xaymar
-* [High Quality Streaming](https://www.xaymar.com/guides/obs/high-quality-streaming/nvenc/) by Xaymar
-
 ## Settings
 *This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
 
