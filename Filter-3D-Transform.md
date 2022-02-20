@@ -14,10 +14,6 @@ The '3D Transform' filter allows you to freely rotate, move, scale and shear a s
 
 </details>
 
-## Guides
-* [3D Chat](https://www.youtube.com/watch?v=XIS4YPGc3qg) by sirClever
-* [Bent Camera](https://www.youtube.com/watch?v=nXGG2-0Hrcc) by nutty
-
 ## Settings
 ### Camera
 
