@@ -25,12 +25,6 @@ In the above matrix math, the *Base Value* of any Channel is described as `base[
 
 </details>
 
-## Guides
-
-## Examples
-* [Smoke Effect v1](https://cdn.discordapp.com/attachments/736542683945762840/736587554069020782/2020-07-25_10-05-53.mp4) by SkeletonBow
-* [Smoke Effect v2](https://cdn.discordapp.com/attachments/736542683945762840/737966502640353320/2020-07-29_05-32-44.mp4) by SkeletonBow
-
 ## Options
 ### Input Source
 Which source should be used as the input for the mask? If left blank, will use the source itself instead.
