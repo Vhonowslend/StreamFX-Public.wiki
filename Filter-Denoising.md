@@ -15,8 +15,6 @@ Tired of noisy output from your Camera? Then look no further than this filter! I
 
 </details>
 
-## Guides
-
 ## Settings
 ### NVIDIA® Denoising
 #### Strength
