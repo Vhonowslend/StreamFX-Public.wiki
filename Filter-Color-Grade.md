@@ -12,8 +12,6 @@ Professional color grading directly in OBS Studio - control everything from Lift
 
 </details>
 
-## Guides
-
 ## Settings
 All options are applied in the order they appear in, which means that you may need multiple color grading filters in order to do everything.
 
