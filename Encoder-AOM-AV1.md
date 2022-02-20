@@ -13,8 +13,8 @@ The (current) future of video encoding makes its debut into StreamFX with libAOM
 
 </details>
 
-### ⚠ AV1 encoding requires a recent FFmpeg version with AV1 support! ⚠
-While the encoder itself does not require FFmpeg, OBS Studio uses FFmpeg to mux output files. This means that you will need to replace your system or app-specific FFmpeg version with one that support AV1 muxing. At the time of writing this, OBS Studio does not ship with an FFmpeg version that supports AV1 muxing. [A guide for upgrading FFmpeg is available here.](Guide-OBS-Studio-FFmpeg-Upgrade)
+### ⚠ Recording and Streaming requires an OBS Studio with AV1 support! ⚠
+You will need to have either OBS Studio 27.2.x or later installed, or patch your installed OBS Studio version according to the guide provided [here](Guide-OBS-Studio-FFmpeg-Upgrade). This is necessary as OBS Studio relies on FFmpeg to mux output files, and FFmpeg requires that it itself knows about the codec in order to mux it.
 
 ## Settings
 
