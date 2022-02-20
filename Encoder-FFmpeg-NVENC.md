@@ -69,32 +69,32 @@ Control if, how many and what passes the encoder will have while encoding the vi
 #### Look Ahead (`-rc-lookahead`)
 The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Increasing the number past a certain point results in diminishing returns, but the exact point is undefined and depends on Hardware used as well as content encoded. *Requires additional CUDA GPU resources.*
 
-#### Adaptive I-Frames
+#### Adaptive I-Frames (`-no-scenecut` but inverted)
 Adaptively insert I-Frames instead of P- or B-Frames when the use of such a frame would increase quality. Similar to x264s scenecut option, and seems to work fine for streaming services like Twitch and YouTube.
 
-#### Adaptive B-Frames
+#### Adaptive B-Frames (`-b_adapt`) 
 Adaptively insert B-Frames instead of P-Frames, or P-Frames instead of B-Frames, when the use of such a frame would increase quality.
 
 ### Limits
 All the possible limits for the Rate Control modes.
 
-#### Target Quality
+#### Target Quality (`-cq`)
 Ideal quality to achieve in CQ mode. Values closer to 0 are higher quality, while values closer to 100 are worse quality. A value of 0 disables CQ mode.
 
-#### Target Bitrate
+#### Target Bitrate (`-b`)
 Ideal target bitrate to achieve, if possible.
 
-#### Maximum Bitrate
+#### Maximum Bitrate (`-maxrate`)
 Ideal maximum bitrate to achieve in VBR or CQ mode.
 
-#### Buffer Size
+#### Buffer Size (`-bufsize`)
 Defines the ideal upper boundary for the bitrate over twice the Keyframe Interval duration.
 
 ### Quantization Parameters
-#### Minimum/Maximum QP
+#### Minimum/Maximum QP (`-qmin`, `-qmax`)
 Lower and upper limits for the calculated quantization parameters, which affects how much something can be compressed. May break any intended bitrate limits if used wrong.
 
-#### I/P/B-Frame QP
+#### I/P/B-Frame QP (`-init_qpI`, `-init_qpP`, `-init_qpB`)
 Quantization parameter values for I/P/B-Frames, which have different meaning depending on the rate control method:
 
 * **CQP**: Fixed QP values for the entire encoding duration.
@@ -103,39 +103,35 @@ Quantization parameter values for I/P/B-Frames, which have different meaning dep
 ### Adaptive Quantization
 Adaptive Quantization helps improve bitrate distibrution over the frame (Spatial) or multiple frames (Temporal). 
 
-#### Spatial Adaptive Quantization & Strength
+#### Spatial Adaptive Quantization & Strength (`-spatial-aq`, `-aq-strength`)
 Spatial Adaptive Quantization improves the bitrate distribution and/or quality slightly by redistributing bitrate towards low-complexity (flat, smooth surfaces). In some high-motion games, enabling this actually results in a lower quality - more testing is required. The strength of this redistribution can be controlled in 16 steps using the slider. *Requires additional CUDA GPU resources.*
 
-#### Temporal Adaptive Quantization
+#### Temporal Adaptive Quantization (`-temporal-aq`)
 Temporal Adaptive Quantization improves the bitrate distribution and/or quality slightly by favoring I-Frames for low-motion or constant parts of a frame. This improves the quality for those parts, while freeing up some bitrate for the rest of the frame. *Requires additional CUDA GPU resources.*
 
 ### Other Options
 [Options that do not fit into any other category](https://xkcd.com/1077/).
 
-#### Maximum B-Frames
-Sets the highest amount of B-Frames there might be at any given point it time. When "Adaptive B-Frames" and "Look Ahead" are disables, sets a fixed amount of B-Frames instead. Not all GPUs support B-Frames for H.264/AVC and H.265/HEVC, so ensure that yours does by checking with the NVIDIA customer support.
+#### Maximum B-Frames (`-bf`)
+Sets the highest amount of B-Frames there might be at any given point it time. When "Adaptive B-Frames" and "Look Ahead" are disables, sets a fixed amount of B-Frames instead. Not all GPUs support B-Frames for H.264/AVC and H.265/HEVC, so ensure that yours does by checking with the NVIDIA customer support. *Requires additional GPU resources.*
 
-#### B-Frame Reference Mode
-Controls if B-Frames can be used as reference or not, which has no performance impact and improves quality at the same time. The following options are available:
+#### B-Frame Reference Mode (`-b_ref_mode`)
+Controls if and how many B-Frames can be referenced to by the encoder, which may have an impact on encoding performance and memory requirement. *Requires additional GPU resources.*
 
-* **Disabled** (none): Disables using B-Frames as reference, which reduces quality and compression efficiency.
-* **(# of B-Frames)/2)** (middle): Enables using half the number of B-Frames, favoring the "middle" of the IPB group.
-* **Each** (each): Enables using all the B-Frames as reference, only available for H.265/HEVC. 
+#### Zero Latency (`-zerolatency`)
+Attempts to remove any reordering delay on the decoding side from the encoded video, if at all possible. *Requires additional GPU resources.*
 
-#### Zero Latency
-**Requires testing.** Seems to remove reordering delay from certain types of encoding.
-
-#### Weighted Prediction
+#### Weighted Prediction (`-weighted_pred`)
 Enables weighted prediction which improves quality with luminance changes when no B-Frames are enabled. Enabling this reduces encoder performance, and it is automatically disabled if B-Frames are not set to 0. B-Frames give better quality in almost all cases. *Requires additional CUDA GPU resources.*
 
-#### Non-reference P-Frames
-**Requires testing.** Seems to reduce references to some not-so-useful P-Frames. No solid data on this yet.
+#### Non-reference P-Frames (`-nonref_p`)
+If enabled, sometimes P-Frames will be marked as unreferencable and will not be used by any other frame in the encoded bitstream. Sometimes frees up some references to be used by more useful frames for improved quality, but the chances of hitting such a condition are extremely low. *Requires additional CUDA GPU resources.*
 
-#### Access Unit Delimiter
-**Requires testing.** 
+#### Reference Frames (`-refs`)
+Defines the ideal limit of Reference Frames the encoder may use, but is not a hard limit as the encoder may at will choose to use more if it needs them. Too many reference frames can significantly reduce the number of devices that can play back the encoded bitstream, as many devices in the market only implement the absolute minimum.
 
-#### Decoded Picture Buffer Size
-**Requires testing.** 
+#### Low Delay Key-Frame Scale (`-ldkfs`)
+Specifies the ratio of I-Frame bits to P-Frame bits for single frame VBV and CBR rate control mode. Has a direct impact on encoding latency and quality, in that setting it reduces quality significantly but improves latency. *Available with OBS Studio 27.2 and newer, or FFmpeg 4.4 and newer. Requires additional CUDA GPU resources.*
 
 ## Further Information
 
