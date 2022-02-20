@@ -15,8 +15,6 @@ Supercharge your content with high quality upscaling with many different algorit
 
 </details>
 
-## Guides
-
 ## Settings
 
 ### NVIDIA® Video Super-Resolution
