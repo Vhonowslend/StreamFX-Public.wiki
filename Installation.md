@@ -27,7 +27,7 @@ If you encounter Issues while your System does not meet the minimum System Requi
 The Zip and 7Z archives allow for easy portable installs, and technically even allow for a plugin manager to easily load plugins from arbitrary directories.
 ### ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
 1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Linux.
-2. Extract the archive to `~/.config/obs-studio/`.
+2. Extract the archive to `~/.config/obs-studio/`. (If you installed OBS via flatpak the correct location is `~/.var/app/com.obsproject.Studio/config/obs-studio/`)
 3. Done, you can now launch OBS Studio and StreamFX should load.
 
 ## [Building from Source](Building) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
