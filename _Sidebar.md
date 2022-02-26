@@ -4,9 +4,10 @@
 * [System Requirements](System-Requirements)
 
 ### Encoders
-* [AV1 (via AOM)](Encoder-AOM-AV1)
 * [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
 * [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
+* [AV1 (via AOM)](Encoder-AOM-AV1)
+* [Avid DNxHR (via FFmpeg)](Encoder-FFmpeg-Avid-DNxHR)
 * [Nvidia NVENC (via FFmpeg)](Encoder-FFmpeg-NVENC)
 
 ### Filters
