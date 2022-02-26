@@ -35,12 +35,14 @@ The StreamFX project is only possible through your support, either as a [transla
   No Greenscreen? No Problem! With this filter you can say good bye to the bulky green cloth.
 
 ### New Encoders
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
-  The future of video encoding is here with the software AV1 encoder from AOMedia! Drop to crazy low bitrates while maintaining watchable footage compared to H.264, H.265 and VP9.
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 * ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Apple-ProRes)  
   Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
+* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
+  The future of video encoding is here with the software AV1 encoder from AOMedia! Drop to crazy low bitrates while maintaining watchable footage compared to H.264, H.265 and VP9.
+* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) [Avid DNxHR (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Avid-DNxHR)  
+  Record directly into a widely supported intermediate video codec for later editing!
 * ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)  
   Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 
