@@ -1,15 +1,15 @@
-# Blur Filter ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg)
+# Blur Filter 🟠 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 With blur you can hide information, create complex glow effects, or just enhance the background of your transparent webcam overlay! Whether you choose to put more focus on yourself by blurring the game behind the webcam, or if you just decide to hide a small area on the screen - the choice is yours! 
 
 <details><summary>Version Information</summary>
 
-| Status     | Version |
-|------------|---------|
-| Added      | 0.2     |
-| Unstable   | 0.8     |
-| Stable     | N/A     |
-| Deprecated | N/A     |
-| Removed    | N/A     |
+| Status       | Version |
+|--------------|---------|
+| 🔴Added      | 0.2     |
+| 🟠Unstable   | 0.8     |
+| 🟢Stable     | N/A     |
+| ⚠️Deprecated | N/A     |
+| ❌Removed    | N/A     |
 
 </details>
 
