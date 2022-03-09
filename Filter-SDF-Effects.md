@@ -1,4 +1,4 @@
-# Shader Signed Distance Field Effects ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
+# Shader Signed Distance Field Effects 🔴 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 
 The the SDF or signed distance field effects filter adds inner and outer shadows, glow effects and outlines to any source or scene.
 
@@ -8,12 +8,12 @@ Note that the SDF filter can be quite GPU intensive so keep an eye on GPU usage 
 
 <details><summary>Version Information</summary>
 
-| Status     | Version |
-|------------|---------|
-| Added      | 0.5     |
-| Unstable   | N/A     |
-| Stable     | N/A     |
-| Deprecated | N/A     |
-| Removed    | N/A     |
+| Status       | Version |
+|--------------|---------|
+| 🔴Added      | 0.5     |
+| 🟠Unstable   | N/A     |
+| 🟢Stable     | N/A     |
+| ⚠️Deprecated | N/A     |
+| ❌Removed    | N/A     |
 
 </details>
