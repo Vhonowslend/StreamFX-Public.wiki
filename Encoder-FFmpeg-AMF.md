@@ -1,15 +1,15 @@
-# AMD AMF (via FFmpeg) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg)
+# AMD AMF (via FFmpeg) 🟠 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
 
 
 <details><summary>Version Information</summary>
 
-| Status     | Version |
-|------------|---------|
-| Added      | 0.10    |
-| Unstable   | 0.10    |
-| Stable     | N/A     |
-| Deprecated | N/A     |
-| Removed    | N/A     |
+| Status       | Version |
+|--------------|---------|
+| 🔴Added      | 0.10    |
+| 🟠Unstable   | 0.10    |
+| 🟢Stable     | N/A     |
+| ⚠️Deprecated | N/A     |
+| ❌Removed    | N/A     |
 
 </details>
 
