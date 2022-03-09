@@ -7,10 +7,10 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 * ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) denotes availability on Linux.
 * ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) denotes availability on MacOS.
 
-## What does ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg), ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) and ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) mean?
-* ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg) marks a feature that is not quite ready for use in production and should only be used in Testing. As it is an experiment, everything about it may change, and no guarantees are given at all. If you use a feature marked like this, you are completely responsible for any damages or problems that occur with it.
-* ![Unstable](https://streamfx.xaymar.com/assets/states/state-unstable.svg) marks a feature that is more stable than Experimental, but still not quite ready for Production usage. It will undergo less drastic changes compared to Experimental features and will most likely not be removed. Using these in Production is not recommended, as they may still have unexpected side effects.
-* ![Stable](https://streamfx.xaymar.com/assets/states/state-stable.svg) marks a feature ready for Production, and usually do not recieve any harmful changes to their functionality. Depending on the amount of support requests and issues submitted, these features may be downgraded back to Unstable again at will.
+## What does 🔴, 🟠 and 🟢 mean?
+* 🔴 is an Experimental feature, which is not quite ready for use in production and should only be used in Testing. As it is an experiment, everything about it may change, and no guarantees are given at all. If you use a feature marked like this, you are completely responsible for any damages or problems that occur with it.
+* 🟠 marks a feature that is more stable than Experimental, but still not quite ready for Production usage. It will undergo less drastic changes compared to Experimental features and will most likely not be removed. Using these in Production is not recommended, as they may still have unexpected side effects.
+* 🟢 marks a feature ready for Production, and usually do not recieve any harmful changes to their functionality. Depending on the amount of support requests and issues submitted, these features may be downgraded back to Unstable again at will.
 
 ## What OBS software is supported by StreamFX?
 StreamFX supports all forks of OBS Studio that provide both libOBS and obs-frontend-api to plugins, as long as Qt is also being used. For example, OBS Studio will work fine. 
