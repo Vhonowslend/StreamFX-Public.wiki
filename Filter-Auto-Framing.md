@@ -1,4 +1,4 @@
-# Auto-Framing (Filter) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
+# Auto-Framing (Filter) 🔴 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
 Automatically frame your face, through the power of Machine Learning! This filter simulates what it's like to have a professional camera operator follow your every move on stage, never missing a beat. Get rid of your old manual cropping, and let modern technology handle what should be automatically happening.
 
 **⚠ This feature is not available if none of the supported providers are available. ⚠**
@@ -7,11 +7,11 @@ Automatically frame your face, through the power of Machine Learning! This filte
 
 | Status     | Version |
 |------------|---------|
-| Added      | 0.11    |
-| Unstable   | N/A     |
-| Stable     | N/A     |
-| Deprecated | N/A     |
-| Removed    | N/A     |
+| 🔴Added      | 0.11    |
+| 🟠Unstable   | N/A     |
+| 🟢Stable     | N/A     |
+| ⚠️Deprecated | N/A     |
+| ❌Removed    | N/A     |
 
 </details>
 
