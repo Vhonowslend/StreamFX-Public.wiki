@@ -1,16 +1,16 @@
-# Virtual Greenscreen (Filter) ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Experimental](https://streamfx.xaymar.com/assets/states/state-experimental.svg)
+# Virtual Greenscreen (Filter) 🔴 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
 
 **⚠ This feature is not available if none of the supported providers are available. ⚠**
 
 <details><summary>Version Information</summary>
 
-| Status     | Version |
-|------------|---------|
-| Added      | 0.11    |
-| Unstable   | N/A     |
-| Stable     | N/A     |
-| Deprecated | N/A     |
-| Removed    | N/A     |
+| Status       | Version |
+|--------------|---------|
+| 🔴Added      | 0.11    |
+| 🟠Unstable   | N/A     |
+| 🟢Stable     | N/A     |
+| ⚠️Deprecated | N/A     |
+| ❌Removed    | N/A     |
 
 </details>
 
