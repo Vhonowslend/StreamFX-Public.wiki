@@ -6,7 +6,7 @@
 | Status       | Version |
 |--------------|---------|
 | 🔴Added      | 0.10    |
-| 🟠Unstable   | 0.11    |
+| 🟠Unstable   | 0.10    |
 | 🟢Stable     | N/A     |
 | ⚠️Deprecated | N/A     |
 | ❌Removed    | N/A     |
