@@ -128,7 +128,7 @@ Not supported, so you just get the error: `#endif outside of #if/#else/#elif`.
 This will be parsed as if you wrote `#define A(X)`, and as such results in the error: `Expecting identifier`.  As a workaround, create the following custom macro, and use it as follows:
 
 `
-    #define parens(x) ((x))
+    #define parens(x) ((x)) 
     #define A parens(X)
 `
 
