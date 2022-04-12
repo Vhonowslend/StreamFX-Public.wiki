@@ -126,8 +126,8 @@ Not supported, so you just get the error: `#endif outside of #if/#else/#elif`.
 
 #### `#define A (X)`  
 This will be parsed as if you wrote `#define A(X)`, and as such results in the error: `Expecting identifier`.  As a workaround, create the following custom macro, and use it as follows:
-`#define parens(x) ((x))`
-`#define A parens(X)`
+`#define parens(x) ((x))
+#define A parens(X)`
 
 ### Parser
 #### `float4 my_func(float4 array[4])`  
