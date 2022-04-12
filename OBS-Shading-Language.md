@@ -124,11 +124,16 @@ The following problems are known to occur with OBS-SL, due to the parser being e
 #### `#if defined() ... #endif`
 Not supported, so you just get the error: `#endif outside of #if/#else/#elif`.
 
+
 #### `#define A (X)`  
 This will be parsed as if you wrote `#define A(X)`, and as such results in the error: `Expecting identifier`.  As a workaround, create the following custom macro, and use it as follows:
 
     #define parens(x) ((x)) 
     #define A parens(X)
+
+
+#### OBS may fail if a pre-processor directive is present on the first line of a shader source file.
+Workaround:  Start every shader file with a comment on the first line.
 
 
 ### Parser
