@@ -15,8 +15,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 1000 Series Quad-Core<br/>
-      Intel 7th Gen Quad-Core<br/>
+      AMD Ryzen 1000 Series Dual-Core or better<br/>
+      Intel Skylake Dual-Core or better<br/>
     </td>
   </tr>
   <tr>
@@ -70,8 +70,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 3000 Series Quad-Core<br/>
-      Intel 9th Gen Quad-Core<br/>
+      AMD Ryzen 3000 Series Dual-Core or better<br/>
+      Intel Cofee Lake Dual-Core or better<br/>
     </td>
   </tr>
   <tr>
@@ -119,10 +119,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 3000 Series Quad-Core<br/>
-      AMD Ryzen 5000 Series Dual-Core<br/>
-      Intel 9th Gen Quad-Core<br/>
-      Intel 10th Gen Dual-Core
+      AMD Ryzen 3000 Series Dual-Core or better<br/>
+      Intel Cofee Lake Dual-Core or better<br/>
     </td>
   </tr>
   <tr>
