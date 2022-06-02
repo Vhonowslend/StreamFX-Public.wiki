@@ -15,8 +15,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Excavator Series (or newer) Dual Core<br/>
-      Intel Haswell Series (or newer) Dual Core<br/>
+      [AMD Excavator Series](https://en.wikipedia.org/wiki/Excavator_(microarchitecture)) (or newer) Dual Core<br/>
+      [Intel Haswell Series](https://en.wikipedia.org/wiki/Haswell_(microarchitecture)) (or newer) Dual Core<br/>
     </td>
   </tr>
   <tr>
@@ -70,8 +70,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 1000 Series (or newer) Dual Core<br/>
-      Intel Skylake Series (or newer) Dual Core<br/>
+      [AMD Ryzen 1000 Series](https://en.wikipedia.org/wiki/Ryzen) (or newer) Dual Core<br/>
+      [Intel Skylake Series](https://en.wikipedia.org/wiki/Skylake_(microarchitecture)) (or newer) Dual Core<br/>
     </td>
   </tr>
   <tr>
@@ -119,8 +119,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 3000 Series (or newer) Dual Core<br/>
-      Intel Coffee Lake Refresh Series (or newer) Dual Core<br/>
+      [AMD Ryzen 3000 Series](https://en.wikipedia.org/wiki/Ryzen) (or newer) Dual Core<br/>
+      [Intel Coffee Lake Refresh Series](https://en.wikipedia.org/wiki/Coffee_Lake) (or newer) Dual Core<br/>
     </td>
   </tr>
   <tr>
