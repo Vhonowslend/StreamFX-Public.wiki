@@ -119,8 +119,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      [AMD Ryzen 3000 Series](https://en.wikipedia.org/wiki/Ryzen) (or newer) Dual Core<br/>
-      [Intel Coffee Lake Refresh Series](https://en.wikipedia.org/wiki/Coffee_Lake) (or newer) Dual Core<br/>
+      <a href="https://en.wikipedia.org/wiki/Ryzen">AMD Ryzen 3000 Series</a> (or newer) Dual Core<br/>
+      <a href="https://en.wikipedia.org/wiki/Coffee_Lake">Intel Coffee Lake Refresh Series</a> (or newer) Dual Core<br/>
     </td>
   </tr>
   <tr>
