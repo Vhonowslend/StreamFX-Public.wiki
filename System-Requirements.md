@@ -15,8 +15,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 1000 Series Dual-Core or better<br/>
-      Intel Skylake Dual-Core or better<br/>
+      AMD Excavator Series (or newer) Dual Core<br/>
+      Intel Haswell Series (or newer) Dual Core<br/>
     </td>
   </tr>
   <tr>
@@ -70,8 +70,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 3000 Series Dual-Core or better<br/>
-      Intel Cofee Lake Dual-Core or better<br/>
+      AMD Ryzen 1000 Series (or newer) Dual Core<br/>
+      Intel Skylake Series (or newer) Dual Core<br/>
     </td>
   </tr>
   <tr>
@@ -119,8 +119,8 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      AMD Ryzen 3000 Series Dual-Core or better<br/>
-      Intel Cofee Lake Dual-Core or better<br/>
+      AMD Ryzen 3000 Series (or newer) Dual Core<br/>
+      Intel Coffee Lake Refresh Series (or newer) Dual Core<br/>
     </td>
   </tr>
   <tr>
