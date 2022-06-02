@@ -15,7 +15,7 @@
   <tr>
     <th>CPU</th>
     <td colspan=3>
-      [AMD Excavator Series](https://en.wikipedia.org/wiki/Excavator_(microarchitecture)) (or newer) Dual Core<br/>
+      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a> (or newer) Dual Core<br/>
       [Intel Haswell Series](https://en.wikipedia.org/wiki/Haswell_(microarchitecture)) (or newer) Dual Core<br/>
     </td>
   </tr>
