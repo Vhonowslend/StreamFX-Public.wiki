@@ -8,9 +8,9 @@
   </tr>
   <tr>
     <th>OS</th>
-    <td>Windows 10 1903</td>
+    <td>Windows 10 2004</td>
     <td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-    <td>10.15</td>
+    <td>MacOS 10.15</td>
   </tr>
   <tr>
     <th>CPU</th>
@@ -63,9 +63,9 @@
   </tr>
   <tr>
     <th>OS</th>
-    <td>Windows 10 1903</td>
+    <td>Windows 10 2004<br>Windows 11</td>
     <td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-    <td>10.15</td>
+    <td>MacOS 10.15</td>
   </tr>
   <tr>
     <th>CPU</th>
@@ -112,9 +112,9 @@
   </tr>
   <tr>
     <th>OS</th>
-    <td>Windows 10 20H2</td>
-    <td>Ubuntu 20.04<br/>(or equivalent Distro)</td>
-    <td>11.x</td>
+    <td>Windows 10 21H1</td>
+    <td>Ubuntu 22.04<br/>(or equivalent Distro)</td>
+    <td>MacOS 12</td>
   </tr>
   <tr>
     <th>CPU</th>
