@@ -13,7 +13,7 @@
     <td>MacOS 10.15</td>
   </tr>
   <tr>
-    <th>CPU</th>
+    <th>CPU<a href="#Notes"><sup>a</sup></a></th>
     <td colspan=3>
       <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a> (or newer) Dual Core<br/>
       <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a> (or newer) Dual Core<br/>
@@ -68,7 +68,7 @@
     <td>MacOS 10.15</td>
   </tr>
   <tr>
-    <th>CPU</th>
+    <th>CPU<a href="#Notes"><sup>a</sup></a></th>
     <td colspan=3>
       <a href="https://en.wikipedia.org/wiki/Ryzen">AMD Ryzen 1000 Series</a> (or newer) Dual Core<br/>
       <a href="https://en.wikipedia.org/wiki/Skylake_(microarchitecture)">Intel Skylake Series</a> (or newer) Dual Core<br/>
@@ -117,7 +117,7 @@
     <td>MacOS 12</td>
   </tr>
   <tr>
-    <th>CPU</th>
+    <th>CPU<a href="#Notes"><sup>a</sup></a></th>
     <td colspan=3>
       <a href="https://en.wikipedia.org/wiki/Ryzen">AMD Ryzen 3000 Series</a> (or newer) Dual Core<br/>
       <a href="https://en.wikipedia.org/wiki/Coffee_Lake">Intel Coffee Lake Refresh Series</a> (or newer) Dual Core<br/>
@@ -150,3 +150,8 @@
     <td></td>
   </tr>
 </table>
+
+# Notes
+a. StreamFX requires the presence of the following architectures:
+  - On x86/x64/x86_64: MMX, SSe, SSE2, SSE3, SSSE3, SSE4, SSE4.1, SSE4.2, BMI, BMI2, FMA, F16C, MOVBE, PCLMUL, POPCNT
+  - On ARM64: HardFloat, Neon
