@@ -22,7 +22,7 @@
   <tr>
     <th>RAM</th>
     <td align=center>8 GiB</td>
-    <td align=center colspan=2>4 GiB</td>
+    <td align=center colspan=2>6 GiB</td>
   </tr>
   <tr>
     <th>GPU</th>
@@ -34,7 +34,7 @@
     <td colspan=2>
       OpenGL 3<br />
       Shader Model 4<br />
-      2 GiB VRAM
+      3 GiB VRAM
     </td>
   </tr>
   <tr>
