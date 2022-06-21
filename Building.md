@@ -9,10 +9,10 @@ The Standalone build method is intended for isolated debugging and development, 
 - [CMake](https://cmake.org/)
 - [Git](https://git-scm.com/)
 - [Visual Studio](https://visualstudio.microsoft.com/vs/) 2019 (or newer)
-- *Optional:* [LLVM](https://releases.llvm.org/)
+- *Optional:* [LLVM](https://releases.llvm.org/)  
   Used by clang-format and clang-tidy integration with ENABLE_CLANG.
-- *Optional:* [InnoSetup](https://jrsoftware.org/isinfo.php)
-  Used for packaging installers.
+- *Optional:* [InnoSetup](https://jrsoftware.org/isinfo.php)  
+  Used for packaging installers and not required for anything else.
 
 ##### Linux
 - Essential Build Tools  
