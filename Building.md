@@ -231,6 +231,10 @@ The StreamFX project will attempt to automatically fulfill some of its dependenc
     Enable the Shader source feature.
 - `ENABLE_TRANSITION_SHADER`
     Enable the Shader transition feature.
+- `ENABLE_FRONTEND`
+    Enable the OBS Studio front-end integration.
+- `ENABLE_UPDATER`
+    Enable the Auto-Updater integration, works much better if ENABLE_FRONTEND is also enabled.
 
 ### Installing
 These options are only available in Standalone mode.
@@ -253,12 +257,3 @@ These options are only available in Standalone mode.
     The suffix to attach to the name, before the file extension. If left blank will attach the current version string to the package.
 - `STRUCTURE_UNIFIED`
     Enable to replace the PACKAGE_ZIP target with a target that generates a single `.obs` file instead.
-
-
-
-
-
-### All Build Modes:
-
-- `ENABLE_FRONTEND`: Enable OBS Front-End integration.
-- `ENABLE_UPDATER`: Enable Updater code (works better with ENABLE_FRONTEND).
