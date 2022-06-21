@@ -1,7 +1,5 @@
 # Building
-The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio. These build modes allow for different methods of developing and building StreamFX, and each have their own weaknesses and strength. For new developers, it is recommended to build in Bundled mode.
-
-This guide assumes that you already have some knowledge about CMake from the [the official CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html). It also will only go over the CMake GUI approach, as the non-GUI users should already be aware of how to use CMake since they chose to live on hard mode themselves.
+The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio. These build modes allow for different methods of developing and building StreamFX, and each have their own weaknesses and strength. For new developers, it is recommended to build in Bundled mode and ensure that you understand how to use the tools you are about to use. For simplicity sake, this guide assumes that you already know how to use CMake and will only go over the required information for building.
 
 ## Building: Standalone
 The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
@@ -20,12 +18,16 @@ The Standalone build method is intended for isolated debugging and development, 
 
 ##### Additional Dependencies on Linux
 - [Qt](https://www.qt.io/)
-    - Qt5 is required for OBS Studio <28.0
-    - Qt6 is required for OBS Studio >=28.0
+    - Qt5 (StreamFX <0.12, OBS Studio <28.0)  
+      **Debian / Ubuntu:** `qtbase5-dev qtbase5-private-dev libqt5svg5-dev`
+    - Qt6 (StreamFX >=0.12, OBS Studio >28.0)  
+      **Debian / Ubuntu:** `qtbase6-dev qtbase6-private-dev libqt6svg5-dev`
 - [FFmpeg](https://ffmpeg.org/)
 - *Either:*
-    - GCC 10 (or newer)
-    - LLVM + Clang 14 (or newer)
+    - GCC 10 (or newer)  
+      **Debian / Ubuntu:** `sudo apt install gcc-10`
+    - LLVM + Clang 14 (or newer)  
+      **Debian / Ubuntu:** `bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)" all 14`
 
 ##### Additional Dependencies on MacOS
 * MacOS 10.15 (or newer)
