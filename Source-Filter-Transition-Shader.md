@@ -119,9 +119,9 @@ This is an automatically set option, ensure that the user does not see it by set
 #### float4 Time
 The current time since the creation of the shader, in seconds. 
 
-* x: Time in seconds since the source was created. (float)
-* y: Time in the current second.
-* z: Time in seconds since the source was created. (rounded down to nearest integer)
+* x: Total time passed since the source was created.
+* y: Fractional time in the current second.
+* z: Total time passed since the source was created in integer seconds.
 * w: Reserved
 
 This is an automatically set option, ensure that the user does not see it by setting the annotation 'bool automatic = true;'.
