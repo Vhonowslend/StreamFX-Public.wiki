@@ -130,73 +130,129 @@ The StreamFX project is extremely configurable and allows you to create tailored
 
 ### Generic
 - `GIT`
-  Path to the `git` binary on your system, for use with features that require git during configuration and generation.
+    Path to the `git` binary on your system, for use with features that require git during configuration and generation.
 - `VERSION`
-  The version to use for generating files as one of: `A`, `A.B`, `A.B.C`, `A.B.C-gEEEEEEEE`, `A.B.C.D`, `A.B.C.D-gEEEEEEEE`. Leave blank to automatically detect with git.
+    The version to use for generating files as one of: `A`, `A.B`, `A.B.C`, `A.B.C-gEEEEEEEE`, `A.B.C.D`, `A.B.C.D-gEEEEEEEE`. Leave blank to automatically detect with git.
+- `ENABLE_CODESIGN`
+    Enable code signing integration on supported platforms.
 - `ENABLE_CLANG`
-  Enable integration of `clang-format` and `clang-tidy`
-- `ENABLE_PROFILING`
-  Enable CPU and GPU profiling code, this option reduces performance drastically.
-- `TARGET_*`
-  Specify which architecture target the generated binaries will use.
+    Enable integration of `clang-format` and `clang-tidy`
 
 ### Auto-Dependencies
 The StreamFX project will attempt to automatically fulfill some of its dependencies with known good versions. These options are only available in Standalone mode.
 
 - `AOM_DOWNLOAD`
-  Should the AOM AV1 dependency be downloaded automatically?
+    Should the AOM AV1 dependency be downloaded automatically?
 - `AOM_DOWNLOAD_URL`
-  If AOM_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+    If AOM_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
 - `AOM_DOWNLOAD_HASH`
-  If AOM_DOWNLOAD is true, and AOM_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+    If AOM_DOWNLOAD is true, and AOM_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
 - `AOM_PATH`
-  If AOM_DOWNLOAD is false, should specify the exact path to AOM AV1.
+    If AOM_DOWNLOAD is false, should specify the exact path to AOM AV1.
 - `OBS_DOWNLOAD`
-  Should the libOBS dependency be downloaded automatically?
+    Should the libOBS dependency be downloaded automatically?
 - `OBS_DOWNLOAD_URL`
-  If OBS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+    If OBS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
 - `OBS_DOWNLOAD_HASH`
-  If OBS_DOWNLOAD is true, and OBS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+    If OBS_DOWNLOAD is true, and OBS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
 - `OBS_PATH`
-  If OBS_DOWNLOAD is false, should specify the exact path to libOBS.
+    If OBS_DOWNLOAD is false, should specify the exact path to libOBS.
 - `OBSDEPS_DOWNLOAD`
-  Should the obs-deps dependency be downloaded automatically?
+    Should the obs-deps dependency be downloaded automatically?
 - `OBSDEPS_DOWNLOAD_URL`
-  If OBSDEPS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+    If OBSDEPS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
 - `OBSDEPS_DOWNLOAD_HASH`
-  If OBSDEPS_DOWNLOAD is true, and OBSDEPS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+    If OBSDEPS_DOWNLOAD is true, and OBSDEPS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
 - `OBSDEPS_PATH`
-  If OBSDEPS_DOWNLOAD is false, should specify the exact path to obs-deps.
+    If OBSDEPS_DOWNLOAD is false, should specify the exact path to obs-deps.
 - `QT_DOWNLOAD`
-  Should the Qtdependency be downloaded automatically?
+    Should the Qtdependency be downloaded automatically?
 - `QT_DOWNLOAD_URL`
-  If QT_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+    If QT_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
 - `QT_DOWNLOAD_HASH`
-  If QT_DOWNLOAD is true, and QT_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+    If QT_DOWNLOAD is true, and QT_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
 - `QT_PATH`
-  If QT_DOWNLOAD is false, should specify the exact path to Qt.
+    If QT_DOWNLOAD is false, should specify the exact path to Qt.
+
+### Compiling
+- `ENABLE_FASTMATH`
+    Enable fast math optimizations if the compiler supports them. This trades precision for performance, and is usually good enough anyway.
+- `ENABLE_LTO`
+    Enable link time optimization for faster binaries in exchange for longer build times.
+- `ENABLE_PROFILING`
+    Enable CPU and GPU profiling code, this option reduces performance drastically.
+- `TARGET_*`
+    Specify which architecture target the generated binaries will use.
+
+### Features
+- `ENABLE_ENCODER_AOM_AV1`
+    Enable the AOM-AV1 encoder feature.
+- `ENABLE_ENCODER_FFMPEG`
+    Enable the FFmpeg encoder feature.
+- `ENABLE_ENCODER_FFMPEG_AMF`
+    Enable the AMF provider for the FFmpeg encoder feature.
+- `ENABLE_ENCODER_FFMPEG_DNXHR`
+    Enable the DNxHR provider for the FFmpeg encoder feature.
+- `ENABLE_ENCODER_FFMPEG_NVENC`
+    Enable the NVENC provider for the FFmpeg encoder feature.
+- `ENABLE_ENCODER_FFMPEG_PRORES`
+    Enable the ProRes provider for the FFmpeg encoder feature.
+- `ENABLE_FILTER_AUTOFRAMING`
+    Enable the Auto-Framing filter feature.
+- `ENABLE_FILTER_AUTOFRAMING_NVIDIA`
+    Enable the NVIDIA provider for the Auto-Framing filter feature.
+- `ENABLE_FILTER_BLUR`
+    Enable the Blur filter feature.
+- `ENABLE_FILTER_COLOR_GRADE`
+    Enable the Color Grading filter feature.
+- `ENABLE_FILTER_DENOISING`
+    Enable the Denoising filter feature.
+- `ENABLE_FILTER_DENOISING_NVIDIA`
+    Enable the NVIDIA provider for the Denoising filter feature.
+- `ENABLE_FILTER_DYNAMIC_MASK`
+    Enable the Dynamic Mask filter feature.
+- `ENABLE_FILTER_SDF_EFFECTS`
+    Enable the SDF Effects filter feature.
+- `ENABLE_FILTER_SHADER`
+    Enable the Shader filter feature.
+- `ENABLE_FILTER_TRANSFORM`
+    Enable the 3D Transform filter feature.
+- `ENABLE_FILTER_UPSCALING`
+    Enable the Upscaling filter feature.
+- `ENABLE_FILTER_UPSCALING_NVIDIA`
+    Enable the NVIDIA provider for the Upscaling filter feature.
+- `ENABLE_FILTER_VIRTUAL_GREENSCREEN`
+    Enable the Virtual Greenscreen filter feature.
+- `ENABLE_FILTER_VIRTUAL_GREENSCREEN_NVIDIA`
+    Enable the NVIDIA provider for the Virtual Greenscreen filter feature.
+- `ENABLE_SOURCE_MIRROR`
+    Enable the Source Mirror source feature.
+- `ENABLE_SOURCE_SHADER`
+    Enable the Shader source feature.
+- `ENABLE_TRANSITION_SHADER`
+    Enable the Shader transition feature.
 
 ### Installing
 These options are only available in Standalone mode.
 
 - `CMAKE_INSTALL_PREFIX`
-  The path in which installed content should be placed when building the `install` target.
+    The path in which installed content should be placed when building the `install` target.
 - `STRUCTURE_PACKAGEMANAGER`
-  If enabled will install files in a layout compatible with package managers.
+    If enabled will install files in a layout compatible with package managers.
 - `STRUCTURE_UNIFIED`
-  Enable to install files in a layout compatible with an OBS Studio plugin manager.
+    Enable to install files in a layout compatible with an OBS Studio plugin manager.
 
 ### Packaging
 These options are only available in Standalone mode.
 
 - `PACKAGE_NAME`
-  The name of the packaged archive, excluding the prefix, suffix and extension.
+    The name of the packaged archive, excluding the prefix, suffix and extension.
 - `PACKAGE_PREFIX`
-  The path in which the packages should be placed.
+    The path in which the packages should be placed.
 - `PACKAGE_SUFFIX`
-  The suffix to attach to the name, before the file extension. If left blank will attach the current version string to the package.
+    The suffix to attach to the name, before the file extension. If left blank will attach the current version string to the package.
 - `STRUCTURE_UNIFIED`
-  Enable to replace the PACKAGE_ZIP target with a target that generates a single `.obs` file instead.
+    Enable to replace the PACKAGE_ZIP target with a target that generates a single `.obs` file instead.
 
 
 
