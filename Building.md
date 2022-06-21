@@ -137,6 +137,44 @@ The StreamFX project is extremely configurable and allows you to create tailored
   Enable integration of `clang-format` and `clang-tidy`
 - `ENABLE_PROFILING`
   Enable CPU and GPU profiling code, this option reduces performance drastically.
+- `TARGET_*`
+  Specify which architecture target the generated binaries will use.
+
+### Auto-Dependencies
+The StreamFX project will attempt to automatically fulfill some of its dependencies with known good versions. These options are only available in Standalone mode.
+
+- `AOM_DOWNLOAD`
+  Should the AOM AV1 dependency be downloaded automatically?
+- `AOM_DOWNLOAD_URL`
+  If AOM_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+- `AOM_DOWNLOAD_HASH`
+  If AOM_DOWNLOAD is true, and AOM_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+- `AOM_PATH`
+  If AOM_DOWNLOAD is false, should specify the exact path to AOM AV1.
+- `OBS_DOWNLOAD`
+  Should the libOBS dependency be downloaded automatically?
+- `OBS_DOWNLOAD_URL`
+  If OBS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+- `OBS_DOWNLOAD_HASH`
+  If OBS_DOWNLOAD is true, and OBS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+- `OBS_PATH`
+  If OBS_DOWNLOAD is false, should specify the exact path to libOBS.
+- `OBSDEPS_DOWNLOAD`
+  Should the obs-deps dependency be downloaded automatically?
+- `OBSDEPS_DOWNLOAD_URL`
+  If OBSDEPS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+- `OBSDEPS_DOWNLOAD_HASH`
+  If OBSDEPS_DOWNLOAD is true, and OBSDEPS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+- `OBSDEPS_PATH`
+  If OBSDEPS_DOWNLOAD is false, should specify the exact path to obs-deps.
+- `QT_DOWNLOAD`
+  Should the Qtdependency be downloaded automatically?
+- `QT_DOWNLOAD_URL`
+  If QT_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
+- `QT_DOWNLOAD_HASH`
+  If QT_DOWNLOAD is true, and QT_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
+- `QT_PATH`
+  If QT_DOWNLOAD is false, should specify the exact path to Qt.
 
 ### Installing
 These options are only available in Standalone mode.
@@ -160,10 +198,9 @@ These options are only available in Standalone mode.
 - `STRUCTURE_UNIFIED`
   Enable to replace the PACKAGE_ZIP target with a target that generates a single `.obs` file instead.
 
-### Auto-Dependency
-The StreamFX project will attempt to automatically fulfill some of its dependencies with known good versions. These options are only available in Standalone mode.
 
-### 
+
+
 
 ### All Build Modes:
 
