@@ -1,4 +1,8 @@
-# Building: Bundled with OBS Studio
+# Building
+The StreamFX project natively supports two modes of building: Standalone and Bundled.
+
+
+## Building: Bundled with OBS Studio
 Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
 
 1. [Prepare OBS Studio for building on your platform.](https://obsproject.com/wiki/install-instructions)
