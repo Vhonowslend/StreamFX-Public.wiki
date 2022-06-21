@@ -1,6 +1,8 @@
 # Building
 The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio. These build modes allow for different methods of developing and building StreamFX, and each have their own weaknesses and strength. For new developers, it is recommended to build in Bundled mode.
 
+This guide assumes that you already have some knowledge about CMake from the [the official CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html). It also will only go over the CMake GUI approach, as the non-GUI users should already be aware of how to use CMake since they chose to live on hard mode themselves.
+
 ## Building: Standalone
 The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
 
@@ -32,55 +34,28 @@ The Standalone build method is intended for isolated debugging and development, 
 ### 2. Clone the Project
 Clone the project with your git tool of choice, including all submodules, into a directory of your choice. If your tool of choice is git directly, the command to do this is: `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
 
-### 3. Configure with CMake
+### 3. Configure & Generate Makefiles
+1. Open CMake (cmake-gui) and wait for it to open.
+2. Click the "Browse Source..." button and select the directory you just cloned the project into.
+3. Click the "Browse Build..." button, create a new "build" directory in the cloned project directory, and select it.
+4. Click "Configure", select the Generator, Platform and Toolset, then wait for it to finish.
+    - The Auto-Dependency system may automatically download up-to-date required dependencies which can take multiple minutes. If an error occurs during this, simply click "Configure" again.
+    - If the Auto-Dependency system is unwanted, consider taking a look at [Available CMake Options](#available-cmake-options) for more information.
+5. Click "Generate" and wait for it to finish.
+6. If an IDE Generator was used, the "Open Project" button will be available to open the project in the IDE of choice.
+
+### 4. Compiling with CMake
 
 
 
-### 4. Generate with CMake
 
-
-### 5. Open the Project and code!
-
-
-### Compiling
-1. Clone the repository with submodules:
-  `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
-2. Start configuring the project.
-    - In `cmake`, use `-H` to point it at the source and `-B` to point it at the build directory.
-    - In `cmake-gui`, click "Browse Source" and "Browse Build" to select source and build directory respectively, and then click Configure.
-3. Configure for Qt5:
-    - `cmake`: Add `-DQt5_DIR="path to qt5"`, where "path to qt5" is replaced by the actual path.
-    - `cmake-gui`: Adjust the `Qt5_DIR` option to point at Qt5.
-    - **The path must point at where `Qt5Config.cmake` is.**
-4. Generate project makefiles:
-    - `cmake`: Run the configure command with all new options added.
-    - `cmake-gui`: Click the Generate button.
+### 4. Open the Project and code!
 5. Build the project:
     - `cmake`: Run the `--build` command, which should take care of everything.
     - `cmake-gui`: Use your favourite IDE of choice.
-
-## Linux - Debian, Ubuntu, and similar
-
-3. Start configuring the project.
-    - In `cmake`, use `-H` to point it at the source and `-B` to point it at the build directory.
-    - In `cmake-gui`, click "Browse Source" and "Browse Build" to select source and build directory respectively, and then click Configure.
-4. Generate project makefiles:
-    - `cmake`: Run the configure command with all new options added.
-    - `cmake-gui`: Click the Generate button.
 5. Build the project:
     - `cmake`: Run the `--build` command, which should take care of everything.
     - `cmake-gui`: Use your favourite IDE of choice.
-
-3. Start configuring the project.
-    - In `cmake`, use `-S` to point it at the source and `-B` to point it at the build directory.
-    - In `cmake-gui`, click "Browse Source" and "Browse Build" to select source and build directory respectively, and then click Configure.
-4. Configure for Qt5:
-    - `cmake`: Add `-DQt5_DIR="path to qt5"`, where "path to qt5" is replaced by the actual path.
-    - `cmake-gui`: Adjust the `Qt5_DIR` option to point at Qt5.
-    - **The path must point at where `Qt5Config.cmake` is.**
-5. Generate project makefiles:
-    - `cmake`: Run the configure command with all new options added.
-    - `cmake-gui`: Click the Generate button.
 6. Build the project:
     - `cmake`: Run the `--build` command, which should take care of everything.
     - `cmake-gui`: Use your favourite IDE of choice.
