@@ -56,10 +56,7 @@ Clone the project with your git tool of choice, including all submodules, into a
 6. If an IDE Generator was used, the "Open Project" button will be available to open the project in the IDE of choice.
 
 ### Compiling with CMake
-If you used an IDE Generator, you can use your IDE to build the entire project and even debug it with some additional configuration. If you did not use an IDE Generator, you will have to make do with the `cmake --build` command line interface. 
-
-
-
+If you used an IDE Generator, you can use your IDE to build the entire project and even debug it with some additional configuration. If you did not use an IDE Generator, you will have to make do with the `cmake --build` command line interface. Refer to the CMake documentation for additional help on using CMake if you chose a higher difficulty setting.
 
 ## Building: Bundled
 Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
