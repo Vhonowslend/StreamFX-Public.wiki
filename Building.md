@@ -4,39 +4,48 @@ The StreamFX project natively supports two modes of building, Standalone and Bun
 ## Building: Standalone
 The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
 
-### 1. Install Prerequisites / Dependencies:
-- Full non-experimental C++17 support
+### Install Prerequisites / Dependencies:
+##### Windows
 - [CMake](https://cmake.org/)
 - [Git](https://git-scm.com/)
-
-##### Additional Dependencies on Windows
 - [Visual Studio](https://visualstudio.microsoft.com/vs/) 2019 (or newer)
 - *Optional:* [LLVM](https://releases.llvm.org/)
   Used by clang-format and clang-tidy integration with ENABLE_CLANG.
 - *Optional:* [InnoSetup](https://jrsoftware.org/isinfo.php)
   Used for packaging installers.
 
-##### Additional Dependencies on Linux
-- [Qt](https://www.qt.io/)
-    - Qt5 (StreamFX <0.12, OBS Studio <28.0)  
-      **Debian / Ubuntu:** `qtbase5-dev qtbase5-private-dev libqt5svg5-dev`
-    - Qt6 (StreamFX >=0.12, OBS Studio >28.0)  
-      **Debian / Ubuntu:** `qtbase6-dev qtbase6-private-dev libqt6svg5-dev`
-- [FFmpeg](https://ffmpeg.org/)
+##### Linux
+- Essential Build Tools  
+  **Debian / Ubuntu:** `sudo apt install build-essential checkinstall pkg-config` 
 - *Either:*
     - GCC 10 (or newer)  
       **Debian / Ubuntu:** `sudo apt install gcc-10`
     - LLVM + Clang 14 (or newer)  
       **Debian / Ubuntu:** `bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)" all 14`
+- [CMake](https://cmake.org/)  
+  **Debian / Ubuntu:** `sudo apt install cmake`
+- [Git](https://git-scm.com/)  
+  **Debian / Ubuntu:** `sudo apt install git`
+- [Qt](https://www.qt.io/)
+    - Qt5 (StreamFX <0.12, OBS Studio <28.0)  
+      **Debian / Ubuntu:** `sudo apt install qtbase5-dev qtbase5-private-dev libqt5svg5-dev`
+    - Qt6 (StreamFX >=0.12, OBS Studio >28.0)  
+      **Debian / Ubuntu:** `sudo apt install qtbase6-dev qtbase6-private-dev libqt6svg5-dev`
+- [FFmpeg](https://ffmpeg.org/)  
+  **Debian / Ubuntu**: `sudo apt install libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev`
+- [CURL](https://curl.se/)
+  **Debian / Ubuntu:** `sudo apt install libcurl4-openssl-dev` 
 
-##### Additional Dependencies on MacOS
-* MacOS 10.15 (or newer)
-* Xcode 11.x (or newer)
+##### MacOS
+- MacOS 10.15 (or newer)
+- Xcode 11.x (or newer)
+- [CMake](https://cmake.org/)
+- [Git](https://git-scm.com/)
 
-### 2. Clone the Project
+### Clone the Project
 Clone the project with your git tool of choice, including all submodules, into a directory of your choice. If your tool of choice is git directly, the command to do this is: `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
 
-### 3. Configure & Generate Makefiles
+### Configure & Generate Makefiles
 1. Open CMake (cmake-gui) and wait for it to open.
 2. Click the "Browse Source..." button and select the directory you just cloned the project into.
 3. Click the "Browse Build..." button, create a new "build" directory in the cloned project directory, and select it.
@@ -46,21 +55,11 @@ Clone the project with your git tool of choice, including all submodules, into a
 5. Click "Generate" and wait for it to finish.
 6. If an IDE Generator was used, the "Open Project" button will be available to open the project in the IDE of choice.
 
-### 4. Compiling with CMake
+### Compiling with CMake
+If you used an IDE Generator, you can use your IDE to build the entire project and even debug it with some additional configuration. If you did not use an IDE Generator, you will have to make do with the `cmake --build` command line interface. 
 
 
 
-
-### 4. Open the Project and code!
-5. Build the project:
-    - `cmake`: Run the `--build` command, which should take care of everything.
-    - `cmake-gui`: Use your favourite IDE of choice.
-5. Build the project:
-    - `cmake`: Run the `--build` command, which should take care of everything.
-    - `cmake-gui`: Use your favourite IDE of choice.
-6. Build the project:
-    - `cmake`: Run the `--build` command, which should take care of everything.
-    - `cmake-gui`: Use your favourite IDE of choice.
 
 ## Building: Bundled
 Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
