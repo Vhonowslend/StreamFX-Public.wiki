@@ -1,36 +1,46 @@
 # Building
-The StreamFX project natively supports two modes of building: Standalone and Bundled.
+The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio. These build modes allow for different methods of developing and building StreamFX, and each have their own weaknesses and strength. For new developers, it is recommended to build in Bundled mode.
 
+## Building: Standalone
+The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
 
-## Building: Bundled with OBS Studio
-Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
-
-1. [Prepare OBS Studio for building on your platform.](https://obsproject.com/wiki/install-instructions)
-    - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` to enable full C++17 support in Xcode.
-2. Add StreamFX to the OBS Studio project:
-    1. Navigate to either of these directories:
-         - **With UI:** `<obs studio source>/UI/frontend-plugins`
-         - **Without UI:** `<obs studio source>/plugins`
-    2. Open a `git` enabled shell (git-bash on windows).
-    3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
-    4. Run `git submodule update --init --recursive`.
-    5. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
-3. Configure the OBS Studio build again using CMake.
-4. Done. StreamFX is now part of the build.
-
-If you're using the scripts meant for continuous integration, you may have to do [some additional changes](https://discord.com/channels/348973006581923840/374636084883095554/805715150345732096). The instructions here are primarily intended for building using CMake directly, but may work for other methods as well.
-
-# Building: Standalone
-As an additional option for building the plugin, it can be built in a "Standalone" way which requires no additional build steps from other projects like OBS Studio. This option is mainly used by Continuous Integration, and should be considered a complete luxury - if it does not work on your system, please use the primary way to develop and build StreamFX instead.
-
-## Windows
-### Prerequisites / Dependencies
-- [Visual Studio 2019 (or later)](https://visualstudio.microsoft.com/vs/)
+### 1. Install Prerequisites / Dependencies:
+- Full non-experimental C++17 support
 - [CMake](https://cmake.org/)
-- [Git](https://git-scm.com/download/win)
-- [Qt 5.15.2](https://www.qt.io/)
-- Optional: [LLVM](https://releases.llvm.org/)
-- Optional: [InnoSetup](https://jrsoftware.org/isinfo.php)
+- [Git](https://git-scm.com/)
+
+##### Additional Dependencies on Windows
+- [Visual Studio](https://visualstudio.microsoft.com/vs/) 2019 (or newer)
+- *Optional:* [LLVM](https://releases.llvm.org/)
+  Used by clang-format and clang-tidy integration with ENABLE_CLANG.
+- *Optional:* [InnoSetup](https://jrsoftware.org/isinfo.php)
+  Used for packaging installers.
+
+##### Additional Dependencies on Linux
+- [Qt](https://www.qt.io/)
+    - Qt5 is required for OBS Studio <28.0
+    - Qt6 is required for OBS Studio >=28.0
+- [FFmpeg](https://ffmpeg.org/)
+- *Either:*
+    - GCC 10 (or newer)
+    - LLVM + Clang 14 (or newer)
+
+##### Additional Dependencies on MacOS
+* MacOS 10.15 (or newer)
+* Xcode 11.x (or newer)
+
+### 2. Clone the Project
+Clone the project with your git tool of choice, including all submodules, into a directory of your choice. If your tool of choice is git directly, the command to do this is: `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
+
+### 3. Configure with CMake
+
+
+
+### 4. Generate with CMake
+
+
+### 5. Open the Project and code!
+
 
 ### Compiling
 1. Clone the repository with submodules:
@@ -50,12 +60,7 @@ As an additional option for building the plugin, it can be built in a "Standalon
     - `cmake-gui`: Use your favourite IDE of choice.
 
 ## Linux - Debian, Ubuntu, and similar
-### Prerequisites / Dependencies
-- GCC or Clang/LLVM
-- [CMake](https://cmake.org/)
-- Git
-- [Qt 5.15.2](https://www.qt.io/)
-- FFmpeg
+
 
 ### Compiling
 1. Clone the repository with submodules:
@@ -81,12 +86,6 @@ As an additional option for building the plugin, it can be built in a "Standalon
 
 ## MacOS
 ### Prerequisites / Dependencies
-* MacOS 10.15 or newer
-* Xcode 11.x or newer
-* CMake
-* Optional: Homebrew
-* Optional: Qt5
-* Optional: FFmpeg
 
 ### Compiling
 1. Clone the repository with submodules:
@@ -108,47 +107,65 @@ As an additional option for building the plugin, it can be built in a "Standalon
     - `cmake`: Run the `--build` command, which should take care of everything.
     - `cmake-gui`: Use your favourite IDE of choice.
 
-# All CMake options provided or relevant to StreamFX
-Options will be prefixed by `StreamFX_` when building as a sub-project of another CMake project, please keep this in mind.
+## Building: Bundled
+Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
+
+1. [Prepare OBS Studio for building on your platform.](https://obsproject.com/wiki/install-instructions)
+    - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` to enable full C++17 support in Xcode.
+2. Add StreamFX to the OBS Studio project:
+    1. Navigate to either of these directories:
+         - **With UI:** `<obs studio source>/UI/frontend-plugins`
+         - **Without UI:** `<obs studio source>/plugins`
+    2. Open a `git` enabled shell (git-bash on windows).
+    3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
+    4. Run `git submodule update --init --recursive`.
+    5. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
+3. Configure the OBS Studio build again using CMake.
+4. Done. StreamFX is now part of the build.
+
+If you're using the scripts meant for continuous integration, you may have to do [some additional changes](https://discord.com/channels/348973006581923840/374636084883095554/805715150345732096). The instructions here are primarily intended for building using CMake directly, but may work for other methods as well.
+
+## Available CMake Options
+The StreamFX project is extremely configurable and allows you to create tailored versions just for your own experience. Note that many options will be prefixed by `StreamFX_` if the build is detected to be of the Bundled variety in order to avoid collisions.
+
+### Generic
+- `GIT`
+  Path to the `git` binary on your system, for use with features that require git during configuration and generation.
+- `VERSION`
+  The version to use for generating files as one of: `A`, `A.B`, `A.B.C`, `A.B.C-gEEEEEEEE`, `A.B.C.D`, `A.B.C.D-gEEEEEEEE`. Leave blank to automatically detect with git.
+- `ENABLE_CLANG`
+  Enable integration of `clang-format` and `clang-tidy`
+- `ENABLE_PROFILING`
+  Enable CPU and GPU profiling code, this option reduces performance drastically.
+
+### Installing
+These options are only available in Standalone mode.
+
+- `CMAKE_INSTALL_PREFIX`
+  The path in which installed content should be placed when building the `install` target.
+- `STRUCTURE_PACKAGEMANAGER`
+  If enabled will install files in a layout compatible with package managers.
+- `STRUCTURE_UNIFIED`
+  Enable to install files in a layout compatible with an OBS Studio plugin manager.
+
+### Packaging
+These options are only available in Standalone mode.
+
+- `PACKAGE_NAME`
+  The name of the packaged archive, excluding the prefix, suffix and extension.
+- `PACKAGE_PREFIX`
+  The path in which the packages should be placed.
+- `PACKAGE_SUFFIX`
+  The suffix to attach to the name, before the file extension. If left blank will attach the current version string to the package.
+- `STRUCTURE_UNIFIED`
+  Enable to replace the PACKAGE_ZIP target with a target that generates a single `.obs` file instead.
+
+### Auto-Dependency
+The StreamFX project will attempt to automatically fulfill some of its dependencies with known good versions. These options are only available in Standalone mode.
+
+### 
 
 ### All Build Modes:
 
-- `VERSION`: The version to embed into the binary with the format `([0-9]+)\.([0-9]+)\.([0-9]+)(|[a-z]{1,1}[0-9]+)(|-[0-9]+)-(|-[a-fA-F0-9]{8,8})`. This is normally automatically detected from Git, if Git is available.
-- `ENABLE_ENCODER_FFMPEG`: Enable FFmpeg encoder integration.
-- `ENABLE_ENCODER_FFMPEG_AMF`: Enable AMF handler for FFmpeg encoder integration.
-- `ENABLE_ENCODER_FFMPEG_NVENC`: Enable NVENC handler for FFmpeg encoder integration.
-- `ENABLE_ENCODER_FFMPEG_PRORES`: Enable ProRES handler for FFmpeg encoder integration.
-- `ENABLE_FILTER_BLUR`: Enable Blur filter.
-- `ENABLE_FILTER_COLOR_GRADE`: Enable Color Grade filter.
-- `ENABLE_FILTER_DISPLACEMENT`: Enable Displacement filter.
-- `ENABLE_FILTER_DYNAMIC_MASK`: Enable Dynamic Mask filter.
-- `ENABLE_FILTER_NVIDIA_FACE_TRACKING`: Enable NVIDIA Face Tracking filter.
-- `ENABLE_FILTER_SHADER`: Enable Shader filter.
-- `ENABLE_FILTER_SDF_EFFECTS`: Enable Signed Distance Field Effects filter.
-- `ENABLE_SOURCE_MIRROR`: Enable Mirror source.
-- `ENABLE_SOURCE_SHADER`: Enable Shader source.
-- `ENABLE_TRANSITION_SHADER`: Enable Shader transition.
 - `ENABLE_FRONTEND`: Enable OBS Front-End integration.
 - `ENABLE_UPDATER`: Enable Updater code (works better with ENABLE_FRONTEND).
-- `ENABLE_CLANG`: Enable additional Clang targets.
-- `ENABLE_PROFILING`: Enable CPU and GPU profiling code, this option reduces performance drastically.
-
-### Standalone only:
-
-- `STRUCTURE_UNIFIED`: Adjust the installation format to [match the pending RFC #35](https://github.com/obsproject/rfcs/pull/35).
-- `STRUCTURE_PACKAGEMANAGER`: Adjusts the installation format to be similar to that of a system-wide installation on Linux (Ubuntu, Debian).
-- `PACKAGE_PREFIX`: Path to where the packaged archives should be stored. This option may not exist once CPack is adopted.
-- `PACKAGE_NAME`: Name of the package file.
-- `PACKAGE_SUFFIX`: Suffix of the package file, automatically detected.
-
-### Pending rewrite:
-The following options require additional work to be complete, and often just break entirely for no actual reason. Fun times ahead (that was sarcasm in case you can't tell).
-
-- `DOWNLOAD_OBS_VERSION`
-- `DOWNLOAD_OBS_HASH_32`
-- `DOWNLOAD_OBS_HASH_64`
-- `DOWNLOAD_OBSDEPS_VERSION`
-- `DOWNLOAD_OBSDEPS_HASH`
-- `DOWNLOAD_QT`
-- `DOWNLOAD_QT_VERSION`
-- `DOWNLOAD_QT_HASH`
