@@ -1,5 +1,5 @@
 # Building
-The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio. These build modes allow for different methods of developing and building StreamFX, and each have their own weaknesses and strength. For new developers, it is recommended to build in Bundled mode and ensure that you understand how to use the tools you are about to use. For simplicity sake, this guide assumes that you already know how to use CMake and will only go over the required information for building.
+The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio, each with their own strengths and weaknesses. For beginner developers, it is recommended to start with a Bundled build and eventually progress to Standalone later on. This guide also assumes that you already have the minimum CMake knowledge required to configure and generate a project. 
 
 ## Building: Standalone
 The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
