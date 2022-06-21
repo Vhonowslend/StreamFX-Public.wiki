@@ -7,6 +7,12 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 * ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) denotes availability on Linux.
 * ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) denotes availability on MacOS.
 
+## What release type / update channel should I prefer?
+- 🔴 **Alpha** versions will contain the latest features and fixes, and usually also the latest undiscovered problems.
+- 🟠 **Beta** are a little bit more fixed than Alpha versions, but will still be unstable and behave in unexpected ways.
+- 🟡 **Candidate** versions are as close to Stable as it can be, and usually only have a few known problems remaining.
+- 🟢 **Stable** are considered to be good enough for the public to use with little danger of any problems appearing.
+
 ## What does 🔴, 🟠 and 🟢 mean?
 * 🔴 is an Experimental feature, which is not quite ready for use in production and should only be used in Testing. As it is an experiment, everything about it may change, and no guarantees are given at all. If you use a feature marked like this, you are completely responsible for any damages or problems that occur with it.
 * 🟠 marks a feature that is more stable than Experimental, but still not quite ready for Production usage. It will undergo less drastic changes compared to Experimental features and will most likely not be removed. Using these in Production is not recommended, as they may still have unexpected side effects.
