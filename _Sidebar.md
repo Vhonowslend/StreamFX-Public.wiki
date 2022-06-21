@@ -36,4 +36,4 @@
 # Development
 ### [Building](Building)
 * [Standalone](Building#building-standalone)
-* [Bundled (with OBS Studio)](Building#building-bundled-with-obs-studio)
+* [Bundled (with OBS Studio)](Building#building-bundled)
