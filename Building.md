@@ -61,19 +61,6 @@ Clone the project with your git tool of choice, including all submodules, into a
 
 ## Linux - Debian, Ubuntu, and similar
 
-
-### Compiling
-1. Clone the repository with submodules:
-  `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
-2. Install the necessary prerequisites
-    ```
-    sudo apt install \
-      build-essential checkinstall git pkg-config \
-      cmake ninja-build \
-      libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev \
-      libqt5x11extras5-dev libqt5svg5-dev 
-    ```
-    - Don't forget to also install either GCC 9 (or newer) or Clang 9 (or newer).
 3. Start configuring the project.
     - In `cmake`, use `-H` to point it at the source and `-B` to point it at the build directory.
     - In `cmake-gui`, click "Browse Source" and "Browse Build" to select source and build directory respectively, and then click Configure.
@@ -84,15 +71,6 @@ Clone the project with your git tool of choice, including all submodules, into a
     - `cmake`: Run the `--build` command, which should take care of everything.
     - `cmake-gui`: Use your favourite IDE of choice.
 
-## MacOS
-### Prerequisites / Dependencies
-
-### Compiling
-1. Clone the repository with submodules:
-  `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
-2. Install Qt5:
-    - You can either install it via Homebrew: `brew install qt5`
-    - Or download prebuilt Qt5 binaries from [the OBS Project](https://github.com/obsproject/obs-deps/releases/latest).
 3. Start configuring the project.
     - In `cmake`, use `-S` to point it at the source and `-B` to point it at the build directory.
     - In `cmake-gui`, click "Browse Source" and "Browse Build" to select source and build directory respectively, and then click Configure.
