@@ -30,7 +30,7 @@ The Standalone build method is intended for isolated debugging and development, 
     - Qt5 (StreamFX <0.12, OBS Studio <28.0)  
       **Debian / Ubuntu:** `sudo apt install qtbase5-dev qtbase5-private-dev libqt5svg5-dev`
     - Qt6 (StreamFX >=0.12, OBS Studio >28.0)  
-      **Debian / Ubuntu:** `sudo apt install qtbase6-dev qtbase6-private-dev libqt6svg5-dev`
+      **Debian / Ubuntu:** `sudo apt install qt6-base-dev qt6-base-private-dev libqt6svg6-dev`
 - [FFmpeg](https://ffmpeg.org/)  
   **Debian / Ubuntu**: `sudo apt install libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev`
 - [CURL](https://curl.se/)
