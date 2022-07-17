@@ -1,7 +1,8 @@
 # [Home](Home)
-* [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Installation](Installation)
 * [System Requirements](System-Requirements)
+* [Frequently Asked Questions](Frequently-Asked-Questions)
+* [About StreamFX](About-StreamFX)
 
 ### Encoders
 * [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
