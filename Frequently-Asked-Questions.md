@@ -32,18 +32,24 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 </table>
 
 ## What does 🔴, 🟠 and 🟢 mean on a Feature?
-<table>
+<table width="100%">
   <thead>
     <th width="25%">Type</th>
-    <th>Description</th>
+    <th width="*">Description</th>
   </thead>
   <tr>
     <td>🔴Experimental</td>
+    <td>Experimental features are experiments that may or may not end up as permanent functionality of StreamFX. These should be avoided for Production or Live enviorments, as they may behave unexpectedly and cause unforeseen consequences. These features may also be removed at any point, or have their entire functionality changed without notice.</td>
+  </tr>
+  <tr>
+    <td>🟠Unstable</td>
+    <td>Features marked Unstable have passed the Experimental stage and will stay in StreamFX. These may be used in Production or Live enviroments with caution, as their functionality may change in the future. They may also still behave unexpectedly and cause unforeseen consequences.</td>
+  </tr>
+  <tr>
+    <td>🟢Stable</td>
+    <td>Stable features are ready for Production or Live environments. These have been well tested and usually behave exactly as advertised, and usually do not change drastically.</td>
   </tr>
 </table>
-*  is an Experimental feature, which is not quite ready for use in production and should only be used in Testing. As it is an experiment, everything about it may change, and no guarantees are given at all. If you use a feature marked like this, you are completely responsible for any damages or problems that occur with it.
-* 🟠 marks a feature that is more stable than Experimental, but still not quite ready for Production usage. It will undergo less drastic changes compared to Experimental features and will most likely not be removed. Using these in Production is not recommended, as they may still have unexpected side effects.
-* 🟢 marks a feature ready for Production, and usually do not recieve any harmful changes to their functionality. Depending on the amount of support requests and issues submitted, these features may be downgraded back to Unstable again at will.
 
 ## What OBS software is supported by StreamFX?
 StreamFX supports all forks of OBS Studio that provide both libOBS and obs-frontend-api to plugins, as long as Qt is also being used. For example, OBS Studio will work fine. 
