@@ -10,9 +10,9 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 ## What release type / update channel should I prefer?
 <table>
 <thead>
-  <th width="10%">Type</th>
-  <th width="80%">Description</th>
-  <th width="10%">Recommended</th>
+  <th width="50px">Type</th>
+  <th width="*">Description</th>
+  <th width="50px">Recommended?</th>
 </thead>
 <tr>
   <td>🔴Alpha</td>
@@ -36,8 +36,17 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 </tr>
 </table>
 
-## What does 🔴, 🟠 and 🟢 mean?
-* 🔴 is an Experimental feature, which is not quite ready for use in production and should only be used in Testing. As it is an experiment, everything about it may change, and no guarantees are given at all. If you use a feature marked like this, you are completely responsible for any damages or problems that occur with it.
+## What does 🔴, 🟠 and 🟢 mean on a Feature?
+<table>
+  <thead>
+    <th width="25%">Type</th>
+    <th>Description</th>
+  </thead>
+  <tr>
+    <td>🔴Experimental</td>
+  </tr>
+</table>
+*  is an Experimental feature, which is not quite ready for use in production and should only be used in Testing. As it is an experiment, everything about it may change, and no guarantees are given at all. If you use a feature marked like this, you are completely responsible for any damages or problems that occur with it.
 * 🟠 marks a feature that is more stable than Experimental, but still not quite ready for Production usage. It will undergo less drastic changes compared to Experimental features and will most likely not be removed. Using these in Production is not recommended, as they may still have unexpected side effects.
 * 🟢 marks a feature ready for Production, and usually do not recieve any harmful changes to their functionality. Depending on the amount of support requests and issues submitted, these features may be downgraded back to Unstable again at will.
 
