@@ -15,22 +15,22 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   <th width="10%">Recommended</th>
 </thead>
 <tr>
-  <td>🔴 **Alpha**</td>
+  <td>🔴Alpha</td>
   <td>About as close to the cliff as you can get, these builds will contain the latest features and improvements, as well as the latest bugs, crashes and corruptions. They should never be used in any Production or Live environment as the damage they can do may be irreversible.</td>
-  <td>❌fire</td>
+  <td>❌</td>
 </tr>
 <tr>
-  <td>🟠 **Beta**</td>
+  <td>🟠Beta</td>
   <td>More stable than Alpha, but still very dangerous and should not be used in Production or Live environments. These are usually builds that have been tested somewhat, and passed those tests in some capacity.</td>
   <td>❌</td>
 </tr>
 <tr>
-  <td>🟡 **Candidate**</td>
+  <td>🟡Candidate</td>
   <td>Release Candidates are future Stable releases, which still need extensive testing. Most of the time these require only minor improvements and fixes before being released, or even just one final testing pass to ensure things work.</td>
   <td>❔</td>
 </tr>
 <tr>
-  <td>🟢 **Stable**</td>
+  <td>🟢Stable</td>
   <td>These releases have had extensive testing, and as such almost entirely free of bugs.</td>
   <td>✅</td>
 </tr>
