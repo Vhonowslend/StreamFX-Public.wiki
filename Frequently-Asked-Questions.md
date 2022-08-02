@@ -52,14 +52,35 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 </table>
 
 ## What OBS software is supported by StreamFX?
-StreamFX supports all forks of OBS Studio that provide both libOBS and obs-frontend-api to plugins, as long as Qt is also being used. For example, OBS Studio will work fine. 
+As StreamFX depends on libOBS and Qt, we require a proper OBS Studio fork that provides the necessary interfaces:
 
-### StreamElements OBS.live
-While StreamElements OBS.live works, it is not officially supported, and usually takes several days to weeks before it catches up with the latest release of OBS Studio. If you run into issues using StreamElements OBS.live, the recommendation is to not use StreamElements OBS.live and instead just use the normal OBS Studio client.
-
-### Streamlabs Desktop
-##### Streamlabs OBS
-As Streamlabs has decided to push their own Ecosystem into the OBS landscape while ignoring the existing ecosystem, Streamlabs Desktop (previously Streamlabs OBS) ended up incompatible with every third-party plugin by default. You will have to contact their Social Media and Support instead of the StreamFX volunteer support.
+<table width="100%">
+  <thead>
+    <th>Software</th>
+    <th>Supported?</th>
+    <th width="*">Reason</th>
+  </thead>
+  <tr>
+    <td>OBS Studio</td>
+    <td>✅</td>
+    <td>The original OBS Studio is supported as long as you meet the System Requirements.</td>
+  </tr>
+  <tr>
+    <td>StreamElements.live</td>
+    <td>❔</td>
+    <td>Partially supported, as it is a simple fork of OBS Studio. Ensure that your version meets the System Requirements and that you picked the correct installation location.</td>
+  </tr>
+  <tr>
+    <td>Streamlabs OBS</td>
+    <td>❌</td>
+    <td>Not an OBS Studio fork, it merely uses libOBS for its functionality. As neither Qt nor a proper obs-frontend-api is present, StreamFX does not support it.</td>
+  </tr>
+  <tr>
+    <td>XSplit</td>
+    <td>❌</td>
+    <td>Why did you even ask?</td>
+  </tr>
+</table>
 
 ## How can I tell that StreamFX has been successfully installed?
 If you're using a version newer than 0.8, you will see a StreamFX menu in the top menu bar. You should see the encoders, filters, sources and transitions in your OBS client if it is present, unless you did something seriously wrong. If you don't see either, you should return to the [Installation Guide](https://github.com/Xaymar/obs-StreamFX/wiki/Installation) and read it.
