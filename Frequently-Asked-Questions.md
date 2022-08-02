@@ -10,7 +10,7 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 ## What release type / update channel should I prefer?
 <table width="100%">
   <thead>
-    <th width="150px">Type</th>
+    <th>Type</th>
     <th width="*">Description</th>
   </thead>
   <tr>
@@ -34,7 +34,7 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 ## What does 🔴, 🟠 and 🟢 mean on a Feature?
 <table width="100%">
   <thead>
-    <th width="25%">Type</th>
+    <th>Type</th>
     <th width="*">Description</th>
   </thead>
   <tr>
