@@ -12,27 +12,22 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   <thead>
     <th width="150px">Type</th>
     <th width="*">Description</th>
-    <th width="50px">Recommended?</th>
   </thead>
   <tr>
     <td>🔴Alpha</td>
-    <td>About as close to the cliff as you can get, these builds will contain the latest features and improvements, as well as the latest bugs, crashes and corruptions. They should never be used in any Production or Live environment as the damage they can do may be irreversible.</td>
-    <td>❌</td>
+    <td>Alphas are as unstable as things can get, and should be avoided at all cost in Production or Live enviroments. They contain the latest changes of any kind, and may include an unusual amount of problems. Bugs, Crashes, Freezes, Corruptions, etc should all be fully expected when using these.</td>
   </tr>
   <tr>
     <td>🟠Beta</td>
-    <td>More stable than Alpha, but still very dangerous and should not be used in Production or Live environments. These are usually builds that have been tested somewhat, and passed those tests in some capacity.</td>
-    <td>❌</td>
+    <td>Betas are more stable than Alphas, but may contain the same amount of bugs and crashes. They should be avoided in Production or Live enviroments.</td>
   </tr>
   <tr>
     <td>🟡Candidate</td>
-    <td>Release Candidates are future Stable releases, which still need extensive testing. Most of the time these require only minor improvements and fixes before being released, or even just one final testing pass to ensure things work.</td>
-    <td>❔</td>
+    <td>Release Candidates are potential Stable releases which still need some testing, but may be used in Production or Live environments. Some bugs and crashes should be expected.</td>
   </tr>
   <tr>
     <td>🟢Stable</td>
-    <td>These releases have had extensive testing, and as such almost entirely free of bugs.</td>
-    <td>✅</td>
+    <td>Stable builds have passed all important tests and should be ready for Production or Live environments.</td>
   </tr>
 </table>
 
