@@ -8,10 +8,33 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 * ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) denotes availability on MacOS.
 
 ## What release type / update channel should I prefer?
-- 🔴 **Alpha** versions will contain the latest features and fixes, and usually also the latest undiscovered problems.
-- 🟠 **Beta** are a little bit more fixed than Alpha versions, but will still be unstable and behave in unexpected ways.
-- 🟡 **Candidate** versions are as close to Stable as it can be, and usually only have a few known problems remaining.
-- 🟢 **Stable** are considered to be good enough for the public to use with little danger of any problems appearing.
+<table>
+<thead>
+  <th width="10%">Type</th>
+  <th width="80%">Description</th>
+  <th width="10%">Recommended</th>
+</thead>
+<tr>
+  <td>🔴 **Alpha**</td>
+  <td>About as close to the cliff as you can get, these builds will contain the latest features and improvements, as well as the latest bugs, crashes and corruptions. They should never be used in any Production or Live environment as the damage they can do may be irreversible.</td>
+  <td>❌fire</td>
+</tr>
+<tr>
+  <td>🟠 **Beta**</td>
+  <td>More stable than Alpha, but still very dangerous and should not be used in Production or Live environments. These are usually builds that have been tested somewhat, and passed those tests in some capacity.</td>
+  <td>❌</td>
+</tr>
+<tr>
+  <td>🟡 **Candidate**</td>
+  <td>Release Candidates are future Stable releases, which still need extensive testing. Most of the time these require only minor improvements and fixes before being released, or even just one final testing pass to ensure things work.</td>
+  <td>❔</td>
+</tr>
+<tr>
+  <td>🟢 **Stable**</td>
+  <td>These releases have had extensive testing, and as such almost entirely free of bugs.</td>
+  <td>✅</td>
+</tr>
+</table>
 
 ## What does 🔴, 🟠 and 🟢 mean?
 * 🔴 is an Experimental feature, which is not quite ready for use in production and should only be used in Testing. As it is an experiment, everything about it may change, and no guarantees are given at all. If you use a feature marked like this, you are completely responsible for any damages or problems that occur with it.
