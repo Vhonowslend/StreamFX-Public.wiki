@@ -10,7 +10,7 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 ## What release type / update channel should I prefer?
 <table width="100%">
   <thead>
-    <th width="100px">Type</th>
+    <th width="150px">Type</th>
     <th width="*">Description</th>
     <th width="50px">Recommended?</th>
   </thead>
