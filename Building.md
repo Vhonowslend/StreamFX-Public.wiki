@@ -89,41 +89,17 @@ The StreamFX project is extremely configurable and allows you to create tailored
 - `ENABLE_CLANG`  
   Enable integration of `clang-format` and `clang-tidy`
 
-### Auto-Dependencies
-The StreamFX project will attempt to automatically fulfill some of its dependencies with known good versions.
-
-- `AOM_DOWNLOAD`  
-  Should the AOM AV1 dependency be downloaded automatically?
-- `AOM_DOWNLOAD_URL`  
-  If AOM_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL.
-- `AOM_DOWNLOAD_HASH`  
-  If AOM_DOWNLOAD is true, and AOM_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file.
-- `AOM_PATH`  
-  If AOM_DOWNLOAD is false, should specify the exact path to AOM AV1.
-- `OBS_DOWNLOAD`  
-  Should the libOBS dependency be downloaded automatically? (This option is only available in Standalone mode.)
-- `OBS_DOWNLOAD_URL`  
-  If OBS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL. (This option is only available in Standalone mode.)
-- `OBS_DOWNLOAD_HASH`  
-  If OBS_DOWNLOAD is true, and OBS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file. (This option is only available in Standalone mode.)
-- `OBS_PATH`  
-  If OBS_DOWNLOAD is false, should specify the exact path to libOBS. (This option is only available in Standalone mode.)
-- `OBSDEPS_DOWNLOAD`  
-  Should the obs-deps dependency be downloaded automatically? (This option is only available in Standalone mode.)
-- `OBSDEPS_DOWNLOAD_URL`  
-  If OBSDEPS_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL. (This option is only available in Standalone mode.)
-- `OBSDEPS_DOWNLOAD_HASH`  
-  If OBSDEPS_DOWNLOAD is true, and OBSDEPS_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file. (This option is only available in Standalone mode.)
-- `OBSDEPS_PATH`  
-  If OBSDEPS_DOWNLOAD is false, should specify the exact path to obs-deps. (This option is only available in Standalone mode.)
-- `QT_DOWNLOAD`  
-  Should the Qtdependency be downloaded automatically? (This option is only available in Standalone mode.)
-- `QT_DOWNLOAD_URL`  
-  If QT_DOWNLOAD is true, should contain the URL from which the binary should be downloaded. If left empty, will use the default URL. (This option is only available in Standalone mode.)
-- `QT_DOWNLOAD_HASH`  
-  If QT_DOWNLOAD is true, and QT_DOWNLOAD_URL is not empty, should contain a SHA256 hash of the downloaded file. (This option is only available in Standalone mode.)
-- `QT_PATH`  
-  If QT_DOWNLOAD is false, should specify the exact path to Qt. (This option is only available in Standalone mode.)
+### Dependencies
+- `LibObs_DIR`  
+  Path to the obs-studio libraries.
+- `Qt5_DIR`, `Qt6_DIR`  
+  Path to Qt5 (OBS Studio 27.x and lower) or Qt6 (OBS Studio 28.x and higher).
+- `FFmpeg_DIR`  
+  Path to compatible FFmpeg libraries and headers.
+- `CURL_DIR`  
+  Path to compatible CURL libraries and headers.
+- `AOM_DIR`
+  Path to compatible AOM libraries and headers.
 
 ### Compiling
 - `ENABLE_FASTMATH`  
