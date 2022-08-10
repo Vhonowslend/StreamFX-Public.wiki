@@ -90,6 +90,8 @@ The StreamFX project is extremely configurable and allows you to create tailored
   Enable integration of `clang-format` and `clang-tidy`
 
 ### Dependencies
+The auto-dependency system was removed in v0.12 to give way for better depedency management tools.
+
 - `LibObs_DIR`  
   Path to the obs-studio libraries.
 - `Qt5_DIR`, `Qt6_DIR`  
@@ -98,7 +100,7 @@ The StreamFX project is extremely configurable and allows you to create tailored
   Path to compatible FFmpeg libraries and headers.
 - `CURL_DIR`  
   Path to compatible CURL libraries and headers.
-- `AOM_DIR`
+- `AOM_DIR`  
   Path to compatible AOM libraries and headers.
 
 ### Compiling
