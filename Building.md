@@ -32,25 +32,25 @@ The Standalone build method is intended for isolated debugging and development, 
 
 ##### Linux
 - Essential Build Tools  
-  **Debian / Ubuntu:** `sudo apt install build-essential checkinstall pkg-config` 
+    - **Debian / Ubuntu:** `sudo apt install build-essential pkg-config checkinstall make ninja-build` 
 - *Either:*
     - GCC 10 (or newer)  
-      **Debian / Ubuntu:** `sudo apt install gcc-10`
+        - **Debian / Ubuntu:** `sudo apt install gcc-10`
     - LLVM + Clang 14 (or newer)  
-      **Debian / Ubuntu:** `bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)" all 14`
+        - **Debian / Ubuntu:** `bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)" all 14`
 - [CMake](https://cmake.org/)  
-  **Debian / Ubuntu:** `sudo apt install cmake`
+    - **Debian / Ubuntu:** `sudo apt install cmake`
 - [Git](https://git-scm.com/)  
-  **Debian / Ubuntu:** `sudo apt install git`
+    - **Debian / Ubuntu:** `sudo apt install git`
 - [Qt](https://www.qt.io/)
     - Qt5 (StreamFX <0.12, OBS Studio <28.0)  
       **Debian / Ubuntu:** `sudo apt install qtbase5-dev qtbase5-private-dev libqt5svg5-dev`
     - Qt6 (StreamFX >=0.12, OBS Studio >28.0)  
       **Debian / Ubuntu:** `sudo apt install qt6-base-dev qt6-base-private-dev libqt6svg6-dev`
 - [FFmpeg](https://ffmpeg.org/)  
-  **Debian / Ubuntu**: `sudo apt install libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev`
-- [CURL](https://curl.se/)
-  **Debian / Ubuntu:** `sudo apt install libcurl4-openssl-dev` 
+    - **Debian / Ubuntu**: `sudo apt install libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev`
+- [CURL](https://curl.se/)  
+    - **Debian / Ubuntu:** `sudo apt install libcurl4-openssl-dev` 
 
 ##### MacOS
 - MacOS 10.15 (or newer)
