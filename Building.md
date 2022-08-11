@@ -81,15 +81,13 @@ The StreamFX project is extremely configurable and allows you to create tailored
 - `GIT`  
   Path to the `git` binary on your system, for use with features that require git during configuration and generation.
 - `VERSION`  
-  The version to use for generating files as one of: `A`, `A.B`, `A.B.C`, `A.B.C-gEEEEEEEE`, `A.B.C.D`, `A.B.C.D-gEEEEEEEE`. Leave blank to automatically detect with git.
+  Set or override the version of the project with a custom one. Allowed formats are: SemVer 2.0.0, CMake.
 - `ENABLE_CODESIGN`  
   Enable code signing integration on supported platforms.
 - `ENABLE_CLANG`  
   Enable integration of `clang-format` and `clang-tidy`
 
 ### Dependencies
-The auto-dependency system was removed in v0.12 to give way for better depedency management tools.
-
 - `LibObs_DIR`  
   Path to the obs-studio libraries.
 - `Qt5_DIR`, `Qt6_DIR`  
@@ -184,3 +182,6 @@ These options are only available in Standalone mode.
   The suffix to attach to the name, before the file extension. If left blank will attach the current version string to the package.
 - `STRUCTURE_UNIFIED`  
   Enable to replace the PACKAGE_ZIP target with a target that generates a single `.obs` file instead.
+
+### Notes
+- As it was starting to show its age and lack of flexibility, the "Auto-Dependency" system was replaced with proper scripts in v0.12 and beyond. These scripts can handle far more than the integrated system could, with less impact as well.
