@@ -17,9 +17,6 @@ Bundled builds are used for further development of the plugin on any platform, a
 3. Configure and Generate the project files for OBS Studio.
 4. Done. StreamFX is now part of the build.
 
-### Notes
-- If you're using the scripts meant for continuous integration, you may have to do [some additional changes](https://discord.com/channels/348973006581923840/374636084883095554/805715150345732096). The instructions here are primarily intended for building using CMake directly, but may work for other methods as well.
-
 ## Building: Standalone
 The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
 
