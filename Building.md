@@ -1,6 +1,25 @@
 # Building
 The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio, each with their own strengths and weaknesses. For beginner developers, it is recommended to start with a Bundled build and eventually progress to Standalone later on. This guide also assumes that you already have the minimum CMake knowledge required to configure and generate a project. 
 
+## Building: Bundled
+Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
+
+1. Follow the [OBS Studio build guide](https://obsproject.com/wiki/install-instructions) for your platform of choice.
+    - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` or higher to enable full C++17 support in Xcode.
+2. Integrate StreamFX into the OBS Studio build flow:
+    1. Navigate to either of these directories:
+         - **With UI:** `<obs studio source>/UI/frontend-plugins`
+         - **Without UI:** `<obs studio source>/plugins`
+    2. Open a `git` enabled shell (git-bash on windows).
+    3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
+    4. Run `git submodule update --init --recursive`.
+    5. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
+3. Configure and Generate the project files for OBS Studio.
+4. Done. StreamFX is now part of the build.
+
+### Notes
+- If you're using the scripts meant for continuous integration, you may have to do [some additional changes](https://discord.com/channels/348973006581923840/374636084883095554/805715150345732096). The instructions here are primarily intended for building using CMake directly, but may work for other methods as well.
+
 ## Building: Standalone
 The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
 
@@ -57,24 +76,6 @@ Clone the project with your git tool of choice, including all submodules, into a
 
 ### Compiling with CMake
 If you used an IDE Generator, you can use your IDE to build the entire project and even debug it with some additional configuration. If you did not use an IDE Generator, you will have to make do with the `cmake --build` command line interface. Refer to the CMake documentation for additional help on using CMake if you chose a higher difficulty setting.
-
-## Building: Bundled
-Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
-
-1. [Prepare OBS Studio for building on your platform.](https://obsproject.com/wiki/install-instructions)
-    - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` to enable full C++17 support in Xcode.
-2. Add StreamFX to the OBS Studio project:
-    1. Navigate to either of these directories:
-         - **With UI:** `<obs studio source>/UI/frontend-plugins`
-         - **Without UI:** `<obs studio source>/plugins`
-    2. Open a `git` enabled shell (git-bash on windows).
-    3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
-    4. Run `git submodule update --init --recursive`.
-    5. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
-3. Configure the OBS Studio build again using CMake.
-4. Done. StreamFX is now part of the build.
-
-If you're using the scripts meant for continuous integration, you may have to do [some additional changes](https://discord.com/channels/348973006581923840/374636084883095554/805715150345732096). The instructions here are primarily intended for building using CMake directly, but may work for other methods as well.
 
 ## Available CMake Options
 The StreamFX project is extremely configurable and allows you to create tailored versions just for your own experience. Note that many options will be prefixed by `StreamFX_` if the build is detected to be of the Bundled variety in order to avoid collisions.
