@@ -6,10 +6,10 @@ All FFmpeg Encoder options have a default value that just accepts whatever FFmpe
 
 ### FFmpeg Options
 #### Custom Settings
-Allows you to specify settings in the format `-key=value -key=value` to enhance or override settings shown in the UI. The settings available to you to configure is everything of the used encoder plus everything defined by AVCodecContext.
+Specify settings in the format `-key=value -key=value` here to either enhance or override settings provided with the UI. Values can include spaces if the value is surrounded by double quotes (`-key="value value"`). This can allow supporting unusual FFmpeg versions, but generally is recommended against. Available settings here are those provided by the AVCodecContext and the chosen encoder in question.
 
 #### Number of Threads (`-threads`) 
-Specifies the _maximum_ number of threads that an Encoder may use, if it has threading capabilities. This option will be hidden for encoders which don't use threads or manage their own threads entirely.
+The ideal number of threads to use for an encoder if the encoder support this feature. As this is a soft limit, encoders may opt to exceed the set value at will.
 
 #### GPU (`-gpu`)
 If the encoder is Hardware Accelerated and supports multi-GPU encoding, allows choosing which GPU the encoder will run on. The default of `-1` will pick the GPU that OBS Studio is running on and shares the DirectX or OpenGL context with the encoder, thus allowing for zero-copy encoding. Anything else will pick GPUs in an undeterminable order, usually set by either the Operating System or the Drivers.
