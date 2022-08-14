@@ -182,13 +182,11 @@ The System Requirements were moved to the individual releases. This page is a re
   <tr>
     <th>CPU<a href="#Notes-a"><sup>a</sup></a></th>
     <td colspan=4>
-      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a> (or newer) Dual Core<br/>
-      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a> (or newer) Dual Core<br/>
+      x86-64-v2 compatible (<a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a>, <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a>)
     </td>
     <td colspan=2>
-      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a> (or newer) Dual Core<br/>
-      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a> (or newer) Dual Core<br/>
-      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series</a> (or newer) Dual Core<br/>
+      x86-64-v2 compatible (<a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a>, <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a>)
+      arm64 compatible (<a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series (or newer)</a>)
     </td>
   </tr>
   <tr>
