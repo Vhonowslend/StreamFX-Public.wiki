@@ -2,7 +2,7 @@ System Requirements are now present on each new release, instead of being tied t
 
 <table style="table-layout: fixed">
   <tr>
-    <th width="5%"></th>
+    <th width="5%"><img width=10000000px height=1 /></th>
     <th width="5%"></th>
     <th center width="30%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows"><br>Windows</th>
     <th center width="30%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux"><br>Ubuntu, Debian, ...</th>
