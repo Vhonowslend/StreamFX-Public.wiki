@@ -26,30 +26,30 @@ System Requirements are now present on each new release, instead of being tied t
     <th rowspan=2>Minimum</th>
     <td colspan=3>
       <i>Any x86-64-v2 compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a><br/>
-      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a>
+      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a><br/>
+      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a>
     </td>
   </tr>
   <tr>
     <td colspan=2 style="display: none;"></td>
     <td>
       <i>Any ARM64-v8.5-A compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series (or newer)</a>
+      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series</a>
     </td>
   </tr>
   <tr>
     <th rowspan=2>Recommended</th>
     <td colspan=3>
       <i>Any x86-64-v2 compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Zen_2">AMD Zen 2 Series (or newer)</a><br/>
-      <a href="https://en.wikipedia.org/wiki/Comet_Lake_(microprocessor)">Intel Comet Lake Series (or newer)</a>
+      <a href="https://en.wikipedia.org/wiki/Zen_2">AMD Zen 2 Series</a><br/>
+      <a href="https://en.wikipedia.org/wiki/Comet_Lake_(microprocessor)">Intel Comet Lake Series</a>
     </td>
   </tr>
   <tr>
     <td colspan=2 style="display: none;"></td>
     <td>
       <i>Any ARM64-v8.5-A compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series (or newer)</a>
+      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series</a>
     </td>
   </tr>
   <tr>
@@ -67,7 +67,7 @@ System Requirements are now present on each new release, instead of being tied t
     <th>Minimum</th>
     <td colspan=3>
       DirectX 11 / OpenGL 3 capable<br/>
-      Shader Model 4 (or newer)<br/>
+      Shader Model 4<br/>
       4 GiB VRAM (total)
     </td>
   </tr>
@@ -75,7 +75,7 @@ System Requirements are now present on each new release, instead of being tied t
     <th>Recommended</th>
     <td colspan=3>
       DirectX 12 / OpenGL 4 capable<br/>
-      Shader Model 5 (or newer)<br/>
+      Shader Model 5<br/>
       6 GiB VRAM (total)
     </td>
   </tr>
