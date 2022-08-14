@@ -12,44 +12,38 @@ System Requirements are now present on each new release, instead of being tied t
     <th rowspan=2>OS</th>
     <th>Minimum</th>
     <td>Windows 10 21H2 (or newer)</td>
-    <td>Ubuntu 20.04 (or newer)<br/>(or equivalent Distro)</td>
+    <td>Ubuntu 20.04 (or newer), (or equivalent Distro)</td>
     <td>MacOS 10.15 (or newer)</td>
   </tr>
   <tr>
     <th>Recommended</th>
-    <td>Windows 10 21H2 (or newer)<br/>Windows 11 (or newer)</td>
-    <td>Ubuntu 22.04 (or newer)<br/><i>or equivalent Distro</i></td>
+    <td>Windows 10 21H2 (or newer), Windows 11 (or newer)</td>
+    <td>Ubuntu 22.04 (or newer), <i>or equivalent Distro</i></td>
     <td>MacOS 12 (or newer)</td>
   </tr>
   <tr>
     <th rowspan=4>CPU</th>
     <th rowspan=2>Minimum</th>
     <td colspan=3>
-      <i>Any x86-64-v2 compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a><br/>
-      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a>
+      <i>Any x86-64-v2 compatible:</i> <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a>, <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a>
     </td>
   </tr>
   <tr>
     <td colspan=2 style="display: none;"></td>
     <td>
-      <i>Any ARM64-v8.5-A compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series</a>
+      <i>Any ARM64-v8.5-A compatible:</i> <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series</a>
     </td>
   </tr>
   <tr>
     <th rowspan=2>Recommended</th>
     <td colspan=3>
-      <i>Any x86-64-v2 compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Zen_2">AMD Zen 2 Series</a><br/>
-      <a href="https://en.wikipedia.org/wiki/Comet_Lake_(microprocessor)">Intel Comet Lake Series</a>
+      <i>Any x86-64-v2 compatible:</i> <a href="https://en.wikipedia.org/wiki/Zen_2">AMD Zen 2 Series</a>, <a href="https://en.wikipedia.org/wiki/Comet_Lake_(microprocessor)">Intel Comet Lake Series</a>
     </td>
   </tr>
   <tr>
     <td colspan=2 style="display: none;"></td>
     <td>
-      <i>Any ARM64-v8.5-A compatible:</i><br/>
-      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series</a>
+      <i>Any ARM64-v8.5-A compatible:</i> <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series</a>
     </td>
   </tr>
   <tr>
