@@ -1,76 +1,112 @@
-The System Requirements were moved to the individual releases. This page is a relic of the past now.
+System Requirements are now present on each new release, instead of being tied to this page. This page is a relic of the past now and only used as a template for Releases. 
 
-# Template
-<table>
+<table style="table-layout: fixed">
   <tr>
-    <th width="100px"></th>
-    <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows"></th>
-    <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux"></th>
-    <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS"></th>
+    <th width="8%"></th>
+    <th width="8%"></th>
+    <th center width="28%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows"><br>Windows</th>
+    <th center width="28%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux"><br>Ubuntu, Debian, ...</th>
+    <th center width="28%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS"><br>MacOS</th>
   </tr>
   <tr>
-    <th></th>
+    <th rowspan=2>OS</th>
     <th>Minimum</th>
-    <th>Recommended</th>
-    <th>Minimum</th>
-    <th>Recommended</th>
-    <th>Minimum</th>
-    <th>Recommended</th>
-  </tr>
-  <tr>
-    <th>OS</th>
     <td>Windows 10 2004+</td>
-    <td>Windows 10 21H1+<br/>Windows 11 or newer</td>
     <td>Ubuntu 20.04+<br/>(or equivalent Distro)</td>
-    <td>Ubuntu 22.04+<br/>(or equivalent Distro)</td>
     <td>MacOS 10.15+</td>
+  </tr>
+  <tr>
+    <th>Recommended</th>
+    <td>Windows 10 21H1+<br/>Windows 11 or newer</td>
+    <td>Ubuntu 22.04+<br/>(or equivalent Distro)</td>
     <td>MacOS 12+</td>
   </tr>
   <tr>
-    <th>CPU<a href="#Notes-a"><sup>a</sup></a></th>
-    <td colspan=4>
-      x86-64-v2 compatible (<a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a>, <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a>)
-    </td>
+    <th rowspan=2>CPU</th>
+    <th>Minimum</th>
     <td colspan=2>
-      x86-64-v2 compatible (<a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a>, <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a>)
-      arm64 compatible (<a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series (or newer)</a>)
+      <i>Any x86-64-v2 compatible:</i><br/>
+      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a><br/>
+      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a>
+    </td>
+    <td>
+      <i>Any x86-64-v2 compatible:</i><br/>
+      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a><br/>
+      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a><br/>
+      <i>Any ARM64-v8.5-A compatible:</i><br/>
+      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series (or newer)</a>
     </td>
   </tr>
   <tr>
-    <th>RAM</th>
-    <td align=center>4 GiB</td>
-    <td align=center>8 GiB</td>
-    <td align=center>4 GiB</td>
-    <td align=center>6 GiB</td>
-    <td align=center>4 GiB</td>
-    <td align=center>6 GiB</td>
-  </tr>
-  <tr>
-    <th>GPU</th>
+    <th>Recommended</th>
     <td colspan=2>
-      DirectX 11 / OpenGL 3, Shader Model 4, 4 GiB VRAM
+      <i>Any x86-64-v2 compatible:</i><br/>
+      <a href="https://en.wikipedia.org/wiki/Zen_2">AMD Zen 2 Series (or newer)</a><br/>
+      <a href="https://en.wikipedia.org/wiki/Comet_Lake_(microprocessor)">Intel Comet Lake Series (or newer)</a>
     </td>
-    <td colspan=4>
-      OpenGL 3, Shader Model 4, 3 GiB VRAM
+    <td>
+      <i>Any x86-64-v2 compatible:</i><br/>
+      <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series (or newer)</a><br/>
+      <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series (or newer)</a><br/>
+      <i>Any ARM64-v8.5-A compatible:</i><br/>
+      <a href="https://en.wikipedia.org/wiki/Apple_M1">Apple M1 Series (or newer)</a>
     </td>
   </tr>
   <tr>
-     <th>Disk Space</th>
-     <td colspan=6>Around 50MB free.</td>
+    <th rowspan=2>Memory (RAM)</th>
+    <th>Minimum</th>
+    <td colspan=3>4 GiB (free)</td>
   </tr>
   <tr>
-    <th>OBS Studio</th>
-    <td colspan=6>28.0</td>
+    <th>Recommended</th>
+    <td>8 GiB (free)</td>
+    <td colspan=2>6 GiB (free)</td>
   </tr>
   <tr>
-    <th>Other</th>
-    <td colspan=2><a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">Microsoft Visual C/C++ Redistributable 2017-2022</a></td>
-    <td colspan=2>Qt 5 or 6<br>FFmpeg 4 or 5<br>OpenGL 3+</td>
-    <td colspan=2></td>
+    <th rowspan=2>Video (GPU)</th>
+    <th>Minimum</th>
+    <td colspan=3>
+      DirectX 11 / OpenGL 3 capable<br/>
+      Shader Model 4 (or newer)<br/>
+      4 GiB VRAM (total)
+    </td>
+  </tr>
+  <tr>
+    <th>Recommended</th>
+    <td colspan=3>
+      DirectX 12 / OpenGL 4 capable<br/>
+      Shader Model 5 (or newer)<br/>
+      6 GiB VRAM (total)
+    </td>
+  </tr>
+  <tr>
+    <th rowspan=2>Disk Space</th>
+    <th>Minimum</th>
+    <td colspan=3>~50 MiB (free)</td>
+  </tr>
+  <tr>
+    <th>Recommended</th>
+    <td colspan=3>~50 MiB (free)</td>
+  </tr>
+  <tr>
+    <th rowspan=2>OBS Version</th>
+    <th>Minimum</th>
+    <td colspan=3>28.0</td>
+  </tr>
+  <tr>
+    <th>Recommended</th>
+    <td colspan=3><a href="https://obsproject.com/" target="_blank">Latest</a></td>
+  </tr>
+  <tr>
+    <th colspan=2 center>Other</th>
+    <td>
+      <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">Microsoft Visual C/C++ Redistributable 2017-2022</a>
+    </td>
+    <td>
+      OBS Studio compatible Qt<br>
+      OBS Studio compatible FFmpeg<br>
+    </td>
+    <td>
+    </td>
   </tr>
 </table>
-
-# Notes
-a. <a name="Notes-a"></a>StreamFX requires the presence of the following architectures:
-  - x86: MMX, SSE, SSE2, SSE3, SSSE3, SSE4, SSE4.1, SSE4.2, AVX, BMI, BMI2, FMA, F16C, MOVBE, PCLMUL, POPCNT
-  - ARM: HardFloat, Neon
