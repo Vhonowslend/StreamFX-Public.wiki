@@ -1,4 +1,4 @@
-# AV1 (via AOM) 🔴![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
+# AV1 (via AOM) ⚠️![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
 Provides AV1 encoding via the standard AOMedia AV1 library directly in OBS Studio.
 
 <details><summary>Version Information</summary>
@@ -9,7 +9,7 @@ Provides AV1 encoding via the standard AOMedia AV1 library directly in OBS Studi
 | 🟠Unstable   | N/A     |
 | 🟢Stable     | N/A     |
 | ⚠️Deprecated | 0.12     |
-| ❌Removed    | N/A     |
+| ❌Removed    | Future     |
 
 </details>
 
