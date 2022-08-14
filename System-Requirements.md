@@ -1,3 +1,5 @@
+The System Requirements were moved to the individual releases. This page is a relic of the past now.
+
 # Minimum
 <table>
   <tr>
