@@ -156,10 +156,10 @@ The System Requirements were moved to the individual releases. This page is a re
 # Template
 <table>
   <tr>
-    <th><img width=200 height=1 /></th>
-    <th colspan=2 center><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows" /><img width=250 height=1 /></th>
-    <th colspan=2 center><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux" /><img width=250 height=1 /></th>
-    <th colspan=2 center><img width=250 height=1 /><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS" /><img width=250 height=1 /></th>
+    <th width="150px"></th>
+    <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows"></th>
+    <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux"></th>
+    <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS"></th>
   </tr>
   <tr>
     <th></th>
