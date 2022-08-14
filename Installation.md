@@ -1,4 +1,7 @@
-### Conflicting Software
+## Please make sure to read the [FAQ](https://github.com/Xaymar/obs-StreamFX/wiki/Frequently-Asked-Questions)!
+It covers many repeatedly asked questions and can save you some time, especially when there are few people helping voluntarily. Additionally, you should make sure that the build you chose supports the OBS Studio version you are trying to install it on.
+
+## Conflicting Software
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
 * Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
 
