@@ -2,11 +2,11 @@ System Requirements are now present on each new release, instead of being tied t
 
 <table style="table-layout: fixed">
   <tr>
-    <th width="8%"></th>
-    <th width="8%"></th>
-    <th center width="28%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows"><br>Windows</th>
-    <th center width="28%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux"><br>Ubuntu, Debian, ...</th>
-    <th center width="28%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS"><br>MacOS</th>
+    <th width="5%"></th>
+    <th width="5%"></th>
+    <th center width="30%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows"><br>Windows</th>
+    <th center width="30%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux"><br>Ubuntu, Debian, ...</th>
+    <th center width="30%"><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS"><br>MacOS</th>
   </tr>
   <tr>
     <th rowspan=2>OS</th>
