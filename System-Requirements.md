@@ -103,8 +103,8 @@ System Requirements are now present on each new release, instead of being tied t
       <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">Microsoft Visual C/C++ Redistributable 2017-2022</a>
     </td>
     <td>
-      OBS Studio compatible Qt<br>
-      OBS Studio compatible FFmpeg<br>
+      Qt for obs-studio<br>
+      FFmpeg for obs-studio<br>
     </td>
     <td>
     </td>
