@@ -1,6 +1,5 @@
 # [Home](Home)
 * [Installation](Installation)
-* [System Requirements](System-Requirements)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [About StreamFX](About-StreamFX)
 
