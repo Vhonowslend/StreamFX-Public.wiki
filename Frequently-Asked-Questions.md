@@ -10,7 +10,7 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 ## What release type / update channel should I prefer?
 <table width="100%">
   <thead>
-    <th>Type</th>
+    <th width="150px">Type</th>
     <th width="*">Description</th>
   </thead>
   <tr>
@@ -34,7 +34,7 @@ As StreamFX supports multiple platforms natively, we've added the following symb
 ## What does 🔴, 🟠 and 🟢 mean on a Feature?
 <table width="100%">
   <thead>
-    <th>Type</th>
+    <th width="150px">Type</th>
     <th width="*">Description</th>
   </thead>
   <tr>
@@ -56,8 +56,8 @@ As StreamFX depends on libOBS and Qt, we require a proper OBS Studio fork that p
 
 <table width="100%">
   <thead>
-    <th>Software</th>
-    <th>Supported?</th>
+    <th width="150px">Software</th>
+    <th width="50px">Supported?</th>
     <th width="*">Reason</th>
   </thead>
   <tr>
