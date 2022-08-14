@@ -2,7 +2,7 @@
 These are all settings shared between all encoders implemented via FFmpeg.
 
 ## Settings
-All FFmpeg Encoder options have a default value that just accepts whatever FFmpeg thinks the default should be. For number fields, the default value can either be achieved with -1 or 0. This is due to a limitation of the libOBS properties format not allowing us to create complex user friendly UIs.
+All FFmpeg Encoder options have a default value that just accepts whatever FFmpeg thinks the default should be. For number fields, the default value can either be achieved with -1 or 0. This is a libOBS limitation and we can do nothing about it.
 
 ### FFmpeg Options
 #### Custom Settings
