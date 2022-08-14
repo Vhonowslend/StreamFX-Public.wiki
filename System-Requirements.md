@@ -11,15 +11,15 @@ System Requirements are now present on each new release, instead of being tied t
   <tr>
     <th rowspan=2>OS</th>
     <th>Minimum</th>
-    <td>Windows 10 2004+</td>
-    <td>Ubuntu 20.04+<br/>(or equivalent Distro)</td>
-    <td>MacOS 10.15+</td>
+    <td>Windows 10 21H2 (or newer)</td>
+    <td>Ubuntu 20.04 (or newer)<br/>(or equivalent Distro)</td>
+    <td>MacOS 10.15 (or newer)</td>
   </tr>
   <tr>
     <th>Recommended</th>
-    <td>Windows 10 21H1+<br/>Windows 11 or newer</td>
-    <td>Ubuntu 22.04+<br/>(or equivalent Distro)</td>
-    <td>MacOS 12+</td>
+    <td>Windows 10 21H2 (or newer)<br/>Windows 11 (or newer)</td>
+    <td>Ubuntu 22.04 (or newer)<br/><i>or equivalent Distro</i></td>
+    <td>MacOS 12 (or newer)</td>
   </tr>
   <tr>
     <th rowspan=4>CPU</th>
