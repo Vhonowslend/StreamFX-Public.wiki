@@ -12,4 +12,4 @@ Allows you to specify settings in the format `-key=value -key=value` to enhance 
 Specifies the _maximum_ number of threads that an Encoder may use, if it has threading capabilities. This option will be hidden for encoders which don't use threads or manage their own threads entirely.
 
 #### GPU (`-gpu`)
-Change which GPU is used for the encoding process. Only the default GPU (-1) is supported for zero-copy encoding, and values above -1 select that GPU index. GPU order might not match the order in which they are installed in the system due to the Operating System and the Driver changing the order.
+If the encoder is Hardware Accelerated and supports multi-GPU encoding, allows choosing which GPU the encoder will run on. The default of `-1` will pick the GPU that OBS Studio is running on and shares the DirectX or OpenGL context with the encoder, thus allowing for zero-copy encoding. Anything else will pick GPUs in an undeterminable order, usually set by either the Operating System or the Drivers.
