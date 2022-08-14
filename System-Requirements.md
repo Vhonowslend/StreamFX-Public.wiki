@@ -66,17 +66,13 @@ System Requirements are now present on each new release, instead of being tied t
     <th rowspan=2>Video (GPU)</th>
     <th>Minimum</th>
     <td colspan=3>
-      DirectX 11 / OpenGL 3 capable<br/>
-      Shader Model 4<br/>
-      4 GiB VRAM (total)
+      DirectX 11 / OpenGL 3 capable, Shader Model 4, 4 GiB VRAM (total)
     </td>
   </tr>
   <tr>
     <th>Recommended</th>
     <td colspan=3>
-      DirectX 12 / OpenGL 4 capable<br/>
-      Shader Model 5<br/>
-      6 GiB VRAM (total)
+      DirectX 12 / OpenGL 4 capable, Shader Model 5, 6 GiB VRAM (total)
     </td>
   </tr>
   <tr>
