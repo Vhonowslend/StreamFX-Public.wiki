@@ -1,5 +1,5 @@
 # AV1 (via AOM) 🔴![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
-The (current) future of video encoding makes its debut into StreamFX with libAOM. As of v0.12, this encoder is deprecated as OBS Studio includes a useful encoder integration for it.
+Provides AV1 encoding via the standard AOMedia AV1 library directly in OBS Studio.
 
 <details><summary>Version Information</summary>
 
