@@ -156,7 +156,7 @@ The System Requirements were moved to the individual releases. This page is a re
 # Template
 <table>
   <tr>
-    <th width="150px"></th>
+    <th width="100px"></th>
     <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg" alt="Windows"></th>
     <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg" alt="Linux"></th>
     <th colspan=2 center><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg" alt="MacOS"></th>
