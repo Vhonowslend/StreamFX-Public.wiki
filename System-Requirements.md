@@ -217,7 +217,7 @@
   </tr>
   <tr>
     <th>Other</th>
-    <td colspan=2><a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">Microsoft Visual C/C++ Redistributable 2015-2022</a></td>
+    <td colspan=2><a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">Microsoft Visual C/C++ Redistributable 2017-2022</a></td>
     <td colspan=2>Qt 5 or 6<br>FFmpeg 4 or 5<br>OpenGL 3+</td>
     <td colspan=2></td>
   </tr>
