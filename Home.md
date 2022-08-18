@@ -2,7 +2,18 @@
 [![Build](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml/badge.svg)](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)  
 Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
 
-## Features
+### New Encoders
+* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF)  
+  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
+* [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Apple-ProRes)  
+  Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
+* [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
+  The future of video encoding is here with the software AV1 encoder from AOMedia! Drop to crazy low bitrates while maintaining watchable footage compared to H.264, H.265 and VP9.
+* [Avid DNxHR (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Avid-DNxHR)  
+  Record directly into a widely supported intermediate video codec for later editing!
+* [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)  
+  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
+
 ### New Sources/Filters/Transitions
 * [3D Transform (Filter)](Filter-3D-Transform)  
   Transform any Source or Scene in 3D! *(Does not replace a true 3D scene! Use XSplit, vMix or other tools for that.)*
@@ -26,18 +37,6 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
   Upscale any Source to any Resolution, to gain that extra bit of HD!
 * [Virtual Greenscreen (Filter)](Filter-Virtual-Greenscreen)  
   No Greenscreen? No Problem! With this filter you can say good bye to the bulky green cloth.
-
-### New Encoders
-* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF)  
-  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
-* [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Apple-ProRes)  
-  Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
-* [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
-  The future of video encoding is here with the software AV1 encoder from AOMedia! Drop to crazy low bitrates while maintaining watchable footage compared to H.264, H.265 and VP9.
-* [Avid DNxHR (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Avid-DNxHR)  
-  Record directly into a widely supported intermediate video codec for later editing!
-* [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)  
-  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
 
 # Support StreamFX on Github Sponsors or Patreon!
 [<img align="left" alt="GitHub Sponsors" src="https://user-images.githubusercontent.com/437395/106463119-48412400-6497-11eb-9934-baed8e0bdd73.png" height="70px"/>](https://github.com/sponsors/xaymar) [<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://patreon.com/xaymar) The StreamFX project is only possible through your support, either as a [translator](https://github.com/Xaymar/obs-StreamFX/issues/36) or as a Supporter on either [Patreon](https://patreon.com/xaymar) or [Github](https://github.com/sponsors/xaymar). Your support helps keep StreamFX free from Ads, even if it's just translating a few lines per month, or 1$ per month. If continuous support isn't your thing, maybe a one-time donation via [PayPal](https://paypal.me/xaymar) is?
