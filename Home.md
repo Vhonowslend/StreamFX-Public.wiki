@@ -44,5 +44,5 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
 ## Contributing
 There's two ways you can directly contribute to the project. One is by [submitting translations into your language on Crowdin](https://crowdin.com/project/obs-stream-effects), and the other is [by contributing code to the project](https://github.com/Xaymar/obs-StreamFX/blob/master/CONTRIBUTING.md).
 
-## ⚠ The wiki is temporarily locked down due to bots attempting to phish or infect unsuspecting users.
-Since 2022-07-09, the wiki has been vandalized by bots attempting to phish or infect unsuspecting users with malware/trojan/etc. software. In response to this, the editing function is currently locked down to Contributors only, and the state of the wiki was fixed to just before the vandalizing happened. Please submit any changes you wish to make as an Issue instead - thank you.
+## ⚠ The wiki is write-protected until further notice!
+The wiki has been under repeated automated attacks by bots, with attempts to phish or infect unsuspecting users with malware, trojans and similar software. As a response to these attacks and Githubs complete ineptitude at handling this situation, we have decided to write-protect the wiki for the time being. If you wish to submit changes to the wiki, please do so with a Discussion thread instead. Thank you for understanding!
