@@ -8,10 +8,13 @@ Provides AV1 encoding via the standard AOMedia AV1 library directly in OBS Studi
 | 🔴Added      | 0.11    |
 | 🟠Unstable   | N/A     |
 | 🟢Stable     | N/A     |
-| ⚠️Deprecated | N/A     |
+| ⚠️Deprecated | 0.12    |
 | ❌Removed    | 0.12    |
 
 </details>
+
+### This feature was removed due to the following reason:
+As of OBS Studio 27.2, it is now possible to use the integrated AOM-AV1, SVT-AV1 and rav1e encoders, rendering this encoder pointless. 
 
 ### ⚠ Recording and Streaming requires an OBS Studio with AV1 support! ⚠
 You will need to have either OBS Studio 27.2.x or later installed, or patch your installed OBS Studio version according to the guide provided [here](Guide-OBS-Studio-FFmpeg-Upgrade). This is necessary as OBS Studio relies on FFmpeg to mux output files, and FFmpeg requires that it itself knows about the codec in order to mux it.
