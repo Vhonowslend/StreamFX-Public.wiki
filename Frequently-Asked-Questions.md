@@ -49,6 +49,14 @@ As StreamFX supports multiple platforms natively, we've added the following symb
     <td>🟢Stable</td>
     <td>Stable features are ready for Production or Live environments. These have been well tested and usually behave exactly as advertised, and usually do not change drastically.</td>
   </tr>
+  <tr>
+    <td>⚠Deprecated</td>
+    <td>This feature has a better replacement available and is scheduled to be removed soon.</td>
+  </tr>
+  <tr>
+    <td>❌Removed</td>
+    <td>This feature was removed for various reasons.</td>
+  </tr>
 </table>
 
 ## What OBS software is supported by StreamFX?
