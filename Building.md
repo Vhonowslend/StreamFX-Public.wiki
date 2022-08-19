@@ -90,7 +90,7 @@ The StreamFX project is extremely configurable and allows you to create tailored
 ### Dependencies
 - `LibObs_DIR`  
   Path to the obs-studio libraries.
-- `Qt5_DIR`, `Qt6_DIR`  
+- `Qt5_DIR`, `Qt6_DIR` or `Qt_DIR` (autodetect)  
   Path to Qt5 (OBS Studio 27.x and lower) or Qt6 (OBS Studio 28.x and higher).
 - `FFmpeg_DIR`  
   Path to compatible FFmpeg libraries and headers.
