@@ -15,12 +15,13 @@ Bundled builds are used for further development of the plugin on any platform, a
     4. Run `git submodule update --init --recursive`.
     5. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
 3. Configure and Generate the project files for OBS Studio.
+    - [Some additional configuration may be necessary.](#Available-CMake-Options)
 4. Done. StreamFX is now part of the build.
 
 ## Building: Standalone
-The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
+The Standalone method is intended for isolated debugging, development and clean releases. It is not to be used by beginners and newcomers, and requires significant preparation and knowledge in the tools used. Additionally it is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
 
-### Install Prerequisites / Dependencies
+### 1. Install Prerequisites / Dependencies
 ##### Windows
 - [CMake](https://cmake.org/)
 - [Git](https://git-scm.com/)
@@ -66,27 +67,22 @@ The Standalone build method is intended for isolated debugging and development, 
 - [Compatible Qt 5 or 6](https://github.com/obsproject/obs-deps/releases)  
   Used for User Interface elements. The file `third-party/obs-studio/.github/workflows/main.yml` lists the correct version as `DEPS_VERSION_WIN` and `QT_VERSION_MAC`. 
 
-### Step-by-Step
-
-#### 1. Cloning the Project
+### 2. Cloning the Project
 Using your preferred tool of choice for git, clone the repository including all submodules into a directory. If you use git directly, then you can clone the entire project with `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git obs-streamfx`.
 
-#### 2. Configuring with CMake
+### 3. Configuring with CMake
+There are two ways to handle this step, with the GUI variant of CMake and with the command line version of CMake. This guide will focus on the GUI variant, but all the steps below can be done with the command line version as well.
 
-
-
-### Configure & Generate Makefiles
-1. Open CMake (cmake-gui) and wait for it to open.
-2. Click the "Browse Source..." button and select the directory you just cloned the project into.
-3. Click the "Browse Build..." button, create a new "build" directory in the cloned project directory, and select it.
-4. Click "Configure", select the Generator, Platform and Toolset, then wait for it to finish.
-    - The Auto-Dependency system may automatically download up-to-date required dependencies which can take multiple minutes. If an error occurs during this, simply click "Configure" again.
-    - If the Auto-Dependency system is unwanted, consider taking a look at [Available CMake Options](#available-cmake-options) for more information.
-5. Click "Generate" and wait for it to finish.
-6. If an IDE Generator was used, the "Open Project" button will be available to open the project in the IDE of choice.
-
-### Compiling with CMake
-If you used an IDE Generator, you can use your IDE to build the entire project and even debug it with some additional configuration. If you did not use an IDE Generator, you will have to make do with the `cmake --build` command line interface. Refer to the CMake documentation for additional help on using CMake if you chose a higher difficulty setting.
+1. Launch CMake-GUI and wait for it to open.
+2. Click the button named `Browse Build` and point it at an empty folder. For example, create a folder in the project called `build` and select that folder.
+3. Click the button named `Browse Source` and point it at the project itself.
+4. Click the button named `Configure`, select your preferred Generator (the default is usually fine), and wait for it to complete. This will most likely result in an error which is expected.
+5. Adjust the variables in the variable list as necessary. Take a look at [the documentation](#Available-CMake-Options) for what each option does.
+    - `libobs_DIR` should point at a precompiled version of the OBS Libraries for the target platform.
+    - `FFmpeg_DIR`, `CURL_DIR` and `AOM_DIR` should point at the location of the OBS Dependencies matching the target libOBS version.
+    - `Qt_DIR` should point at the location of a compatible Qt version matching the target libOBS version.
+6. Click the button named `Generate`, which will also run `Configure`. Both together should succeed if you did everything correctly.
+7. If available, you can now click the button named `Open Project` to immediately jump into your IDE of choice.
 
 ## Available CMake Options
 The StreamFX project is extremely configurable and allows you to create tailored versions just for your own experience. Note that many options will be prefixed by `StreamFX_` if the build is detected to be of the Bundled variety in order to avoid collisions.
