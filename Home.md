@@ -1,5 +1,5 @@
 ![StreamFX](https://raw.githubusercontent.com/Xaymar/obs-StreamFX/master/media/logo.png)  
-[![Build](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml/badge.svg)](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)  
+[![Build](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml/badge.svg?branch=master)](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)  
 Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
 
 ### New Encoders
