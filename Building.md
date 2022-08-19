@@ -20,7 +20,7 @@ Bundled builds are used for further development of the plugin on any platform, a
 ## Building: Standalone
 The Standalone build method is intended for isolated debugging and development, as well as building clean releases of StreamFX untainted from other development files and environments. This method of building is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
 
-### Install Prerequisites / Dependencies:
+### Install Prerequisites / Dependencies
 ##### Windows
 - [CMake](https://cmake.org/)
 - [Git](https://git-scm.com/)
@@ -29,6 +29,10 @@ The Standalone build method is intended for isolated debugging and development, 
   Used by clang-format and clang-tidy integration with ENABLE_CLANG.
 - *Optional:* [InnoSetup](https://jrsoftware.org/isinfo.php)  
   Used for packaging installers and not required for anything else.
+- [Compatible OBS Studio Dependencies](https://github.com/obsproject/obs-deps/releases)  
+  Used for FFmpeg, CURL and other libraries. The file `third-party/obs-studio/.github/workflows/main.yml` lists the correct version as `DEPS_VERSION_WIN`.
+- [Compatible Qt 5 or 6](https://github.com/obsproject/obs-deps/releases)  
+  Used for User Interface elements. The file `third-party/obs-studio/.github/workflows/main.yml` lists the correct version as `DEPS_VERSION_WIN` and `QT_VERSION_WIN`. 
 
 ##### Linux
 - Essential Build Tools  
@@ -42,7 +46,7 @@ The Standalone build method is intended for isolated debugging and development, 
     - **Debian / Ubuntu:** `sudo apt install cmake`
 - [Git](https://git-scm.com/)  
     - **Debian / Ubuntu:** `sudo apt install git`
-- [Qt](https://www.qt.io/)
+- [Qt 5 or 6](https://www.qt.io/)
     - Qt5 (StreamFX <0.12, OBS Studio <28.0)  
       **Debian / Ubuntu:** `sudo apt install qtbase5-dev qtbase5-private-dev libqt5svg5-dev`
     - Qt6 (StreamFX >=0.12, OBS Studio >28.0)  
@@ -57,9 +61,19 @@ The Standalone build method is intended for isolated debugging and development, 
 - Xcode 11.x (or newer) for x86_64, Xcode 12.x (or newer) for arm64
 - [CMake](https://cmake.org/)
 - [Git](https://git-scm.com/)
+- [Compatible OBS Studio Dependencies](https://github.com/obsproject/obs-deps/releases)  
+  Used for FFmpeg, CURL and other libraries. The file `third-party/obs-studio/.github/workflows/main.yml` lists the correct version as `DEPS_VERSION_MAC`.
+- [Compatible Qt 5 or 6](https://github.com/obsproject/obs-deps/releases)  
+  Used for User Interface elements. The file `third-party/obs-studio/.github/workflows/main.yml` lists the correct version as `DEPS_VERSION_WIN` and `QT_VERSION_MAC`. 
 
-### Clone the Project
-Clone the project with your git tool of choice, including all submodules, into a directory of your choice. If your tool of choice is git directly, the command to do this is: `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git streamfx`
+### Step-by-Step
+
+#### 1. Cloning the Project
+Using your preferred tool of choice for git, clone the repository including all submodules into a directory. If you use git directly, then you can clone the entire project with `git clone --recursive https://github.com/Xaymar/obs-StreamFX.git obs-streamfx`.
+
+#### 2. Configuring with CMake
+
+
 
 ### Configure & Generate Makefiles
 1. Open CMake (cmake-gui) and wait for it to open.
