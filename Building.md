@@ -53,8 +53,8 @@ The Standalone build method is intended for isolated debugging and development, 
     - **Debian / Ubuntu:** `sudo apt install libcurl4-openssl-dev` 
 
 ##### MacOS
-- MacOS 10.15 (or newer)
-- Xcode 11.x (or newer)
+- MacOS 10.15 (or newer) for x86_64, MacOS 11.0 (or newer) for arm64
+- Xcode 11.x (or newer) for x86_64, Xcode 12.x (or newer) for arm64
 - [CMake](https://cmake.org/)
 - [Git](https://git-scm.com/)
 
