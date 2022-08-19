@@ -13,5 +13,8 @@ This encoder is included for completeness sake. Users of OBS Studio 28.0 and hig
 
 </details>
 
+### This feature is ⚠️Deprecated!
+As of OBS Studio 28.0 a vastly superior integration of AMD AMF is available, and should be preferred. This integration has therefore outlived its usefulness and users are urged to migrate to the integrated AMD AMF encoder ASAP. In the future, this encoder will be removed or replaced.
+
 ## Settings
 *This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
