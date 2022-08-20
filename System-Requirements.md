@@ -81,11 +81,11 @@ System Requirements are now present on each new release, instead of being tied t
   <tr>
     <th rowspan=2>OBS Version</th>
     <th>Minimum</th>
-    <td colspan=3>28.0</td>
+    <td colspan=3>28.0.0-rc1</td>
   </tr>
   <tr>
     <th>Recommended</th>
-    <td colspan=3><a href="https://obsproject.com/" target="_blank">Latest</a></td>
+    <td colspan=3>28.0.0-rc1 or <a href="https://obsproject.com/" target="_blank">Latest</a></td>
   </tr>
   <tr>
     <th colspan=2 center>Other</th>
