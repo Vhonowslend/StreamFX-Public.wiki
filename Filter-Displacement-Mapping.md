@@ -14,8 +14,7 @@ Displace the pixels of any Source or Scene with a displacement Normal Map! Creat
 </details>
 
 ### This feature is ❌Removed!
-This feature is entirely possible within 
-The [Shader](https://github.com/Xaymar/obs-StreamFX/wiki/Source-Filter-Transition-Shader) feature is capable of this at much higher performance and ships with a `displace.effect` for this exact purpose. 
+This feature was replaced by [Shaders](https://github.com/Xaymar/obs-StreamFX/wiki/Source-Filter-Transition-Shader), which are more optimal for simple purposes like this. The default 'displace.effect' replaces this effect and is capable of more than the original feature was.
 
 ## Settings
 ### File
