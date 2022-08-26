@@ -100,7 +100,7 @@ Quantization parameter values for I/P/B-Frames, which have different meaning dep
 Adaptive Quantization helps improve bitrate distibrution over the frame (Spatial) or multiple frames (Temporal). 
 
 #### Spatial Adaptive Quantization & Strength (`-spatial-aq`, `-aq-strength`)
-Spatial Adaptive Quantization allows you to control how strongly NVENC favors complex areas (foliage, noise, ...) over the rest of the frame during encoding. Stronger settings will result in more bitrate being allocated towards complex areas, while weaker settings will distribute the bitrate more evenly across the frame. The strength of this redistribution can be controlled in 15 steps using the slider, with 0 being an invalid setting. *Requires additional CUDA GPU resources.*
+Spatial Adaptive Quantization allows you to control how strongly NVENC favors complex areas (foliage, noise, ...) over the rest of the frame during encoding. Stronger settings will result in more bitrate being allocated towards textured areas, while weaker settings will distribute the bitrate more evenly across the frame. The strength of this redistribution can be controlled in 15 steps using the slider, with 0 being an invalid setting. *Requires additional CUDA GPU resources.*
 
 #### Temporal Adaptive Quantization (`-temporal-aq`)
 Temporal Adaptive Quantization improves the bitrate distribution and/or quality slightly by favoring I-Frames for low-motion or constant parts of a frame. This improves the quality for those parts, while freeing up some bitrate for the rest of the frame. *Requires additional CUDA GPU resources.*
