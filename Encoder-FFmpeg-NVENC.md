@@ -97,16 +97,16 @@ Quantization parameter values for I/P/B-Frames, which have different meaning dep
 * **VBR**: Initial QP values for the start of the encoding session.
 
 ### Adaptive Quantization
-Adaptive Quantization helps improve bitrate distibrution over the frame (Spatial) or multiple frames (Temporal). 
+Adaptive Quantization adjusts bitrate distibrution and usually improves subjective quality while sacrificing objective quality. This can be enabled in two different ways:
 
 #### Spatial Adaptive Quantization & Strength (`-spatial-aq`, `-aq-strength`)
-Adaptively adjusts the bitrate distribution within a single frame to favor smoother surfaces. The strength controls how aggressively it will drain bitrate from textured and complex areas of the frame. The strength of this redistribution can be controlled in 15 steps using the slider, with 0 being an invalid setting. *Requires additional CUDA GPU resources.*
+Adaptively adjusts the bitrate distribution within a single frame to favor smoother surfaces. The strength controls how aggressively it will drain bitrate from textured and complex areas of the frame. The strength of this redistribution can be controlled in 15 steps using the slider, with 0 being an invalid setting. Can improve subjective quality for individual frames. *Requires additional CUDA GPU resources.*
 
 #### Temporal Adaptive Quantization (`-temporal-aq`)
-Adaptively adjusts the bitrate distribution over time by favouring some frames over others based on their content and other information. *Requires additional CUDA GPU resources.*
+Adaptively adjusts the bitrate distribution over multiple frames by favouring some frames over others based on their content and other information. Can improve subjective quality while the frame is in motion. *Requires additional CUDA GPU resources.*
 
 ### Other Options
-[Options that do not fit into any other category](https://xkcd.com/1077/).
+[Options that do not fit into any other category.](https://xkcd.com/1077/)
 
 #### Maximum B-Frames (`-bf`)
 Sets the highest amount of B-Frames there might be at any given point it time. When "Adaptive B-Frames" and "Look Ahead" are disables, sets a fixed amount of B-Frames instead. Not all GPUs support B-Frames for H.264/AVC and H.265/HEVC, so ensure that yours does by checking with the NVIDIA customer support. *Requires additional GPU resources.*
@@ -124,10 +124,10 @@ Enables weighted prediction which improves quality with luminance changes when n
 If enabled, sometimes P-Frames will be marked as unreferencable and will not be used by any other frame in the encoded bitstream. Sometimes frees up some references to be used by more useful frames for improved quality, but the chances of hitting such a condition are extremely low. *Requires additional CUDA GPU resources.*
 
 #### Reference Frames (`-refs`)
-Defines the ideal limit of Reference Frames the encoder may use, but is not a hard limit as the encoder may at will choose to use more if it needs them. Too many reference frames can significantly reduce the number of devices that can play back the encoded bitstream, as many devices in the market only implement the absolute minimum.
+Defines the ideal limit of Reference Frames the encoder may use, but is not a hard limit as the encoder may at will choose to use more if it needs them. Too many reference frames can significantly reduce the number of devices that can play back the encoded bitstream, as many devices in the market only implement the absolute minimum. This limit will not be reflected in tools like MediaInfo, and may even be overriden by other limits.
 
 #### Low Delay Key-Frame Scale (`-ldkfs`)
-Specifies the ratio of I-Frame bits to P-Frame bits for single frame VBV and CBR rate control mode. Has a direct impact on encoding latency and quality, in that setting it reduces quality significantly but improves latency. *Available with OBS Studio 27.2 and newer, or FFmpeg 4.4 and newer. Requires additional CUDA GPU resources.*
+Specifies the ratio of I-Frame bits to P-Frame bits for single frame VBV and CBR rate control mode. Has a direct impact on encoding latency and quality, in that setting it reduces quality significantly but improves latency. Mostly useful for `Low Latency` and `Ultra Low Latency` tune. *Available with OBS Studio 27.2 and newer, or FFmpeg 4.4 and newer. Requires additional CUDA GPU resources.*
 
 ## Further Information
 
@@ -141,7 +141,7 @@ There is conflicting information from NVIDIA and NVIDIA on this. Their own docum
 5. Pascal
 6. Volta & GTX 1650
 7. GTX 1650 Super and up, Turing, Ampere
-8. **Not yet released**
+8. 4000 Series **Not yet released**
 
 **Sources:** [1](https://en.wikipedia.org/wiki/Nvidia_NVENC#Versions) [2](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix)
 
