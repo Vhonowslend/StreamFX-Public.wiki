@@ -25,7 +25,7 @@ System Requirements are now present on each new release, instead of being tied t
     <th rowspan=4>CPU</th>
     <th rowspan=2>Minimum</th>
     <td colspan=3>
-      <i>Any x86-64-v2 compatible:</i> <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a>, <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a><br/>
+      <i>Any x86-64-v3 compatible:</i> <a href="https://en.wikipedia.org/wiki/Excavator_(microarchitecture)">AMD Excavator Series</a>, <a href="https://en.wikipedia.org/wiki/Haswell_(microarchitecture)">Intel Haswell Series</a><br/>
       <small><i>Required Instruction Sets:</i> x86-64-v2, AVX, BMI1, BMI2, F16C, FMA, MOVBE</small>
     </td>
   </tr>
