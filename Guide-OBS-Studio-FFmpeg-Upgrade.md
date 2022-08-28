@@ -1,8 +1,8 @@
 # Manually upgrading FFmpeg in OBS Studio
-It is no secret that OBS Studio 27.1.x ships with an older ([patched](https://github.com/obsproject/FFmpeg/tree/n4.2.4-plus-srt-and-flv-fixes)) version of FFmpeg in order to make some of its features work correctly. While this is great for the average user, for power users this is simply a wall we want to remove. So let's do just that, and get our OBS Studio on to the latest FFmpeg version!
+This guide is for OBS Studio 27.0.x to 27.1.x, which ships with a very old ([patched](https://github.com/obsproject/FFmpeg/tree/n4.2.4-plus-srt-and-flv-fixes)) version of FFmpeg. While this allows the application to work without affecting existing users, it is just a wall power users want to remove. So let's do just that, and get OBS Studio 27 up to date with the latest FFmpeg changes.
 
-### ⚠ This is a destructive process with potential harsh side effects! ⚠
-Modifying core OBS Studio files without rebuilding OBS Studio entirely is a dangerous process that voids all support promises the authors of OBS Studio and StreamFX make. This process can only be reverted by reinstalling OBS Studio, and is as such not recommended for people who have no idea what this even does.
+### ⚠ Warning! ⚠
+This process is destructive and will void all warranty and support promises of OBS Studio, all plugins, and all related software. You are entirely on your own and will be ignored by support if you choose to go down this path. It is only necessary to access some functionality that OBS Studio does not build into FFmpeg by default.
 
 ## Windows ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
 ### FFmpeg 4.4
