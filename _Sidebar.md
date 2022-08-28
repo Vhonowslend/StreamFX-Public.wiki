@@ -35,6 +35,6 @@
 * [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
 
 # Development
-### [Building](Building)
-* [Standalone](Building#building-standalone)
-* [Bundled (with OBS Studio)](Building#building-bundled)
+* [Building](Building)
+    * [Standalone](Building#building-standalone)
+    * [Bundled (with OBS Studio)](Building#building-bundled)
