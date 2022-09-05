@@ -16,14 +16,14 @@ Sometimes the situation just calls for a removal of something, and it appears th
     * v0.12.0a106 and older:  
         ```
         sudo pkgutil --forget com.xaymar.StreamFX
-        rm -rf /Library/Application Support/obs-studio/plugins/StreamFX
+        rm -rf "/Library/Application Support/obs-studio/plugins/StreamFX"
         ```
     * v0.12.0a117 and newer:  
         ```
         sudo pkgutil --forget com.xaymar.StreamFX.obs
-        sudo rm -f /Library/Application Support/obs-studio/plugins/StreamFX.plugin
+        sudo rm -f "/Library/Application Support/obs-studio/plugins/StreamFX.plugin"
         pkgutil --forget com.xaymar.StreamFX.obs
-        rm -f ~/Library/Application Support/obs-studio/plugins/StreamFX.plugin
+        rm -f "~/Library/Application Support/obs-studio/plugins/StreamFX.plugin"
         ```
 3. Done.
 
