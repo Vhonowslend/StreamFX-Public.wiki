@@ -16,10 +16,18 @@ It covers many repeatedly asked questions and can save you some time, especially
 4. Follow the remaining steps in the Installer.
 
 ## ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
+⚠ Due to a bug in the MacOS Package Installer, extra caution needs to be paid to these steps. Failure to adhere to them will cause the plugin to not install correctly.
+
 1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
-2. Option-Click on the .pkg file, then select `Open With` and then select `Installer`. Don't double click it.
-   * This will cause a window to appear, asking you to confirm that you want to trust this file. To continue with the guide, you have to select `Open`.
-3. An Installer should now appear, which will guide you through the installation process.
+2. Option Click (or Right Click) on the .pkg file.
+3. Select `Open`, which will bypass an annoying safety warning.
+   * A window will pop up asking if you trust this file. To continue you have to select `Open`.
+4. A Package Installer window will now appear, which you can follow until the `Installation Type` step.
+5. On the `Installation Type` step, click the `Change Install Location...` button.
+   * This may now ask you for permission to access your files, however this permission is not needed.
+6. Select `Install for me only` and click `Continue`.
+7. Click `Install` to install StreamFX.
+8. Click `Close` to finish installing.
 
 ## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
 1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Linux.
