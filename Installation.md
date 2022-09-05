@@ -15,6 +15,11 @@ It covers many repeatedly asked questions and can save you some time, especially
     * Portable: If you installed OBS Studio using an archive (.zip, .7z, ...), pick "me only". This will lock away the Static installation method later on.
 4. Follow the remaining steps in the Installer.
 
+## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
+1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Linux.
+2. Extract the archive to `~/.config/obs-studio/`.
+3. Done, you can now launch OBS Studio and StreamFX should load.
+
 ## ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
 ⚠ Due to a bug in the MacOS Package Installer, extra caution needs to be paid to these steps. Failure to adhere to them will cause the plugin to not install correctly.
 
@@ -28,11 +33,6 @@ It covers many repeatedly asked questions and can save you some time, especially
 6. Select `Install for me only` and click `Continue`.
 7. Click `Install` to install StreamFX.
 8. Click `Close` to finish installing.
-
-## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
-1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Linux.
-2. Extract the archive to `~/.config/obs-studio/`.
-3. Done, you can now launch OBS Studio and StreamFX should load.
 
 ## [Building from Source](Building)
 If all other options failed, you can always attempt to build the project from source. While this option is much more difficult for beginners, it allows you to mess with many more things. Perhaps it is your entry into a world of wondering why the code doesn't compile despite it looking correct, and parsing cryptic errors and warnings.
