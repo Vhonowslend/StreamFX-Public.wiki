@@ -10,6 +10,10 @@ Sometimes the situation just calls for a removal of something, and it appears th
 7. In the Uninstaller, click `Yes` and finally `Ok`.
 8. Done.
 
+## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
+1. Delete the `StreamFX` directory you extracted to `~/.config/obs-studio/`.
+2. Done.
+
 ## ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
 1. Open a Terminal.
 2. Depending on which version(s) of StreamFX you have installed, run one of the following commands:
@@ -26,7 +30,3 @@ Sometimes the situation just calls for a removal of something, and it appears th
         rm -f "~/Library/Application Support/obs-studio/plugins/StreamFX.plugin"
         ```
 3. Done.
-
-## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
-1. Delete the `StreamFX` directory you extracted to `~/.config/obs-studio/`.
-2. Done.
