@@ -14,20 +14,19 @@ Sometimes the situation just calls for a removal of something, and it appears th
 1. Open a Terminal.
 2. Depending on which version(s) of StreamFX you have installed, run one of the following commands:
     * v0.12.0a106 and older:  
-```
-sudo pkgutil --forget com.xaymar.StreamFX
-rm -rf /Library/Application Support/obs-studio/plugins/StreamFX
-```
+        ```
+        sudo pkgutil --forget com.xaymar.StreamFX
+        rm -rf /Library/Application Support/obs-studio/plugins/StreamFX
+        ```
     * v0.12.0a117 and newer:  
-```
-sudo pkgutil --forget com.xaymar.StreamFX.obs
-sudo rm -f /Library/Application Support/obs-studio/plugins/StreamFX.plugin
-pkgutil --forget com.xaymar.StreamFX.obs
-rm -f ~/Library/Application Support/obs-studio/plugins/StreamFX.plugin
-```
+        ```
+        sudo pkgutil --forget com.xaymar.StreamFX.obs
+        sudo rm -f /Library/Application Support/obs-studio/plugins/StreamFX.plugin
+        pkgutil --forget com.xaymar.StreamFX.obs
+        rm -f ~/Library/Application Support/obs-studio/plugins/StreamFX.plugin
+        ```
 3. Done.
 
 ## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
 1. Delete the `StreamFX` directory you extracted to `~/.config/obs-studio/`.
 2. Done.
-
