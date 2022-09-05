@@ -1,5 +1,6 @@
 # [Home](Home)
 * [Installation](Installation)
+    * [Uninstallation](Uninstallation)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [About StreamFX](About-StreamFX)
 
