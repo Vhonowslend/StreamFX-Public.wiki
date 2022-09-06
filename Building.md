@@ -23,7 +23,7 @@ The Standalone method is intended for isolated debugging, development and clean 
 
 ### 1. Install Prerequisites / Dependencies
 ##### Windows
-- [CMake](https://cmake.org/)
+- [CMake](https://cmake.org/) 3.20 (or newer)
 - [Git](https://git-scm.com/)
 - [Visual Studio](https://visualstudio.microsoft.com/vs/) 2019 (or newer)
 - *Optional:* [LLVM](https://releases.llvm.org/)  
@@ -43,7 +43,7 @@ The Standalone method is intended for isolated debugging, development and clean 
         - **Debian / Ubuntu:** `sudo apt install gcc-10`
     - LLVM + Clang 14 (or newer)  
         - **Debian / Ubuntu:** `bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)" all 14`
-- [CMake](https://cmake.org/)  
+- [CMake](https://cmake.org/) 3.20 (or newer)  
     - **Debian / Ubuntu:** `sudo apt install cmake`
 - [Git](https://git-scm.com/)  
     - **Debian / Ubuntu:** `sudo apt install git`
@@ -60,7 +60,7 @@ The Standalone method is intended for isolated debugging, development and clean 
 ##### MacOS
 - MacOS 10.15 (or newer) for x86_64, MacOS 11.0 (or newer) for arm64
 - Xcode 11.x (or newer) for x86_64, Xcode 12.x (or newer) for arm64
-- [CMake](https://cmake.org/)
+- [CMake](https://cmake.org/) 3.20 (or newer)
 - [Git](https://git-scm.com/)
 - [Compatible OBS Studio Dependencies](https://github.com/obsproject/obs-deps/releases)  
   Used for FFmpeg, CURL and other libraries. The file `third-party/obs-studio/.github/workflows/main.yml` lists the correct version as `DEPS_VERSION_MAC`.
