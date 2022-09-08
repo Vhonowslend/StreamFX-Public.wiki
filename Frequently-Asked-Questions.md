@@ -39,11 +39,11 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   </thead>
   <tr>
     <td>🔴Experimental</td>
-    <td>Experimental features are experiments that may or may not end up as permanent functionality of StreamFX. These should be avoided for Production or Live enviorments, as they may behave unexpectedly and cause unforeseen consequences. These features may also be removed at any point, or have their entire functionality changed without notice.</td>
+    <td>Experimental features are experiments that may or may not end up as permanent functionality of StreamFX. These should be avoided for Production or Live environments, as they may behave unexpectedly and cause unforeseen consequences. These features may also be removed at any point, or have their entire functionality changed without notice.</td>
   </tr>
   <tr>
     <td>🟠Unstable</td>
-    <td>Features marked Unstable have passed the Experimental stage and will stay in StreamFX. These may be used in Production or Live enviroments with caution, as their functionality may change in the future. They may also still behave unexpectedly and cause unforeseen consequences.</td>
+    <td>Features marked Unstable have passed the Experimental stage and will stay in StreamFX. These may be used in Production or Live environments with caution, as their functionality may change in the future. They may also still behave unexpectedly and cause unforeseen consequences.</td>
   </tr>
   <tr>
     <td>🟢Stable</td>
