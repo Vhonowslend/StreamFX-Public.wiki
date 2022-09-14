@@ -41,11 +41,11 @@ It covers many repeatedly asked questions and can save you some time, especially
 ## Community Maintained Releases
 These releases are maintained by one or more members of the community, and are as such offered with no warranty, promise of functionality, or support. Only the official releases will be supported by StreamFX maintainers and volunteer support.
 
-### Linux (Flatpak)
+### ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Flatpak)
 1. Run `flatpak install com.obsproject.Studio.Plugin.StreamFX` in a Terminal.
 2. Done.
 
-### Arch Linux
+### ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Arch Linux
 1. Install `obs-streamfx` package from AUR via a helper such as `yay` or `pamac`.
 2. Done.
 
