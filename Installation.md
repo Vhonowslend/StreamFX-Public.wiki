@@ -1,11 +1,13 @@
 ## Please make sure to read the [FAQ](https://github.com/Xaymar/obs-StreamFX/wiki/Frequently-Asked-Questions)!
 It covers many repeatedly asked questions and can save you some time, especially when there are few people helping voluntarily. Additionally, you should make sure that the build you chose supports the OBS Studio version you are trying to install it on.
 
-## Conflicting Software
+## Official Releases
+
+### Conflicting Software
 * Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
 * Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
 
-## ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
+### ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
 1. Download the `.exe` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Windows.
 2. Double-Click the downloaded file to run the Installer.
     * If Microsoft SmartScreen is Enabled, you will encounter a pop-up titled "Windows protected your PC". This pop-up informs you that the executable you just downloaded is unsigned, and running it comes at no warranty from Microsoft. To continue past it, click `More info` and then `Run anyway`.
@@ -15,12 +17,12 @@ It covers many repeatedly asked questions and can save you some time, especially
     * Portable: If you installed OBS Studio using an archive (.zip, .7z, ...), pick "me only". This will lock away the Static installation method later on.
 4. Follow the remaining steps in the Installer.
 
-## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
+### ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
 1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Linux.
 2. Extract the archive to `~/.config/obs-studio/`.
 3. Done, you can now launch OBS Studio and StreamFX should load.
 
-## ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
+### ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) MacOS
 ⚠ Due to a bug in the MacOS Package Installer, extra caution needs to be paid to these steps. Failure to adhere to them will cause the plugin to not install correctly.
 
 1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
@@ -33,6 +35,11 @@ It covers many repeatedly asked questions and can save you some time, especially
 6. Select `Install for me only` and click `Continue`.
 7. Click `Install` to install StreamFX.
 8. Click `Close` to finish installing.
+
+## Community Maintained Releases
+### Arch Linux
+
+### Linux (Flatpak)
 
 ## [Building from Source](Building)
 If all other options failed, you can always attempt to build the project from source. While this option is much more difficult for beginners, it allows you to mess with many more things. Perhaps it is your entry into a world of wondering why the code doesn't compile despite it looking correct, and parsing cryptic errors and warnings.
