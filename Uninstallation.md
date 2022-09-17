@@ -1,5 +1,7 @@
 Sometimes the situation just calls for a removal of something, and it appears this time it's StreamFX. This page will attempt to walk you through the steps required to uninstall StreamFX on each supported platform.
 
+# Official Releases
+
 ## ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
 ### System (All Users) and Current User
 1. Press [Windows] or open the Start Menu.
