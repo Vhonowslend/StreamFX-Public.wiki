@@ -12,7 +12,7 @@ Sometimes the situation just calls for a removal of something, and it appears th
 
 ### Portable
 1. Locate your portable installation.
-2. Run the StreamFX uninstaller located inside it.
+2. Run the StreamFX uninstaller (one of the `unins###.exe` files) located inside it.
 3. Done.
 
 ## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
