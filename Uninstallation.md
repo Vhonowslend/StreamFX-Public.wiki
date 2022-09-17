@@ -10,7 +10,7 @@ Sometimes the situation just calls for a removal of something, and it appears th
 6. In the Uninstaller, click `Yes` and finally `Ok`.
 7. Done. If multiple installations are present, these steps may need to be repeated after closing Windows's Settings.
 
-### Portable
+### Portable (v0.12.0 Alpha 134 and newer)
 1. Locate your portable installation.
 2. Run the StreamFX uninstaller (one of the `unins###.exe` files) located inside it.
 3. Done.
