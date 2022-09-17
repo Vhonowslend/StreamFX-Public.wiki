@@ -8,8 +8,11 @@ All FFmpeg Encoder options have a default value that just accepts whatever FFmpe
 #### Custom Settings
 Specify settings in the format `-key=value -key=value` here to either enhance or override settings provided with the UI. Values can include spaces if the value is surrounded by double quotes (`-key="value value"`). This can allow supporting unusual FFmpeg versions, but generally is recommended against. Available settings here are those provided by the AVCodecContext and the chosen encoder in question.
 
+#### GPU (`-gpu`)
+If the encoder is Hardware Accelerated and supports multi-GPU encoding, allows choosing which GPU the encoder will run on. The default of `-1` will pick the GPU that OBS Studio is running on and shares the DirectX or OpenGL context with the encoder, thus allowing for zero-copy encoding. Anything else will pick GPUs in an undeterminable order, usually set by either the Operating System or the Drivers.
+
 #### Number of Threads (`-threads`) 
 The ideal number of threads to use for an encoder if the encoder support this feature. As this is a soft limit, encoders may opt to exceed the set value at will.
 
-#### GPU (`-gpu`)
-If the encoder is Hardware Accelerated and supports multi-GPU encoding, allows choosing which GPU the encoder will run on. The default of `-1` will pick the GPU that OBS Studio is running on and shares the DirectX or OpenGL context with the encoder, thus allowing for zero-copy encoding. Anything else will pick GPUs in an undeterminable order, usually set by either the Operating System or the Drivers.
+#### Framerate Override
+Override at which Framerate the encoder will encode at, which may improve quality or provide other benefits. The underlying implementation does this by skipping every X framerates, where X is the integer fraction of the framerate. This settings may not be compatible with all services and outputs, so the usual Trial & Error method should be applied.
