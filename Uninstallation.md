@@ -1,14 +1,19 @@
 Sometimes the situation just calls for a removal of something, and it appears this time it's StreamFX. This page will attempt to walk you through the steps required to uninstall StreamFX on each supported platform.
 
 ## ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) Windows
+### System (All Users) and Current User
 1. Press [Windows] or open the Start Menu.
 2. Without pressing or clicking anywhere else, type the following: `Add or remove Programs`. 
 3. In the window that opens up, click into the search field under `Apps & features`.
 4. Without pressing or clicking anywhere else, type the following: `StreamFX`.
-5. Click on the (hopefully) only remaining entry.
-6. Click on `Uninstall`, and click `Uninstall` again.
-7. In the Uninstaller, click `Yes` and finally `Ok`.
-8. Done.
+5. Click on the (hopefully) only remaining entry, then click on `Uninstall`, and click `Uninstall` again.
+6. In the Uninstaller, click `Yes` and finally `Ok`.
+7. Done. If multiple installations are present, these steps may need to be repeated after closing Windows's Settings.
+
+### Portable
+1. Locate your portable installation.
+2. Run the StreamFX uninstaller located inside it.
+3. Done.
 
 ## ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) Linux (Debian, Ubuntu, ...)
 1. Delete the `StreamFX` directory you extracted to `~/.config/obs-studio/`.
