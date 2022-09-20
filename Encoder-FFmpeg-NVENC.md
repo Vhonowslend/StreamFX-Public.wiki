@@ -141,7 +141,7 @@ There is conflicting information from NVIDIA and NVIDIA on this. Their own docum
 5. Pascal
 6. Volta & GTX 1650
 7. GTX 1650 Super and up, Turing, Ampere
-8. 4000 Series **Not yet released**
+8. 4000 Series
 
 **Sources:** [1](https://en.wikipedia.org/wiki/Nvidia_NVENC#Versions) [2](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix)
 
