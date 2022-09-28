@@ -15,15 +15,15 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   </thead>
   <tr>
     <td>🔴Alpha</td>
-    <td>Alphas are as unstable as things can get, and should be avoided at all cost in Production or Live enviroments. They contain the latest changes of any kind, and may include an unusual amount of problems. Bugs, Crashes, Freezes, Corruptions, etc should all be fully expected when using these.</td>
+    <td>Alphas are as unstable as things can get, and should be avoided at all cost in Production or Live enviroments. They contain the latest changes of any kind, and may include an unusual amount of problems. Bugs, Crashes, Freezes, Corruptions, etc should all be fully expected when using these.<br/><br/>These releases will have a version number containing the letter `a`.</td>
   </tr>
   <tr>
     <td>🟠Beta</td>
-    <td>Betas are more stable than Alphas, but may contain the same amount of bugs and crashes. They should be avoided in Production or Live enviroments.</td>
+    <td>Betas are more stable than Alphas, but may contain the same amount of bugs and crashes. They should be avoided in Production or Live enviroments.<br/><br/>These releases will have a version number containing the letter `b`.</td>
   </tr>
   <tr>
     <td>🟡Candidate</td>
-    <td>Release Candidates are potential Stable releases which still need some testing, but may be used in Production or Live environments. Some bugs and crashes should be expected.</td>
+    <td>Release Candidates are potential Stable releases which still need some testing, but may be used in Production or Live environments. Some bugs and crashes should be expected.<br/><br/>These releases will have a version number containing the letter `c`.</td>
   </tr>
   <tr>
     <td>🟢Stable</td>
@@ -106,8 +106,3 @@ No.
 Just like 16-bit back when 32-bit took over, 32-bit has been vastly outclassed by 64-bit in functionality, speed, extensions, support, and practically every aspect you can think of for more than 10 years. It has inherent limits which simply are no longer sane to support, and just cause everything to run more than 3 times slower than any 64-bit code would. StreamFX therefore no longer officially supports 32-bit, as many of the issue reports simply boiled down to people not understanding the limits of 32-bit.
 
 The project is not alone in this decision, with many other software and hardware creators also opting to drop 32-bit in favor of 64-bit. While some have opted for a slow transition phase, others have dropped it instantly like StreamFX has done. If you are still using 32-bit-only hardware/software, you should consider upgrading or paying someone for a 32-bit libOBS plugin bridge.
-
-## What do the suffixes mean in Testing versions?
-- `a#` stands for `Alpha #`
-- `b#` stands for `Beta #`
-- `c#` stands for `Release Candidate #`
