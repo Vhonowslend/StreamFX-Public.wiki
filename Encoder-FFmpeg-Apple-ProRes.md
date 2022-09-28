@@ -17,7 +17,7 @@ Apple ProRes is a high quality intermediate codec used for insanely fast editing
 *This encoder shares some settings between all other FFmpeg based encoders. Please take a look at [this document](Encoder-FFmpeg) to learn more about them.*
 
 #### Profile
-The profile/preset at which to encode ProRes footage at:
+The profile/preset at which to encode ProRes footage at. Depending on the FFmpeg version, the following may be available:
 
 * **422 Proxy (APCO)**: YUV 4:2:2 Subsampling
 * **422 Lite/LT (APCS)**: YUV 4:2:2 Subsampling
