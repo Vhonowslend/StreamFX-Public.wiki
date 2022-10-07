@@ -2,7 +2,7 @@
 These are all settings shared between all encoders implemented via FFmpeg.
 
 ## Notes
-### All FFmpeg encoders are not zero-copy!
+### All FFmpeg encoders are not zero-copy capable!
 Due to FFmpegs tendency to be very destructive with resources it controls, it was decided to not gamble and instead separate OBS from FFmpeg. This means that all encoders, including GPU encoders, will perform at least one same-device copy before a buffer is sent to the encoder. 
 
 ## Settings
