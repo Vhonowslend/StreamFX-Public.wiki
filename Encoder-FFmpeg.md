@@ -2,8 +2,8 @@
 These are all settings shared between all encoders implemented via FFmpeg.
 
 ## Notes
-### All FFmpeg encoders are not zero-copy capable!
-Due to FFmpegs tendency to be very destructive with resources it controls, it was decided to not gamble and instead separate OBS from FFmpeg. This means that all encoders, including GPU encoders, will perform at least one same-device copy before a buffer is sent to the encoder. 
+### FFmpeg Encoders support OBS Studio's definition of "Zero"-Copy!
+As FFmpeg encoder implementations vary in quality and stability, it was decided to separate OBS Studio from the effects of the encoder. This results in a single copy being made on the chosen device itself, allowing faster encoding performance and a more stable experience overall. The resulting behavior and performance is identical to the current "Zero"-Copy implementations in OBS Studio.
 
 ## Settings
 All FFmpeg Encoder options have a default value that just accepts whatever FFmpeg thinks the default should be. For number fields, the default value can either be achieved with -1 or 0. This is a libOBS limitation and we can do nothing about it.
