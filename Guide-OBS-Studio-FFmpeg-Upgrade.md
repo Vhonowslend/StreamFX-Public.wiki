@@ -11,7 +11,7 @@ This process is destructive and will void all warranty and support promises of O
    - `avcodec-58.dll` is FFmpeg 4.4 and 4.3.
    - `avcodec-59.dll` is FFmpeg 4.5, 5.0, 5.1 so far.
 4. Download matching **shared** binaries from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) or [BtbN](https://github.com/BtbN/FFmpeg-Builds/releases).
-5. Extract and replace the binaries in the directory you opened in step 2.
+5. Extract and replace the DLL binaries in the directory you opened in step 2.
 6. Launch OBS Studio. If you did everything right, FFmpeg should now be updated.
 
 ## Linux ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
