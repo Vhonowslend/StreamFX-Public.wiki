@@ -1,4 +1,4 @@
-# Dynamic Mask (Filter) 🟠 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
+# Dynamic Mask (Filter) 🟢 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 Dynamic Mask allows to mask any Source or Scene with any other Source or Scene, enabling very complex and stunning effects. Use Red, Green, Blue and Alpha channels separately to create multiple blended sources, or just use it as a live updateable mask for your webcam.
 
 The calculation used to generate the mask is relatively simple Matrix math. It takes the given configuration options and the input mask source, then calculates a mask out of them. Then it uses a simple multiply operation to generate the final color. The full code for the operation is below:
@@ -18,8 +18,8 @@ In the above matrix math, the *Base Value* of any Channel is described as `base[
 | Status       | Version |
 |--------------|---------|
 | 🔴Added      | 0.7     |
-| 🟠Unstable   | N/A     |
-| 🟢Stable     | N/A     |
+| 🟠Unstable   | 0.9     |
+| 🟢Stable     | 0.12    |
 | ⚠️Deprecated | N/A     |
 | ❌Removed    | N/A     |
 
