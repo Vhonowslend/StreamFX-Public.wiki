@@ -18,7 +18,7 @@
 * 🟢 [Color Grading](Filter-Color-Grade)
 * 🔴 [Denoising](Filter-Denoising)
 * ❌ [Displacement Mapping](Filter-Displacement-Mapping)
-* 🟠 [Dynamic Mask](Filter-Dynamic-Mask)
+* 🟢 [Dynamic Mask](Filter-Dynamic-Mask)
 * 🔴 [SDF Effects](Filter-SDF-Effects)
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
 * 🔴 [Upscaling](Filter-Upscaling)
