@@ -23,6 +23,8 @@ In the above matrix math, the *Base Value* of any Channel is described as `base[
 | ⚠️Deprecated | N/A     |
 | ❌Removed    | N/A     |
 
+- sRGB and HDR supported since 0.12
+
 </details>
 
 ## Options
