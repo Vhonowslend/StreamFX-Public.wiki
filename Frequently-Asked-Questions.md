@@ -1,13 +1,10 @@
 There are a number of questions that are so frequent that they've received their own commands on Discord, so this page is to lessen the use of those commands in the hope that someone will actually read this. 
 
-## What versioning scheme is used by StreamFX?
-The project closely follows the intended meaning of Semantic Versioning, though we have yet to commit to a 1.0.0 release. StreamFX is still lacking many planned and crucial features for a full release, and as such is still "in Development". Current releases are Production-ready, except for the ones marked as Pre-release/Testing.
-
-## Release Cycle
-### What is the release process for StreamFX?
+# Release Cycle
+## What is the release process for StreamFX?
 All releases will go through the Alpha, Beta, Candidate and Stable phases, depending on their measured or guessed stability. While there are no set plans for features, mimicking an agile workflow, most of the time certain features end up being the core of a version.
 
-### What release type / update channel should I use?
+## What release type / update channel should I use?
 <table width="100%">
   <thead>
     <th width="150px">Type</th>
@@ -30,6 +27,9 @@ All releases will go through the Alpha, Beta, Candidate and Stable phases, depen
     <td>Stable builds have passed all important tests and should be ready for Production or Live environments.</td>
   </tr>
 </table>
+
+## What versioning scheme is used by StreamFX?
+The project follows a modified Semantic Versioning 2.0, keeping the intended meaning of it in-tact. 
 
 ### Will StreamFX adopt Long-Term-Support releases in the future?
 Perhaps for commercial clients, but not for the public. This is too much work for a plugin that does not break even with the cost of maintaining it.
@@ -64,10 +64,11 @@ Perhaps for commercial clients, but not for the public. This is too much work fo
     <td>Why did you even ask?</td>
   </tr>
 </table>
+
 ## How can I tell that StreamFX has been successfully installed?
 If you're using a version newer than 0.8, you will see a StreamFX menu in the top menu bar. You should see the encoders, filters, sources and transitions in your OBS client if it is present, unless you did something seriously wrong. If you don't see either, you should return to the [Installation Guide](https://github.com/Xaymar/obs-StreamFX/wiki/Installation) and read it.
 
-### What does 🔴, 🟠 and 🟢 mean on a Feature?
+## What does 🔴, 🟠 and 🟢 mean on a Feature?
 <table width="100%">
   <thead>
     <th width="150px">Type</th>
@@ -95,15 +96,15 @@ If you're using a version newer than 0.8, you will see a StreamFX menu in the to
   </tr>
 </table>
 
-## Platform Support
-### How can I tell which platforms a feature supports?
+# Platform Support
+## How can I tell which platforms a feature supports?
 The feature will have the following symbols somewhere on the page, usually in the title:
 
 * ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) denotes availability on Windows.
 * ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) denotes availability on Linux.
 * ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) denotes availability on MacOS.
 
-### Why is 32-bit no longer supported?
+## Why is 32-bit no longer supported?
 Just like 16-bit back when 32-bit took over, 32-bit has been vastly outclassed by 64-bit in functionality, speed, extensions, support, and practically every aspect you can think of for more than 10 years. It has inherent limits which simply are no longer sane to support, and just cause everything to run more than 3 times slower than any 64-bit code would. StreamFX therefore no longer officially supports 32-bit, as many of the issue reports simply boiled down to people not understanding the limits of 32-bit.
 
 The project is not alone in this decision, with many other software and hardware creators also opting to drop 32-bit in favor of 64-bit. While some have opted for a slow transition phase, others have dropped it instantly like StreamFX has done. If you are still using 32-bit-only hardware/software, you should consider upgrading or paying someone for a 32-bit libOBS plugin bridge.
