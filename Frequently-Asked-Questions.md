@@ -15,15 +15,15 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   </thead>
   <tr>
     <td>🔴Alpha</td>
-    <td>Alphas are as unstable as things can get, and should be avoided at all cost in Production or Live enviroments. They contain the latest changes of any kind, and may include an unusual amount of problems. Bugs, Crashes, Freezes, Corruptions, etc should all be fully expected when using these.<br/><br/>These releases will have a version number containing the letter `a`.</td>
+    <td>Alphas are as unstable as things can get, and should be avoided at all cost in Production or Live enviroments. They contain the latest changes of any kind, and may include an unusual amount of problems. Bugs, Crashes, Freezes, Corruptions, etc should all be fully expected when using these.<br/><br/>These releases will have a version number containing the letter `a`.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
   </tr>
   <tr>
     <td>🟠Beta</td>
-    <td>Betas are more stable than Alphas, but may contain the same amount of bugs and crashes. They should be avoided in Production or Live enviroments.<br/><br/>These releases will have a version number containing the letter `b`.</td>
+    <td>Betas are more stable than Alphas, but may contain the same amount of bugs and crashes. They should be avoided in Production or Live enviroments.<br/><br/>These releases will have a version number containing the letter `b`.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
   </tr>
   <tr>
     <td>🟡Candidate</td>
-    <td>Release Candidates are potential Stable releases which still need some testing, but may be used in Production or Live environments. Some bugs and crashes should be expected.<br/><br/>These releases will have a version number containing the letter `c`.</td>
+    <td>Release Candidates are potential Stable releases which still need some testing, but may be used in Production or Live environments. Some bugs and crashes should be expected.<br/><br/>These releases will have a version number containing the letter `c`.<br/><br/><b>All promises of warranty or functionality are void.</b></td>
   </tr>
   <tr>
     <td>🟢Stable</td>
@@ -39,11 +39,11 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   </thead>
   <tr>
     <td>🔴Experimental</td>
-    <td>Experimental features are experiments that may or may not end up as permanent functionality of StreamFX. These should be avoided for Production or Live environments, as they may behave unexpectedly and cause unforeseen consequences. These features may also be removed at any point, or have their entire functionality changed without notice.</td>
+    <td>Experimental features are experiments that may or may not end up as permanent functionality of StreamFX. These should be avoided for Production or Live environments, as they may behave unexpectedly and cause unforeseen consequences. These features may also be removed at any point, or have their entire functionality changed without notice.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
   </tr>
   <tr>
     <td>🟠Unstable</td>
-    <td>Features marked Unstable have passed the Experimental stage and will stay in StreamFX. These may be used in Production or Live environments with caution, as their functionality may change in the future. They may also still behave unexpectedly and cause unforeseen consequences.</td>
+    <td>Features marked Unstable have passed the Experimental stage and will stay in StreamFX. These may be used in Production or Live environments with caution, as their functionality may change in the future. They may also still behave unexpectedly and cause unforeseen consequences.<br/><br/><b>All promises of warranty or functionality are void.</b></td>
   </tr>
   <tr>
     <td>🟢Stable</td>
@@ -51,11 +51,11 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   </tr>
   <tr>
     <td>⚠Deprecated</td>
-    <td>This feature has a better replacement available and is scheduled to be removed soon.</td>
+    <td>This feature has a better replacement available and is scheduled to be removed soon.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
   </tr>
   <tr>
     <td>❌Removed</td>
-    <td>This feature was removed for various reasons.</td>
+    <td>This feature was removed for various reasons.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
   </tr>
 </table>
 
