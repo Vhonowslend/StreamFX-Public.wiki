@@ -1,13 +1,13 @@
 There are a number of questions that are so frequent that they've received their own commands on Discord, so this page is to lessen the use of those commands in the hope that someone will actually read this. 
 
-## How can I tell what platforms are supported?
-As StreamFX supports multiple platforms natively, we've added the following symbols to the descriptions:
+## What versioning scheme is used by StreamFX?
+The project closely follows the intended meaning of Semantic Versioning, though we have yet to commit to a 1.0.0 release. StreamFX is still lacking many planned and crucial features for a full release, and as such is still "in Development". Current releases are Production-ready, except for the ones marked as Pre-release/Testing.
 
-* ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) denotes availability on Windows.
-* ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) denotes availability on Linux.
-* ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) denotes availability on MacOS.
+## Release Cycle
+### What is the release process for StreamFX?
+All releases will go through the Alpha, Beta, Candidate and Stable phases, depending on their measured or guessed stability. While there are no set plans for features, mimicking an agile workflow, most of the time certain features end up being the core of a version.
 
-## What release type / update channel should I prefer?
+### What release type / update channel should I use?
 <table width="100%">
   <thead>
     <th width="150px">Type</th>
@@ -31,37 +31,12 @@ As StreamFX supports multiple platforms natively, we've added the following symb
   </tr>
 </table>
 
-## What does 🔴, 🟠 and 🟢 mean on a Feature?
-<table width="100%">
-  <thead>
-    <th width="150px">Type</th>
-    <th width="*">Description</th>
-  </thead>
-  <tr>
-    <td>🔴Experimental</td>
-    <td>Experimental features are experiments that may or may not end up as permanent functionality of StreamFX. These should be avoided for Production or Live environments, as they may behave unexpectedly and cause unforeseen consequences. These features may also be removed at any point, or have their entire functionality changed without notice.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
-  </tr>
-  <tr>
-    <td>🟠Unstable</td>
-    <td>Features marked Unstable have passed the Experimental stage and will stay in StreamFX. These may be used in Production or Live environments with caution, as their functionality may change in the future. They may also still behave unexpectedly and cause unforeseen consequences.<br/><br/><b>All promises of warranty or functionality are void.</b></td>
-  </tr>
-  <tr>
-    <td>🟢Stable</td>
-    <td>Stable features are ready for Production or Live environments. These have been well tested and usually behave exactly as advertised, and usually do not change drastically.</td>
-  </tr>
-  <tr>
-    <td>⚠Deprecated</td>
-    <td>This feature has a better replacement available and is scheduled to be removed soon.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
-  </tr>
-  <tr>
-    <td>❌Removed</td>
-    <td>This feature was removed for various reasons.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
-  </tr>
-</table>
+### Will StreamFX adopt Long-Term-Support releases in the future?
+Perhaps for commercial clients, but not for the public. This is too much work for a plugin that does not break even with the cost of maintaining it.
+
+## Functionality
 
 ## What OBS software is supported by StreamFX?
-As StreamFX depends on libOBS and Qt, we require a proper OBS Studio fork that provides the necessary interfaces:
-
 <table width="100%">
   <thead>
     <th width="150px">Software</th>
@@ -89,20 +64,46 @@ As StreamFX depends on libOBS and Qt, we require a proper OBS Studio fork that p
     <td>Why did you even ask?</td>
   </tr>
 </table>
-
 ## How can I tell that StreamFX has been successfully installed?
 If you're using a version newer than 0.8, you will see a StreamFX menu in the top menu bar. You should see the encoders, filters, sources and transitions in your OBS client if it is present, unless you did something seriously wrong. If you don't see either, you should return to the [Installation Guide](https://github.com/Xaymar/obs-StreamFX/wiki/Installation) and read it.
 
-## What versioning scheme is used by StreamFX?
-The project closely follows the intended meaning of Semantic Versioning, though we have yet to commit to a 1.0.0 release. StreamFX is still lacking many planned and crucial features for a full release, and as such is still "in Development". Current releases are Production-ready, except for the ones marked as Pre-release/Testing.
+### What does 🔴, 🟠 and 🟢 mean on a Feature?
+<table width="100%">
+  <thead>
+    <th width="150px">Type</th>
+    <th width="*">Description</th>
+  </thead>
+  <tr>
+    <td>🔴Experimental</td>
+    <td>Experimental features are experiments that may or may not end up as permanent functionality of StreamFX. These should be avoided for Production or Live environments, as they may behave unexpectedly and cause unforeseen consequences. These features may also be removed at any point, or have their entire functionality changed without notice.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
+  </tr>
+  <tr>
+    <td>🟠Unstable</td>
+    <td>Features marked Unstable have passed the Experimental stage and will stay in StreamFX. These may be used in Production or Live environments with caution, as their functionality may change in the future. They may also still behave unexpectedly and cause unforeseen consequences.<br/><br/><b>All promises of warranty or functionality are void.</b></td>
+  </tr>
+  <tr>
+    <td>🟢Stable</td>
+    <td>Stable features are ready for Production or Live environments. These have been well tested and usually behave exactly as advertised, and usually do not change drastically.</td>
+  </tr>
+  <tr>
+    <td>⚠Deprecated</td>
+    <td>This feature has a better replacement available and is scheduled to be removed soon.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
+  </tr>
+  <tr>
+    <td>❌Removed</td>
+    <td>This feature was removed for various reasons.<br/><br/><b>All promises of support, warranty or functionality are void.</b></td>
+  </tr>
+</table>
 
-## What is the release process for StreamFX?
-This isn't exactly set in stone, but usually we attempt to keep the same structure. It is also extremely difficult to put into readable words, as a lot more decisions go into what does and doesn't go into a release. While some rules are set in stone, others move faster than we can update the Wiki. The short version is that we try to release new Testing releases as soon as possible after fixing bugs or introducing new features, while also backporting fixes to Long-Term-Support releases if there are any. There are two stages of Testing, Alpha and Beta, after which a release will be deemed ready for Production.
+## Platform Support
+### How can I tell which platforms a feature supports?
+The feature will have the following symbols somewhere on the page, usually in the title:
 
-## Will StreamFX adopt Long-Term-Support releases in the future?
-No.
+* ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) denotes availability on Windows.
+* ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) denotes availability on Linux.
+* ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg) denotes availability on MacOS.
 
-## Why is 32-bit no longer supported?
+### Why is 32-bit no longer supported?
 Just like 16-bit back when 32-bit took over, 32-bit has been vastly outclassed by 64-bit in functionality, speed, extensions, support, and practically every aspect you can think of for more than 10 years. It has inherent limits which simply are no longer sane to support, and just cause everything to run more than 3 times slower than any 64-bit code would. StreamFX therefore no longer officially supports 32-bit, as many of the issue reports simply boiled down to people not understanding the limits of 32-bit.
 
 The project is not alone in this decision, with many other software and hardware creators also opting to drop 32-bit in favor of 64-bit. While some have opted for a slow transition phase, others have dropped it instantly like StreamFX has done. If you are still using 32-bit-only hardware/software, you should consider upgrading or paying someone for a 32-bit libOBS plugin bridge.
