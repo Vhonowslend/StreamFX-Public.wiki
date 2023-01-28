@@ -35,7 +35,7 @@ Description
 
 </details>
 
-<details open><summary><h1>System Requirements</h1></summary>
+<details open><summary><h1>Minimum System Requirements</h1></summary>
 
 **Please read the [Installation Guide](https://github.com/Xaymar/obs-StreamFX/wiki/Installation) and System Requirements!**    
 The installation of StreamFX requires that you follow certain instructions, as well as fulfill a minimum hardware and software requirement. Please ensure that you have read and verified both before asking for help, as many issues can be fixed by reading both of them in their entirety.
