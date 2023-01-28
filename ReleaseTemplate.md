@@ -69,13 +69,13 @@ The installation of StreamFX requires that you follow certain instructions, as w
   <tr>
     <th>Memory (RAM)</th>
     <td colspan=3>
-      4 GiB (free)
+      16 GiB (total) or more
     </td>
   </tr>
   <tr>
     <th>Video (GPU)</th>
     <td colspan=3>
-      DirectX 11 / OpenGL 3 capable, Shader Model 4, 4 GiB VRAM (total)
+      DirectX 11 / OpenGL 3 capable, Shader Model 4, 4 GiB VRAM (total) or more
     </td>
   </tr>
   <tr>
@@ -86,7 +86,7 @@ The installation of StreamFX requires that you follow certain instructions, as w
   </tr>
   <tr>
     <th>OBS Studio Version</th>
-    <td colspan=3>29.0.0 (up to but not including 30.0.0)</td>
+    <td colspan=3>29.0.0</td>
   </tr>
   <tr>
     <th center>Other</th>
