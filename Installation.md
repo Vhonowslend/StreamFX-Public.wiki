@@ -1,7 +1,7 @@
 ## Please make sure to read the [FAQ](https://github.com/Xaymar/obs-StreamFX/wiki/Frequently-Asked-Questions)!
 It covers many repeatedly asked questions and can save you some time, especially when there are few people helping voluntarily. Additionally, you should make sure that the build you chose supports the OBS Studio version you are trying to install it on.
 
-<details open><summary><h2>Official Releases</h2></summary>
+<details open><summary><h1>Official Releases</h1></summary>
 
 <details><summary><h3><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg"> Windows</h3></summary>
 
@@ -61,9 +61,9 @@ It covers many repeatedly asked questions and can save you some time, especially
 
 </details>
 
-<details><summary><h2>Community Maintained Releases</h2></summary>
+<details><summary><h1>Community Maintained Releases</h1></summary>
 
-These releases are maintained by one or more members of the community, and are as such offered with no warranty, promise of functionality, or support. Only the official releases will be supported by StreamFX maintainers and volunteer support.
+**These releases are maintained by one or more members of the community, and are as such offered with no warranty, promise of functionality, or support. Only the official releases will be supported by StreamFX maintainers and volunteer support.**
 
 <details><summary><h3><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg"> Linux (Flatpak)</h3></summary>
 
