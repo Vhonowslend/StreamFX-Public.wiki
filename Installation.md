@@ -83,5 +83,8 @@ It covers many repeatedly asked questions and can save you some time, especially
 
 </details>
 
-## [Building from Source](Building)
-If all other options failed, you can always attempt to build the project from source. While this option is much more difficult for beginners, it allows you to mess with many more things. Perhaps it is your entry into a world of wondering why the code doesn't compile despite it looking correct, and parsing cryptic errors and warnings.
+<details><summary><h1>Building from Source</h1></summary>
+
+If all other options failed, you can always attempt to [build the project from source](Building). While this option is much more difficult for beginners, it allows you to mess with many more things. Perhaps it is your entry into a world of wondering why the code doesn't compile despite it looking correct, and parsing cryptic errors and warnings.
+
+</details>
