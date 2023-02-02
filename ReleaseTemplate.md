@@ -85,7 +85,7 @@ The installation of StreamFX requires that you follow certain instructions, as w
     </td>
   </tr>
   <tr>
-    <th>OBS Studio Version</th>
+    <th><a href="https://semver.org/">OBS Studio Version</a></th>
     <td colspan=3>29.0.0</td>
   </tr>
   <tr>
