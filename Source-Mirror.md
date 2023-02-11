@@ -1,4 +1,4 @@
-# Source Mirror Source 🟢 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
+# Source Mirror Source ⚠️ ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 Clone any Source or Scene and apply completely new and different filters to both audio and video again - without touching the original! 
 
 **Note:** Audio may be delayed by as much as `(1 / SampleRate) * 1024` due to how Audio capturing works.
@@ -10,7 +10,7 @@ Clone any Source or Scene and apply completely new and different filters to both
 | 🔴Added      | 0.4     |
 | 🟠Unstable   | 0.7     |
 | 🟢Stable     | 0.8     |
-| ⚠️Deprecated | N/A     |
+| ⚠️Deprecated | 0.12     |
 | ❌Removed    | N/A     |
 
 </details>
