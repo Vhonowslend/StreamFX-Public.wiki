@@ -103,43 +103,39 @@ Maximum anisotropy to allow for sampling, as a number in the range of 1..16.
 ##### `BorderColor`
 Border color when the AddressU/V/W mode is set to Border. Only applicable on DirectX, as the BorderColor is not set on OpenGL.
 
-## StreamFX Preprocessor
+# StreamFX Preprocessor
 Since v0.11.0, StreamFX contains a simple preprocessor to slightly improve compatibility. 
 
-### Defines
+## Defines
 ##### `GS_DEVICE_DIRECT3D` and `GS_DEVICE_DIRECT3D_11`
 Defined when the backend is Direct3D.
 
 ##### `GS_DEVICE_OPENGL`
 Defined when the backend is OpenGL.
 
-### Directives
-#### `#include "PATH"`
+## Directives
+### `#include "PATH"`
 Includes the file `PATH` by replacing this line with the content of the file `PATH`. `PATH` can either be an absolute path, or a path relative to the current shader file.
 
-## Known Problems
+# Known Problems
 The following problems are known to occur with OBS-SL, due to the parser being extremely simple.
 
-### Pre-Processor
-#### `#if defined() ... #endif`
+## Pre-Processor
+##### `#if defined() ... #endif`
 Not supported, so you just get the error: `#endif outside of #if/#else/#elif`.
 
-
-***
-#### `#define A (X)`  
+##### `#define A (X)`  
 This will be parsed as if you wrote `#define A(X)`, and as such results in the error: `Expecting identifier`.  As a workaround, create the following custom macro, and use it as follows:
 
     #define parens(x) ((x)) 
     #define A parens(X)
 
-
-***
-#### OBS may fail if a pre-processor directive is present on the first line of a shader source file.
+##### OBS may fail if a pre-processor directive is present on the first line of a shader source file.
 Workaround:  Start every shader file with a comment on the first line.
 
-
-***
-### Parser
-#### `float4 my_func(float4 array[4])`  
+## Parser
+##### `float4 my_func(float4 array[4])`  
 The array parser is not invoked by the function parameter parser, so the result is the error: `Expected ',' or ')'`.
 
+##### `float4 func(float4 a); float3 func(float3 b);`
+As the parser only knows the function name, it will only export one of the functions into the transpiled code. Overloading is as such not supported by OBS-SL.
