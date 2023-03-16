@@ -2,41 +2,8 @@
 [![Build](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml/badge.svg?branch=master)](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)  
 Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
 
-### New Encoders
-* [AMD AMF H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-AMF)  
-  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
-* [Apple ProRes (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Apple-ProRes)  
-  Record in one of the best supported intermediate formats for video editors in OBS Studio! *(Requires a powerful CPU)*
-* [AV1 (via AOM)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-AOM-AV1)  
-  The future of video encoding is here with the software AV1 encoder from AOMedia! Drop to crazy low bitrates while maintaining watchable footage compared to H.264, H.265 and VP9.
-* [Avid DNxHR (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-Avid-DNxHR)  
-  Record directly into a widely supported intermediate video codec for later editing!
-* [NVIDIA NVENC H264 & H265 (via FFmpeg)](https://github.com/Xaymar/obs-StreamFX/wiki/Encoder-FFmpeg-NVENC)  
-  Zero-Copy H.264 (AVC) and H.265 (HEVC) encoders with far more customization options for your specific use case.
-
-### New Sources/Filters/Transitions
-* [3D Transform (Filter)](Filter-3D-Transform)  
-  Transform any Source or Scene in 3D! *(Does not replace a true 3D scene! Use XSplit, vMix or other tools for that.)*
-* [Auto-Framing (Filter)](Filter-Auto-Framing)  
-  Automatically track and zoom to keep your face in the frame!
-* [Blur (Filter)](Filter-Blur)  
-  Add a blur to any source to hide unwanted content or create stunning new effects!
-* [Color Grading (Filter)](Filter-Color-Grade)  
-  Professional and fast real-time color grading, just like in your favourite Video Editing software!
-* [Denoising (Filter)](Filter-Denoising)  
-  Clear up noisy footage and give your Sources a higher quality look!
-* [Dynamic Mask (Filter)](Filter-Dynamic-Mask)  
-  Perform advanced masking on any source with any other source!
-* [Signed Distance Field Effects (Filter)](Filter-SDF-Effects)  
-  Add inner and outer shadow, glow and outlines to any source or scene!
-* [Shader (Source, Filter, Transition)](Source-Filter-Transition-Shader)  
-  Use your own HLSL effect files as a source, filter or transition.
-* [Source Mirror (Source)](Source-Mirror)  
-  Create a mirror of any source without any overhead, and filter both video and audio again.
-* [Upscaling (Filter)](Filter-Upscaling)  
-  Upscale any Source to any Resolution, to gain that extra bit of HD!
-* [Virtual Greenscreen (Filter)](Filter-Virtual-Greenscreen)  
-  No Greenscreen? No Problem! With this filter you can say good bye to the bulky green cloth.
+# Support the development of StreamFX!
+[<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://patreon.com/join/xaymar) Maintaining a project like StreamFX requires time and money, of which both are in short supply. If you use any feature of StreamFX, please consider supporting StreamFX via [Patreon](https://patreon.com/xaymar). Even as little as 1€ per month matters a lot, plus you get a number of benefits!
 
 ## Contributing
 There's two ways you can directly contribute to the project. One is by [submitting translations into your language on Crowdin](https://crowdin.com/project/obs-stream-effects), and the other is [by contributing code to the project](https://github.com/Xaymar/obs-StreamFX/blob/master/CONTRIBUTING.md).
