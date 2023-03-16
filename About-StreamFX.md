@@ -3,3 +3,6 @@ StreamFX - or 'Stream Effects' in earlier days - is a collection of Sources, Fil
 
 ## Why does StreamFX exist? Who was it made for?
 *Xaymar:* This project was created to fulfill the needs of my friends, my family and myself first. Almost everything you see in the plugin is either a direct or indirect result of needing something that could break out of the jail that the standard OBS Studio behavior is/was. Eventually it was released to the public for power users, which resulted in many hidden bugs being found and squashed over time. Unfortunately the decision to make it public brought with it an influx of content creators with various degrees of entitlement, arrogance and ignorance with it.
+
+## Is StreamFX free?
+Partially, it is free in the sense of "free WiFi", but not in the sense of "free Beer". We publish the Source Code so anyone with the relevant experience - or with the wish to gain the relevant experience - can build it. However maintaining the plugin requires funding, as otherwise development will be dropped entirely.
