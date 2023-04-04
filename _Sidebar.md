@@ -37,3 +37,4 @@
 
 # Contributing
 * [Building](Building)
+* [Translating](https://crowdin.com/project/obs-stream-effects)
