@@ -4,3 +4,30 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
 
 ## Support the development of StreamFX!
 [<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://patreon.com/join/xaymar) Maintaining a project like StreamFX requires time and money, of which both are in short supply. If you use any feature of StreamFX, please consider supporting StreamFX via [Patreon](https://patreon.com/xaymar). Even as little as 1€ per month matters a lot, plus you get a number of benefits!
+
+## Features
+- 3D Transform (Filter)
+- AMD AMF H.264/AVC (via FFmpeg) (Encoder)
+- AMD AMF H.265/HEVC (via FFmpeg) (Encoder)
+- Apple ProRES (via FFmpeg) (Encoder)
+- Auto-Framing (Filter)
+- AV1 (via AOM) (Encoder)
+- Avid FNxHR (via FFmpeG) (Encoder)
+- Blur (Filter)
+- Color Grading (Filter)
+- Denoising (Filter)
+- Dynamic Mask (Filter)
+- NVIDIA NVENC (via FFmpeg) (Encoder)
+- Signed Distance Field Effects (Filter)
+- Shaders (Source, Filter, Transition)
+- Source Mirror (Source)
+- Upscaling (Filter)
+- Virtual Greenscreen (Filter)
+
+Check the sidebar for more information.
+
+## Further Links
+- [Website](https://streamfx.xaymar.com/)
+- [Discord](https://s.xaymar.com/streamfx/discord)
+- [Twitch](https://s.xaymar.com/streamfx/twitch)
+- [YouTube](https://s.xaymar.com/streamfx/youtube)
