@@ -4,9 +4,10 @@ The StreamFX project natively supports two modes of building, Standalone and Bun
 ## Building: Bundled
 Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
 
-1. Follow the automated [OBS Studio build guide](https://obsproject.com/wiki/install-instructions) for your platform of choice.
-    - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` or higher to enable full C++17 support in Xcode.
-2. Integrate StreamFX into the OBS Studio build flow:
+1. [Uninstall](Uninstallation) any currently installed versions of StreamFX to prevent conflicts.
+2. Follow the [OBS Studio build guide](https://obsproject.com/wiki/install-instructions) for automated building on your platform of choice.
+    - **MacOS:** You will need to use the XCode generator to build StreamFX as the Ninja generator does not support the flags StreamFX requires.
+3. Integrate StreamFX into the OBS Studio build flow:
     1. Navigate to either of these directories:
          - **With UI:** `<obs studio source>/UI/frontend-plugins`
          - **Without UI:** `<obs studio source>/plugins`
@@ -14,9 +15,8 @@ Bundled builds are used for further development of the plugin on any platform, a
     3. Run `git submodule add 'https://github.com/Xaymar/obs-StreamFX.git' streamfx`.
     4. Run `git submodule update --init --recursive`.
     5. Append the line `add_subdirectory(streamfx)` to the `CMakeLists.txt` file in the same directory.
-3. Configure and Generate the project files for OBS Studio.
-    - [Some additional configuration may be necessary.](#Available-CMake-Options)
-4. Done. StreamFX is now part of the build.
+4. Run the same script(s) from step 2 again.
+5. Done. StreamFX is now part of the build.
 
 ## Building: Standalone
 The Standalone method is intended for isolated debugging, development and clean releases. It is not to be used by beginners and newcomers, and requires significant preparation and knowledge in the tools used. Additionally it is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
