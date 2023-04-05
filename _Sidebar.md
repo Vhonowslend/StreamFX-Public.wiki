@@ -1,9 +1,8 @@
 # [Home](Home)
 * [About StreamFX](About-StreamFX)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
-* [Installation](Installation)
-    * [Uninstallation](Uninstallation)
 
+# Features
 ### Encoders
 * ⚠️ [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
 * 🟢 [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
@@ -32,6 +31,8 @@
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
 
 # Guides & More
+* [Installing](Installation)
+    * [Uninstalling](Uninstallation)
 * [OBS Shading Language](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language)
 * [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
 
