@@ -4,7 +4,7 @@ The StreamFX project natively supports two modes of building, Standalone and Bun
 ## Building: Bundled
 Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
 
-1. Follow the [OBS Studio build guide](https://obsproject.com/wiki/install-instructions) for your platform of choice.
+1. Follow the automated [OBS Studio build guide](https://obsproject.com/wiki/install-instructions) for your platform of choice.
     - **MacOS:** Set the CMake property `CMAKE_OSX_DEPLOYMENT_TARGET` to `10.15` or higher to enable full C++17 support in Xcode.
 2. Integrate StreamFX into the OBS Studio build flow:
     1. Navigate to either of these directories:
