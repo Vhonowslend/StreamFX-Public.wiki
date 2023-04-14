@@ -1,8 +1,8 @@
-# Building
+# Building from Source
 The StreamFX project natively supports two modes of building, Standalone and Bundled with OBS Studio, each with their own strengths and weaknesses. For beginner developers, it is recommended to start with a Bundled build and eventually progress to Standalone later on. This guide also assumes that you already have the minimum CMake knowledge required to configure and generate a project. 
 
-## Building: Bundled
-Bundled builds are used for further development of the plugin on any platform, as with these it is possible to immediately test the changes without any complicated test setups.
+## Bundled Builds
+The main method to build StreamFX is to first set up an OBS Studio copy and then integrate the StreamFX repository into it.
 
 1. [Uninstall](Uninstallation) any currently installed versions of StreamFX to prevent conflicts.
 2. Follow the [OBS Studio build guide](https://obsproject.com/wiki/install-instructions) for automated building on your platform of choice.
@@ -18,8 +18,8 @@ Bundled builds are used for further development of the plugin on any platform, a
 4. Run the same script(s) from step 2 again.
 5. Done. StreamFX is now part of the build.
 
-## Building: Standalone
-The Standalone method is intended for isolated debugging, development and clean releases. It is not to be used by beginners and newcomers, and requires significant preparation and knowledge in the tools used. Additionally it is considered [a luxury addition](https://github.com/Xaymar/obs-StreamFX/issues/411) and may stop working at any moment without warning. 
+## CI-Style builds
+<details><summary>This method is designed for continuous integration and releases, and requires significant knowledge of CMake, OBS, and various other tools. Additionally it is not guaranteed to work on every machine, as it is only designed for use in continuous integration and nowhere else. It may even stop being maintained entirely with no warning whatsoever. You are entirely on your own when you choose this method.</summary>
 
 ### 1. Install Prerequisites / Dependencies
 ##### Windows
@@ -83,6 +83,8 @@ There are two ways to handle this step, with the GUI variant of CMake and with t
     - `Qt_DIR` should point at the location of a compatible Qt version matching the target libOBS version.
 6. Click the button named `Generate`, which will also run `Configure`. Both together should succeed if you did everything correctly.
 7. If available, you can now click the button named `Open Project` to immediately jump into your IDE of choice.
+
+</details>
 
 ## Available CMake Options
 The StreamFX project is extremely configurable and allows you to create tailored versions just for your own experience. Note that many options will be prefixed by `StreamFX_` if the build is detected to be of the Bundled variety in order to avoid collisions.
