@@ -10,7 +10,7 @@ Clone any Source or Scene and apply completely new and different filters to both
 | 🔴Added      | 0.4     |
 | 🟠Unstable   | 0.7     |
 | 🟢Stable     | 0.8     |
-| ⚠️Deprecated | 0.12     |
+| ⚠️Deprecated | 0.13     |
 | ❌Removed    | N/A     |
 
 </details>
