@@ -12,11 +12,11 @@ You will need to have either OBS Studio 27.2.x or later installed, or patch your
 | 🟠Unstable   | N/A     |
 | 🟢Stable     | N/A     |
 | ⚠️Deprecated | 0.12    |
-| ❌Removed    | Future    |
+| ❌Removed    | 0.12    |
 
 </details>
 
-### This feature is ⚠️Deprecated!
+### This feature has been ⚠️Removed!
 With OBS Studio 27.2 and later, it is possible to use the integrated AOM AV1 and SVT-AV1 encoders to do the same job with similar if not better performance and quality. This feature has therefore become pointless in its existence, and was deprecated as there is nothing much that could be done by fine-tuning everything anyway.
 
 ## Settings
