@@ -11,7 +11,7 @@ You will need to have either OBS Studio 27.2.x or later installed, or patch your
 | 🔴Added      | 0.11    |
 | 🟠Unstable   | N/A     |
 | 🟢Stable     | N/A     |
-| ⚠️Deprecated | 0.12    |
+| ⚠️Deprecated | 0.12a106 |
 | ❌Removed    | 0.12    |
 
 </details>
