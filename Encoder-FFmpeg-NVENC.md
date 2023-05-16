@@ -7,7 +7,7 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 |--------------|---------|
 | 🔴Added      | 0.8     |
 | 🟠Unstable   | 0.9     |
-| 🟢Stable     | 0.12.0a289     |
+| 🟢Stable     | 0.12.0a279     |
 | ⚠️Deprecated | N/A     |
 | ❌Removed    | N/A     |
 
