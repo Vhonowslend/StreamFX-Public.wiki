@@ -10,6 +10,7 @@ Originally released as a separate plugin, the FFmpeg Encoder feature allows you 
 | 🟢Stable     | 0.10    |
 | ⚠️Deprecated | N/A     |
 | ❌Removed    | N/A     |
+</details>
 
 ## Notes
 ### FFmpeg Encoders support OBS Studio's definition of "Zero"-Copy!
