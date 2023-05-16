@@ -4,9 +4,9 @@
 
 | Status       | Version |
 |--------------|---------|
-| 🔴Added      | 0.12     |
+| 🔴Added      | 0.12    |
 | 🟠Unstable   | N/A     |
-| 🟢Stable     | N/A     |
+| 🟢Stable     | 0.12    |
 | ⚠️Deprecated | N/A     |
 | ❌Removed    | N/A     |
 
