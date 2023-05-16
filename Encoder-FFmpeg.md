@@ -1,5 +1,15 @@
-# FFmpeg Encoders
-These are all settings shared between all encoders implemented via FFmpeg.
+# FFmpeg Encoders 🟢![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
+Originally released as a separate plugin, the FFmpeg Encoder feature allows you to use any FFmpeg video or audio encoder directly in the Streaming or Recording tab of OBS Studio. It implements interfaces to both software and hardware encoders and attempts to minimize the overhead FFmpeg has where possible.
+
+<details><summary>Version Information</summary>
+
+| Status       | Version |
+|--------------|---------|
+| 🔴Added      | 0.8.0a2 |
+| 🟠Unstable   | 0.9     |
+| 🟢Stable     | 0.10    |
+| ⚠️Deprecated | N/A     |
+| ❌Removed    | N/A     |
 
 ## Notes
 ### FFmpeg Encoders support OBS Studio's definition of "Zero"-Copy!
