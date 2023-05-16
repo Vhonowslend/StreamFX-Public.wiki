@@ -1,4 +1,4 @@
-# NVIDIA NVENC (via FFmpeg) 🟠![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
+# NVIDIA NVENC (via FFmpeg) 🟢![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
 With the new NVIDIA NVENC integration through FFmpeg you can achieve greater recording and stream quality, at no extra expense. Since it simply uses the FFmpeg integration and exposes it to OBS Studio, including all the necessary zero-copy logic, you can switch your stream over, set some parameters, and get started with a higher quality stream right now!
 
 <details><summary>Version Information</summary>
@@ -7,7 +7,7 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 |--------------|---------|
 | 🔴Added      | 0.8     |
 | 🟠Unstable   | 0.9     |
-| 🟢Stable     | N/A     |
+| 🟢Stable     | 0.12.0a289     |
 | ⚠️Deprecated | N/A     |
 | ❌Removed    | N/A     |
 
