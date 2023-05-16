@@ -20,7 +20,8 @@ With the new NVIDIA NVENC integration through FFmpeg you can achieve greater rec
 Changes the default values for all encoder settings except for a few FFmpeg settings like Bitrate, which can give a good baseline for your own configuration. The default value for fields varies between `-1`, `0` or an actual `Default` entry due to limitation with OBS's properties UI.
 
 #### Tune (`-tune`)
-Defines the tune which the encoder should have, if supported by the hardware. *Available with FFmpeg 4.4 and OBS Studio 27.2.x.*
+Defines the tune which the encoder should have, if supported by the hardware.  
+*Available from OBS Studio 27.2.x onwards or with FFmpeg 4.4 and newer.*
 
 ### H264
 Settings exclusive to H.264/AVC encoding.
@@ -57,10 +58,14 @@ NVIDIAs NVENC offers several different options for bitrate control, such as `CBR
     * **Constant Quality** (CQ) is a subset of VBR which attempts to achieve a certain quality level. It works similar to x264s CRF, but is not a replacement for CRF and should not be treated as CRF. It requires that the Buffer Size and Target Bitrate are set to 0, while Target Quality is set to any value equal to or above 1.0.
 
 #### Two Pass (`-2pass`)
-Enables/Disables a second pass over the frames, which improves bitrate distribution and may increase or decrease quality slightly. This is an expensive feature and should be turned off first if performance is an issue. *Available with OBS Studio 27.1 and earlier, or FFmpeg 4.3 and earlier. Requires additional CUDA GPU resources.*
+Enables/Disables a second pass over the frames, which improves bitrate distribution and may increase or decrease quality slightly. This is an expensive feature and should be turned off first if performance is an issue.  
+*Available up to OBS Studio 27.1.x or with FFmpeg 4.3 and earlier.*  
+*May require additional GPU resources and affect performance.*
 
 #### Multi-Pass (`-multipass`)
-Control if, how many and what passes the encoder will have while encoding the video. Multiple passes are expensive and should be disabled first if performance is a problem. *Available with OBS Studio 27.2 and newer, or FFmpeg 4.4 and newer. Requires additional CUDA GPU resources.*
+Control if, how many and what passes the encoder will have while encoding the video. Multiple passes are expensive and should be disabled first if performance is a problem.  
+*Available from OBS Studio 27.2.x onwards or with FFmpeg 4.4 and newer.*  
+*May require additional GPU resources and affect performance.*
 
 #### Look Ahead (`-rc-lookahead`)
 The number of frames to "look ahead", achieved by increasing the encoding delay by N frames. Setting this to 0 disables look ahead, which also disables both 'Adaptive I/B-Frames' options automatically. Increasing the number past a certain point results in diminishing returns, but the exact point is undefined and depends on Hardware used as well as content encoded. *Requires additional CUDA GPU resources.*
@@ -127,7 +132,9 @@ If enabled, sometimes P-Frames will be marked as unreferencable and will not be 
 Defines the ideal limit of Reference Frames the encoder may use, but is not a hard limit as the encoder may at will choose to use more if it needs them. Too many reference frames can significantly reduce the number of devices that can play back the encoded bitstream, as many devices in the market only implement the absolute minimum. This limit will not be reflected in tools like MediaInfo, and may even be overriden by other limits.
 
 #### Low Delay Key-Frame Scale (`-ldkfs`)
-Specifies the ratio of I-Frame bits to P-Frame bits for single frame VBV and CBR rate control mode. Has a direct impact on encoding latency and quality, in that setting it reduces quality significantly but improves latency. Mostly useful for `Low Latency` and `Ultra Low Latency` tune. *Available with OBS Studio 27.2 and newer, or FFmpeg 4.4 and newer. Requires additional CUDA GPU resources.*
+Specifies the ratio of I-Frame bits to P-Frame bits for single frame VBV and CBR rate control mode. Has a direct impact on encoding latency and quality, in that setting it reduces quality significantly but improves latency. Mostly useful for `Low Latency` and `Ultra Low Latency` tune.  
+*Available from OBS Studio 27.2.x onwards or with FFmpeg 4.4 and newer.*  
+*May require additional GPU resources and affect performance.*
 
 ## Further Information
 
