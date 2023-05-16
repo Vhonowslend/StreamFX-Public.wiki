@@ -4,11 +4,12 @@
 
 # Features
 ### Encoders
-* ⚠️ [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
-* 🟢 [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
+* 🟢 [FFmpeg Encoders](Encoder-FFmpeg)
+  * ⚠️ [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
+  * 🟢 [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
+  * 🟢 [Avid DNxHR (via FFmpeg)](Encoder-FFmpeg-Avid-DNxHR)
+  * 🟠 [Nvidia NVENC (via FFmpeg)](Encoder-FFmpeg-NVENC)
 * ❌ [AV1 (via AOM)](Encoder-AOM-AV1)
-* 🟢 [Avid DNxHR (via FFmpeg)](Encoder-FFmpeg-Avid-DNxHR)
-* 🟠 [Nvidia NVENC (via FFmpeg)](Encoder-FFmpeg-NVENC)
 
 ### Filters
 * 🟢 [3D Transform](Filter-3D-Transform)
