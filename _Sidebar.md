@@ -8,7 +8,7 @@
   * ⚠️ [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
   * 🟢 [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
   * 🟢 [Avid DNxHR (via FFmpeg)](Encoder-FFmpeg-Avid-DNxHR)
-  * 🟠 [Nvidia NVENC (via FFmpeg)](Encoder-FFmpeg-NVENC)
+  * 🟢 [Nvidia NVENC (via FFmpeg)](Encoder-FFmpeg-NVENC)
 * ❌ [AV1 (via AOM)](Encoder-AOM-AV1)
 
 ### Filters
