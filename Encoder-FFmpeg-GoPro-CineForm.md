@@ -1,4 +1,5 @@
 # GoPro CineForm (via FFmpeg) 🟢![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
+Offers the [GoPro CineForm](https://en.wikipedia.org/wiki/CineForm) codec for use in OBS Studio.
 
 <details><summary>Version Information</summary>
 
