@@ -1,5 +1,5 @@
 # [Home](Home)
-* [About StreamFX](About-StreamFX)
+* [About StreamFX & FAQ](About-StreamFX)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 
 # Features
