@@ -1,6 +1,6 @@
 # [Home](Home)
-* [About StreamFX & FAQ](About-StreamFX)
-* [Frequently Asked Questions](Frequently-Asked-Questions)
+* [About StreamFX](About-StreamFX)
+  * [Frequently Asked Questions](About-StreamFX#frequently-asked-questions)
 
 # Features
 ### Encoders
