@@ -3,7 +3,7 @@
 StreamFX - or 'Stream Effects' in earlier days - is a collection of Sources, Filters, Transitions, Encoders and other Features. From simple effects like Blur, all the way to advanced effects like Shaders, StreamFX aims to provide features that can be used to achieve higher complexity and more fancy scene layouts in OBS Studio. It does so by extending from OBS Studio, and replaces no original OBS Studio functionality.
 
 ## Is StreamFX free?
-Partially, it is free in the sense of "free WiFi", but not in the sense of "free Beer". We publish the Source Code so anyone with the relevant experience - or with the wish to gain the relevant experience - can build it. However maintaining the plugin requires funding as otherwise development will be dropped entirely, so we offer some rewards for people who fund the project(s).
+Partially, it is free in the sense of "free WiFi", but not in the sense of "free Beer". We publish the Source Code so anyone with the relevant experience - or with the wish to gain the relevant experience - can build it. However maintaining the plugin requires funding as otherwise development will be dropped entirely, so we offer some rewards for people who fund the project(s) - such as pre-built binaries for certain Tiers.
 
 ## How do I support StreamFX?
 If you wish to support the development of StreamFX with funding, you can do so in multiple ways. The recommended way is with Patreon (https://s.xaymar.com/streamfx/patreon), as it also grants benefits and reduces our necessary paperwork significantly. If you only wish to support the project with a donation, you can use Github Sponsors (https://github.com/sponsors/xaymar/) or PayPal (https://paypal.me/xaymar).
