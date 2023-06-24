@@ -31,3 +31,5 @@ The ideal number of threads to use for an encoder if the encoder support this fe
 
 #### Framerate Override
 Override at which Framerate the encoder will encode at, which may improve quality or provide other benefits. The underlying implementation does this by skipping every X framerates, where X is the integer fraction of the framerate. This settings may not be compatible with all services and outputs, so the usual Trial & Error method should be applied.
+
+**Update 2023-06-24:** [A pull request exists](https://github.com/obsproject/obs-studio/pull/9001) which makes this feature available to all encoders, though support in OBS Studio will likely take a while longer.
