@@ -14,10 +14,10 @@ This process is destructive and will void all warranty and support promises of O
 2. Locate the OBS Studio directory for which you wish to replace the FFmpeg binaries.
 3. Navigate to the `/bin/64bit` directories within.
 4. Now look at `avcodec-##.dll`:
-    - `avcodec-57.dll`
-    - `avcodec-58.dll` is FFmpeg 4.4 and 4.3.
-    - `avcodec-59.dll` is FFmpeg 4.5 and 5.x.
-    - `avcodec-60.dll` is FFmpeg 6.0
+    - `avcodec-57.dll` is FFmpeg 3.x
+    - `avcodec-58.dll` is FFmpeg 4.x
+    - `avcodec-59.dll` is FFmpeg 5.x
+    - `avcodec-60.dll` is FFmpeg 6.x
 5. Download or build a matching shared library FFmpeg version.
     - [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) is our preferred pre-built FFmpeg provider.
     - [BtbN](https://github.com/BtbN/FFmpeg-Builds/releases) is another alternative, but often breaks OBS Studio.
