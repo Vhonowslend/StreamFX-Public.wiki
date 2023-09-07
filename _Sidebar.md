@@ -35,9 +35,8 @@
 # Guides & More
 * [Installing](Installation)
     * [Uninstalling](Uninstallation)
+* [Contributing](https://github.com/Xaymar/obs-StreamFX/blob/root/CONTRIBUTING.md)
+    * [Building](https://github.com/Xaymar/obs-StreamFX/blob/root/BUILDING.md)
+    * [Translating](https://crowdin.com/project/obs-stream-effects)
 * [OBS Shading Language](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language)
 * [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
-
-# Contributing
-* [Building](Building)
-* [Translating](https://crowdin.com/project/obs-stream-effects)
