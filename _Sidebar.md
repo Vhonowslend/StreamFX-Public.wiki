@@ -28,8 +28,8 @@
 
 ### Sources
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
-* ⚠️ [Source Mirror](Source-Mirror)
 * 🔴 [Sink](Source-Filter-Spout-Sink)
+* ⚠️ [Source Mirror](Source-Mirror)
 
 ### Transitions
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
