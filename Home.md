@@ -2,9 +2,6 @@
 [![Build](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml/badge.svg?branch=master)](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)  
 Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
 
-## Support the development of StreamFX!
-[<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://patreon.com/join/xaymar) Maintaining a project like StreamFX requires time and money, of which both are in short supply. If you use any feature of StreamFX, please consider supporting StreamFX via [Patreon](https://patreon.com/xaymar). Even as little as 1€ per month matters a lot, plus you get a number of benefits!
-
 ## Features
 - 3D Transform (Filter)
 - AMD AMF H.264/AVC (via FFmpeg) (Encoder)
@@ -25,6 +22,9 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
 - Virtual Greenscreen (Filter)
 
 Check the sidebar for more information.
+
+## Support the development of StreamFX!
+[<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://patreon.com/join/xaymar) Maintaining a project like StreamFX requires time and money, of which both are in short supply. If you use any feature of StreamFX, please consider supporting StreamFX via [Patreon](https://patreon.com/xaymar).
 
 ## Further Links
 - [Website](https://streamfx.xaymar.com/)
