@@ -1,4 +1,4 @@
-<details open><summary><h1>Official Releases</h1></summary>
+<h1>Official Releases</h1>
 
 <details><summary><h2><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg"> Windows</h2></summary>
 
@@ -53,8 +53,6 @@
 7. Click `Install` to install StreamFX.
 8. Click `Close` to finish installing.
 9. Done.
-
-</details>
 
 </details>
 
