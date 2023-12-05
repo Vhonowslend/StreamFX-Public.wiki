@@ -56,7 +56,7 @@
 
 </details>
 
-<details><summary><h1>Community Maintained Releases</h1></summary>
+<h1>Community Maintained Releases</h1>
 
 **These releases are maintained by one or more members of the community, and are as such offered with no warranty, promise of functionality, or support. Only the official releases will be supported by StreamFX maintainers and volunteer support.**
 
@@ -76,10 +76,8 @@
 
 </details>
 
-</details>
 
-<details><summary><h1>Building from Source</h1></summary>
+
+<h1>Building from Source</h1>
 
 If all other options failed, you can always attempt to [build the project from source](Building). While this option is much more difficult for beginners, it allows you to mess with many more things. Perhaps it is your entry into a world of wondering why the code doesn't compile despite it looking correct, and parsing cryptic errors and warnings.
-
-</details>
