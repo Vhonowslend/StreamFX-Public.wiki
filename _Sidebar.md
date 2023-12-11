@@ -20,7 +20,7 @@
 * 🔴 [Denoising](Filter-Denoising)
 * ❌ [Displacement Mapping](Filter-Displacement-Mapping)
 * 🟢 [Dynamic Mask](Filter-Dynamic-Mask)
-* 🔴 [SDF Effects](Filter-SDF-Effects)
+* ⚠️ [SDF Effects](Filter-SDF-Effects)
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
 * 🔴 [Spout](Source-Filter-Spout-Sink)
 * 🔴 [Upscaling](Filter-Upscaling)
