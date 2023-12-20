@@ -1,5 +1,3 @@
-# Official Releases
-
 ## <img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg"> Windows
 
 ### System (All Users) and Current User
