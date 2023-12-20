@@ -1,5 +1,7 @@
 <h1>Installation Guide</h1>
 
+[Please note that StreamFX is not free software.](https://github.com/Xaymar/obs-StreamFX/wiki/About-StreamFX#is-streamfx-free)
+
 <h2><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg"> Windows</h2>
 
 #### Conflicting Software
