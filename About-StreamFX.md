@@ -6,7 +6,7 @@ StreamFX - or 'Stream Effects' in earlier days - is a collection of Sources, Fil
 It is free in the sense of "Free WiFi", but not in the sense of "Free Beer". Due to the rising cost of living, and donations no longer being able to cover these expenses, we've decided to make past and future Alpha, Beta and Candidate versions are now only distributed to [Patreon supporters on Silver tier (or higher)](www.patreon.com/xaymar/join). We have yet to put a final decision on what will happen with Stable releases, but it is likely that they will remain freely available where possible. 
 
 ## How do I support StreamFX?
-If you wish to support the development or simply wish to access pre-releases of StreamFX, you can [join the Silver tier (or higher) via Patreon](https://patreon.com/xaymar/join). We also accept donations via Github Sponsors (https://github.com/sponsors/xaymar/) or PayPal (https://paypal.me/xaymar), however these come with no rewards and are treated as donations.
+If you wish to support the development or simply wish to access pre-releases of StreamFX, you can [join the Silver tier (or higher) via Patreon](https://patreon.com/xaymar/join). We also accept donations via [Github Sponsors](https://github.com/sponsors/xaymar/) or [PayPal](https://paypal.me/xaymar), however these come with no rewards and are treated as donations.
 
 ## Where can I find Tutorials and similar for StreamFX?
 We maintain a YouTube channel containing official Tutorials as well as fan-made Tutorials here: https://s.xaymar.com/streamfx/youtube. We also offer full documentation on our Github repository for all included features: https://github.com/Xaymar/obs-StreamFX/wiki
