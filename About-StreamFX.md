@@ -3,10 +3,10 @@
 StreamFX - or 'Stream Effects' in earlier days - is a collection of Sources, Filters, Transitions, Encoders and other Features. From simple effects like Blur, all the way to advanced effects like Shaders, StreamFX aims to provide features that can be used to achieve higher complexity and more fancy scene layouts in OBS Studio. It does so by extending from OBS Studio, and replaces no original OBS Studio functionality.
 
 ## Is StreamFX free?
-Partially, it is free in the sense of "free WiFi", but not in the sense of "free Beer". We publish the Source Code so anyone with the relevant experience - or with the wish to gain the relevant experience - can build it. However maintaining the plugin requires funding as otherwise development will be dropped entirely, so we offer some rewards for people who fund the project(s) - such as pre-built binaries for certain Tiers.
+It is free in the sense of "Free WiFi", but not in the sense of "Free Beer". Due to the rising cost of living, and donations no longer being able to cover these expenses, we've decided to make past and future Alpha, Beta and Candidate versions are now only distributed to [Patreon supporters on Silver tier (or higher)](www.patreon.com/xaymar/join). We have yet to put a final decision on what will happen with Stable releases, but it is likely that they will remain freely available where possible. 
 
 ## How do I support StreamFX?
-If you wish to support the development of StreamFX with funding, you can do so in multiple ways. The recommended way is with Patreon (https://s.xaymar.com/streamfx/patreon), as it also grants benefits and reduces our necessary paperwork significantly. If you only wish to support the project with a donation, you can use Github Sponsors (https://github.com/sponsors/xaymar/) or PayPal (https://paypal.me/xaymar).
+If you wish to support the development or simply wish to access pre-releases of StreamFX, you can [join the Silver tier (or higher) via Patreon](https://patreon.com/xaymar/join). We also accept donations via Github Sponsors (https://github.com/sponsors/xaymar/) or PayPal (https://paypal.me/xaymar), however these come with no rewards and are treated as donations.
 
 ## Where can I find Tutorials and similar for StreamFX?
 We maintain a YouTube channel containing official Tutorials as well as fan-made Tutorials here: https://s.xaymar.com/streamfx/youtube. We also offer full documentation on our Github repository for all included features: https://github.com/Xaymar/obs-StreamFX/wiki
