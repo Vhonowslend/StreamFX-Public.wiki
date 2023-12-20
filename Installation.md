@@ -8,7 +8,7 @@
 * Multiple different installations of StreamFX may conflict with each other. You should avoid using a System-wide install if a user has a User-only install, and avoid both System-wide and User-only install in case of a Portable installation.
 
 0. Close all instances of OBS Studio.
-1. Download the `.exe` Installer of either the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) for Windows.
+1. Download the `.exe` Installer of either the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://www.patreon.com/collection/119635) for Windows.
 2. Run the Installer once it is downloaded. Depending on your System settings, you may be greeted by multiple warning meant to get your attention:
     * Microsoft SmartScreen may warn you that the file is unsigned and as such can't be verified. This warning can be bypassed by clicking `More info` and then `Run anyway`.
     * Windows Defender may warn you about a Security Warning, with a similar reason as above. This can be bypassed by clicking `Run`.
@@ -31,7 +31,7 @@
 <details><summary><h2><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg"> Linux (Ubuntu, Debian, ...)</h2></summary>
 
 0. Close all instances of OBS Studio.
-1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for Linux.
+1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://www.patreon.com/collection/119635) release of your choice for Linux.
 2. Extract the archive to `~/.config/obs-studio/`.
 3. Done, you can now launch OBS Studio and StreamFX should load.
 
@@ -42,7 +42,7 @@
 ⚠ Due to a bug in the MacOS Package Installer, extra caution needs to be paid to these steps. Failure to adhere to them will cause the plugin to not install correctly.
 
 0. Close all instances of OBS Studio.
-1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://github.com/Xaymar/obs-StreamFX/releases) release of your choice for MacOS.
+1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://www.patreon.com/collection/119635) release of your choice for MacOS.
 2. Option Click (or Right Click) on the .pkg file.
 3. Select `Open`, which will bypass an annoying safety warning.
    * A window will pop up asking if you trust this file. To continue you have to select `Open`.
