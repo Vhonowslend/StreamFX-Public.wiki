@@ -21,7 +21,9 @@ All FFmpeg Encoder options have a default value that just accepts whatever FFmpe
 
 ### FFmpeg Options
 #### Custom Settings
-Specify settings in the format `-key=value -key=value` here to either enhance or override settings provided with the UI. Values can include spaces if the value is surrounded by double quotes (`-key="value value"`). This can allow supporting unusual FFmpeg versions, but generally is recommended against. Available settings here are those provided by the AVCodecContext and the chosen encoder in question.
+Override some (or all) FFmpeg settings available in the AVCodecContext and currently chosen encoder specific in any supported format. This can be used to set options that are not present in the UI, or are only available in specific versions of FFmpeg. Supports a limited set of escape sequences, and can handle quoted strings.
+- The assigned style `-key=value -key=value`. 
+- The classic `-key value -key value` style. (v1.0.0b439 and beyond)
 
 #### GPU (`-gpu`)
 If the encoder is Hardware Accelerated and supports multi-GPU encoding, allows choosing which GPU the encoder will run on. The default of `-1` will pick the GPU that OBS Studio is running on and shares the DirectX or OpenGL context with the encoder, thus allowing for zero-copy encoding. Anything else will pick GPUs in an undeterminable order, usually set by either the Operating System or the Drivers.
