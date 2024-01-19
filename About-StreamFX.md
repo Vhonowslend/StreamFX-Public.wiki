@@ -2,6 +2,12 @@
 ## What is StreamFX?
 StreamFX - or 'Stream Effects' in earlier days - is a collection of Sources, Filters, Transitions, Encoders and other Features. From simple effects like Blur, all the way to advanced effects like Shaders, StreamFX aims to provide features that can be used to achieve higher complexity and more fancy scene layouts in OBS Studio. It does so by extending from OBS Studio, and replaces no original OBS Studio functionality.
 
+## Where can I find Tutorials and similar for StreamFX?
+We maintain a YouTube channel containing official Tutorials as well as fan-made Tutorials here: https://s.xaymar.com/streamfx/youtube. We also offer full documentation on our Github repository for all included features: https://github.com/Xaymar/obs-StreamFX/wiki
+
+## What features are planned for the future? What will be fixed when?
+You can find future planned features as well as fixes in the [Github Issue tracker](https://github.com/Xaymar/obs-StreamFX/issues). If you wish to know for what version something is targeted, you can filter by Milestone, which gives a decent overview of what is planned for which release.
+
 ## Is StreamFX free?
 It is free in the sense of "Free WiFi", but not in the sense of "Free Beer". Due to the rising cost of living, and donations no longer being able to cover these expenses, we've decided to make past and future Alpha, Beta and Candidate versions are now only distributed to [Patreon supporters on Silver tier (or higher)](https://www.patreon.com/xaymar/join). We have yet to put a final decision on what will happen with Stable releases, but it is likely that they will remain freely available where possible. 
 
@@ -9,12 +15,6 @@ It is free in the sense of "Free WiFi", but not in the sense of "Free Beer". Due
 If you wish to support the development or simply wish to access pre-releases of StreamFX, you can [join the Silver tier (or higher) via Patreon](https://patreon.com/xaymar/join). We attempt to publish a new version at least once per quarter year, but due to the nature of development there can be more or less. If you only wish to access the binaries, you do not need a continuous subscription - the binaries you downloaded and installed will not stop working if you cancel early.
 
 We also accept donations via [Github Sponsors](https://github.com/sponsors/xaymar/) or [PayPal](https://paypal.me/xaymar), however these come with no rewards and are treated as donations.
-
-## Where can I find Tutorials and similar for StreamFX?
-We maintain a YouTube channel containing official Tutorials as well as fan-made Tutorials here: https://s.xaymar.com/streamfx/youtube. We also offer full documentation on our Github repository for all included features: https://github.com/Xaymar/obs-StreamFX/wiki
-
-## What features are planned for the future? What will be fixed when?
-You can find future planned features as well as fixes in the [Github Issue tracker](https://github.com/Xaymar/obs-StreamFX/issues). If you wish to know for what version something is targeted, you can filter by Milestone, which gives a decent overview of what is planned for which release.
 
 # Frequently Asked Questions
 ## Why does StreamFX exist? Who was it made for?
