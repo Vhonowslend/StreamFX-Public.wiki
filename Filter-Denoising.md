@@ -28,3 +28,6 @@ Select which provided denoising functionality should be used to clean up the foo
 ### NVIDIA® Denoising, powered by NVIDIA® Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
 Requires a Tensor capable GPU, such as Turing or Ampere. Only available when the correct [NVIDIA Video Effects SDK Redistributable](https://www.nvidia.com/en-gb/geforce/broadcasting/broadcast-sdk/resources/) is installed.
 
+- Turing (RTX 20xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.2_turing.exe
+- Ampere (RTX 30xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.2_ampere.exe
+- Ada (RTX 40xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.2_ada.exe
