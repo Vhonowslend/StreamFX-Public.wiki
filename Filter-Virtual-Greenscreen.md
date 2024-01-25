@@ -29,6 +29,6 @@ Select which provided upscaler functionality should be used to scale up the foot
 ## NVIDIA® Greenscreen, powered by NVIDIA® Broadcast ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) 
 Virtual Greenscreen created with state-of-the-art machine learning networks. Introduces roughly 2 frames of processing latency, so adjust your sync offset according to that. Requires a Tensor-capable GPU (Turing 2060 or higher, Ampere 3060 or higher), as well as the latest [NVIDIA Video Effects SDK Redistributable](https://www.nvidia.com/broadcast-sdk-resources/).
 
-- Turing (RTX 20xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.2_turing.exe
-- Ampere (RTX 30xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.2_ampere.exe
-- Ada (RTX 40xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.2_ada.exe
+- Turing (RTX 20xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/VFX/nvidia_video_effects_sdk_installer_v0.7.2_turing.exe
+- Ampere (RTX 30xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/VFX/nvidia_video_effects_sdk_installer_v0.7.2_ampere.exe
+- Ada (RTX 40xx) Redistributables: https://international.download.nvidia.com/Windows/broadcast/sdk/VFX/nvidia_video_effects_sdk_installer_v0.7.2_ada.exe
