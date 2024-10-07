@@ -1,9 +1,11 @@
-[<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px" clear="both"/>](https://patreon.com/join/xaymar)
+
 
 # [Home](Home)
 * [About StreamFX](About-StreamFX)
   * [Frequently Asked Questions](About-StreamFX#frequently-asked-questions)
 * [Official Discord](https://s.xaymar.com/streamfx-dc)
+
+> [<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px" clear="both"/>](https://patreon.com/join/xaymar)
 
 # Guides & More
 * [Installing](Installation)
