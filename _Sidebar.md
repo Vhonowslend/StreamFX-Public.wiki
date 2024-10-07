@@ -3,7 +3,10 @@
 # [Home](Home)
 * [About StreamFX](About-StreamFX)
   * [Frequently Asked Questions](About-StreamFX#frequently-asked-questions)
-* [Official Discord](https://s.xaymar.com/streamfx-dc)
+* [Website](https://streamfx.vhonowslend.com/)
+* [Discord](https://s.xaymar.com/streamfx/discord)
+* [Twitch](https://s.xaymar.com/streamfx/twitch)
+* [YouTube](https://s.xaymar.com/streamfx/youtube)
 
 # Guides & More
 * [Installing](Installation)
