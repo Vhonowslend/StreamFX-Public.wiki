@@ -2,25 +2,26 @@
 ## What is StreamFX?
 StreamFX - or 'Stream Effects' in earlier days - is a collection of Sources, Filters, Transitions, Encoders and other Features. From simple effects like Blur, all the way to advanced effects like Shaders, StreamFX aims to provide features that can be used to achieve higher complexity and more fancy scene layouts in OBS Studio. It does so by extending from OBS Studio, and replaces no original OBS Studio functionality.
 
-## Where can I find Tutorials and similar for StreamFX?
-We maintain a YouTube channel containing official Tutorials as well as fan-made Tutorials here: https://s.xaymar.com/streamfx/youtube. We also offer full documentation on our Github repository for all included features: https://github.com/Xaymar/obs-StreamFX/wiki
-
-## What features are planned for the future? What will be fixed when?
-You can find future planned features as well as fixes in the [Github Issue tracker](https://github.com/Xaymar/obs-StreamFX/issues). If you wish to know for what version something is targeted, you can filter by Milestone, which gives a decent overview of what is planned for which release.
-
-## Is StreamFX free?
-It is free in the sense of "Free WiFi", but not in the sense of "Free Beer". Due to the rising cost of living, and donations no longer being able to cover these expenses, we've decided to only distribute (past and future) Alpha, Beta and Candidate releases to [Patreon supporters on Silver tier (or higher)](https://www.patreon.com/xaymar/join). We have yet to put a final decision on what will happen with Stable releases, but it is likely that they will remain freely available where possible.
-
-## How do I support StreamFX?
-If you wish to support the development or simply wish to access pre-releases of StreamFX, you can [join the Silver tier (or higher) via Patreon](https://patreon.com/xaymar/join). We attempt to publish a new version at least once per quarter year, but due to the nature of development there can be more or less. If you only wish to access the binaries, you do not need a continuous subscription - the binaries you downloaded and installed will not stop working if you cancel early.
-
-We also accept donations via [Github Sponsors](https://github.com/sponsors/xaymar/) or [PayPal](https://paypal.me/xaymar), however these come with no rewards and are treated as donations.
+## Why does StreamFX exist? Who was it made for?
+This project was initially developed to meet the needs of my friends, family, and myself. Nearly every feature in the plugin arose from the desire to break free from the limitations of standard OBS Studio behavior. Over time, it was made available to the public, particularly for advanced users, which helped uncover and fix many hidden bugs.
 
 # Frequently Asked Questions
-## Why does StreamFX exist? Who was it made for?
-*Xaymar:* This project was created to fulfill the needs of my friends, my family and myself first. Almost everything you see in the plugin is either a direct or indirect result of needing something that could break out of the jail that the standard OBS Studio behavior is/was. Eventually it was released to the public for power users, which resulted in many hidden bugs being found and squashed over time. 
+## Is StreamFX free?
+In short: No.
 
-Unfortunately the decision to make it public brought with it an influx of content creators with various degrees of entitlement, arrogance and ignorance with it. I have both been regretful and proud of this decision, and given the chance I would do it again - though with several adjustments.
+To explain further, due to an unexpected surge in users and limited funding, we have transitioned the plugin from a free to a paid model. We explored all possible ways to maintain a free version through increased funding, but unfortunately, none were successful. Our attempts to boost donations were met with hostility, piracy, theft, threats, and even physical assault. As a result, we are no longer interested in pursuing the original free model.
+
+## How can i download StreamFX?
+We provide both source code and binary releases to [our Patreon supporters at the Silver tier or higher](https://patreon.com/xaymar/join). While we aim to release a new version at least once every quarter, the timing may vary depending on development progress. If you're only interested in accessing the binaries, a continuous subscription is not required—once downloaded and installed, the binaries will continue to function even if you cancel your subscription early.
+
+## What subscription model does StreamFX operate under?
+Our subscription model operates like a perpetual SLA licensing system. You can subscribe for a month to receive updates and support during that period, and cancel at any time. When you want to update again, simply resubscribe. There are no restrictions requiring an active subscription to continue using the software—once you've downloaded it, it’s yours to keep.
+
+## What features are planned for the future? What will be fixed when?
+Unfortunately crystal balls and fortunetelling do not work as imagined, so we quite literally don't know - it'll be done when it's done. We've attempted to publish a roadmap [here on GitHub](https://github.com/users/Xaymar/projects/1/views/1), however this is currently unreadable due to Github limitations. Just check #commits for changes.
+
+## **What features are planned for the future? What will be fixed when?**
+Unfortunately crystal balls and fortunetelling do not work as imagined, so we quite literally don't know - it'll be done when it's done. We've attempted to publish a roadmap [here on GitHub](https://github.com/users/Xaymar/projects/1/views/1), however this is currently unreadable due to Github limitations. Just check the discord channel #commits for changes.
 
 ## What libOBS software is supported by StreamFX?
 ##### What OBS software is supported by StreamFX?
@@ -117,4 +118,4 @@ The feature will have the following symbols somewhere on the page, usually in th
 </table>
 
 ## How can I tell that StreamFX has been successfully installed?
-If you're using a version newer than 0.8, you will see a StreamFX menu in the top menu bar. You should see the encoders, filters, sources and transitions in your OBS client if it is present, unless you did something seriously wrong. If you don't see either, you should return to the [Installation Guide](https://github.com/Xaymar/obs-StreamFX/wiki/Installation) and read it.
+You can either check the log file, or check if any of the features it adds are present.
