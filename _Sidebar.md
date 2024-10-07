@@ -1,11 +1,21 @@
 # [Home](Home)
 * [About StreamFX](About-StreamFX)
   * [Frequently Asked Questions](About-StreamFX#frequently-asked-questions)
+* [Official Discord](https://s.xaymar.com/streamfx-dc)
+
+# Guides & More
+* [Installing](Installation)
+    * [Uninstalling](Uninstallation)
+* [Contributing](https://github.com/Xaymar/obs-StreamFX/blob/root/CONTRIBUTING.md)
+    * [Building](https://github.com/Xaymar/obs-StreamFX/blob/root/BUILDING.md)
+    * [Translating](https://crowdin.com/project/obs-stream-effects)
+* [OBS Shading Language](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language)
+* [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
 
 # Features
 ### Encoders
 * 🟢 [FFmpeg Encoders](Encoder-FFmpeg)
-  * ⚠️ [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
+  * 🟢 [AMD AMF (via FFmpeg)](Encoder-FFmpeg-AMF)
   * 🟢 [Apple ProRes (via FFmpeg)](Encoder-FFmpeg-Apple-ProRes)
   * 🟢 [Avid DNxHR (via FFmpeg)](Encoder-FFmpeg-Avid-DNxHR)
   * 🟢 [GoPro CineForm (via FFmpeg)](Encoder-FFmpeg-GoPro-CineForm)
@@ -33,12 +43,3 @@
 
 ### Transitions
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
-
-# Guides & More
-* [Installing](Installation)
-    * [Uninstalling](Uninstallation)
-* [Contributing](https://github.com/Xaymar/obs-StreamFX/blob/root/CONTRIBUTING.md)
-    * [Building](https://github.com/Xaymar/obs-StreamFX/blob/root/BUILDING.md)
-    * [Translating](https://crowdin.com/project/obs-stream-effects)
-* [OBS Shading Language](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language)
-* [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
