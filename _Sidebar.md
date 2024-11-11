@@ -10,11 +10,11 @@
 # Guides & More
 * [Installing](Installation)
     * [Uninstalling](Uninstallation)
-* [Contributing](https://github.com/Xaymar/obs-StreamFX/blob/root/CONTRIBUTING.md)
-    * [Building](https://github.com/Xaymar/obs-StreamFX/blob/root/BUILDING.md)
+* [Contributing](https://github.com/Vhonowslend/StreamFX-Public/blob/root/CONTRIBUTING.md)
+    * [Building](https://github.com/Vhonowslend/StreamFX-Public/blob/root/BUILDING.md)
     * [Translating](https://crowdin.com/project/obs-stream-effects)
-* [OBS Shading Language](https://github.com/Xaymar/obs-StreamFX/wiki/OBS-Shading-Language)
-* [Upgrading FFmpeg in OBS Studio](https://github.com/Xaymar/obs-StreamFX/wiki/Guide-OBS-Studio-FFmpeg-Upgrade)
+* [OBS Shading Language](OBS-Shading-Language)
+* [Upgrading FFmpeg in OBS Studio](Guide-OBS-Studio-FFmpeg-Upgrade)
 
 # Features
 ### Encoders
