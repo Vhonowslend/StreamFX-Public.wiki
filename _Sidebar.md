@@ -1,12 +1,11 @@
-[<img alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="auto"/>](https://patreon.com/join/xaymar)
+[<img alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="auto"/>](https://www.patreon.com/Vhonowslend/join)
 
 # [Home](Home)
 * [About StreamFX](About-StreamFX)
   * [Frequently Asked Questions](About-StreamFX#frequently-asked-questions)
 * [Website](https://streamfx.vhonowslend.com/)
-* [Discord](https://s.xaymar.com/streamfx/discord)
-* [Twitch](https://s.xaymar.com/streamfx/twitch)
-* [YouTube](https://s.xaymar.com/streamfx/youtube)
+* [Discord](https://discord.gg/v7tpF9Ady7)
+* [YouTube](https://www.youtube.com/@streamfx.plugin)
 
 # Guides & More
 * [Installing](Installation)
