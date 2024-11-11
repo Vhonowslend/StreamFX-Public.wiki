@@ -1,9 +1,8 @@
-# ![StreamFX](https://raw.githubusercontent.com/Xaymar/obs-StreamFX/master/media/logo.png)  
-[![Build](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml/badge.svg?branch=master)](https://github.com/Xaymar/obs-StreamFX/actions/workflows/main.yml) [![Crowdin](https://badges.crowdin.net/obs-stream-effects/localized.svg)](https://crowdin.com/project/obs-stream-effects)  
+# ![StreamFX](https://raw.githubusercontent.com/Vhonowslend/StreamFX-Public/root/media/logo.png)  
 Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
 
 > ## StreamFX is a non-free Plug-in to OBS Studio​
-> [<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://patreon.com/join/xaymar) Due to an unexpected increase in users and limited funding, we have made the decision to transition StreamFX to a paid-only plugin. Pre-built binaries and source code are now available exclusively to our [Patreon supporters at the Silver tier or higher](https://www.patreon.com/xaymar/join). The funds raised through this approach will go directly towards the continued development of StreamFX. Thank you for your understanding and support.​
+> [<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://www.patreon.com/Vhonowslend/join) Due to an unexpected increase in users and limited funding, we have made the decision to transition StreamFX to a paid-only plugin. Pre-built binaries and source code are now available exclusively to our [Patreon supporters at the Silver tier or higher](https://www.patreon.com/Vhonowslend/join). The funds raised through this approach will go directly towards the continued development of StreamFX. Thank you for your understanding and support.​
 
 ## Features
 - 3D Transform (Filter)
