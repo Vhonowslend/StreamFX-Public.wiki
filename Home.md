@@ -1,6 +1,8 @@
 # ![StreamFX](https://raw.githubusercontent.com/Vhonowslend/StreamFX-Public/root/media/logo.png)  
 StreamFX is a powerful plugin for the popular OBS Studio streaming platform, packed with cutting-edge effects and game-changing features that will elevate your stream to new heights. With a range of high-performance tools and flexible options, you'll unlock endless creative possibilities to transform your scenes. Dive into dynamic 3D layouts, enhance your visuals with glowing effects and shadows, blur content for dramatic flair, or even write your own custom shaders. Whether you're refining your stream or experimenting with fresh looks, StreamFX opens up a world of potential for every creative streamer.
 
+<p style="text-align: center; font-weight: bold; font-size: 1.5em;">→→→ <a href="https://github.com/Vhonowslend/StreamFX-Public/wiki/About-StreamFX">Further Information</a> ←←←</p>
+
 ## Features
 - 3D Transform (Filter)
 - AMD AMF H.264/AVC (via FFmpeg) (Encoder)
