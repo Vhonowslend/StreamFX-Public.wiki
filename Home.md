@@ -1,8 +1,5 @@
 # ![StreamFX](https://raw.githubusercontent.com/Vhonowslend/StreamFX-Public/root/media/logo.png)  
-Bring your setup to the modern day with StreamFX! With several super fast filters, new ways to build your scenes, and new encoders you can now take your stream even further. Create cool new scenes with 3D effects, make something glow or have a shadow, or blur out content - the choice is yours!
-
-> ## StreamFX is a non-free Plug-in to OBS Studio​
-> [<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://www.patreon.com/Vhonowslend/join) Due to an unexpected increase in users and limited funding, we have made the decision to transition StreamFX to a paid-only plugin. Pre-built binaries and source code are now available exclusively to our [Patreon supporters at the Silver tier or higher](https://www.patreon.com/Vhonowslend/join). The funds raised through this approach will go directly towards the continued development of StreamFX. Thank you for your understanding and support.​
+StreamFX is a powerful plugin for the popular OBS Studio streaming platform, packed with cutting-edge effects and game-changing features that will elevate your stream to new heights. With a range of high-performance tools and flexible options, you'll unlock endless creative possibilities to transform your scenes. Dive into dynamic 3D layouts, enhance your visuals with glowing effects and shadows, blur content for dramatic flair, or even write your own custom shaders. Whether you're refining your stream or experimenting with fresh looks, StreamFX opens up a world of potential for every creative streamer.
 
 ## Features
 - 3D Transform (Filter)
@@ -25,3 +22,6 @@ Bring your setup to the modern day with StreamFX! With several super fast filter
 - Virtual Greenscreen (Filter)
 
 Check the sidebar for more information.
+
+> ## StreamFX is a non-free Plug-in to OBS Studio​
+> [<img align="right" alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="70px"/>](https://www.patreon.com/Vhonowslend/join) Due to an unexpected increase in users and limited funding, we have made the decision to transition StreamFX to a paid-only plugin. Pre-built binaries and source code are now available exclusively to our [Patreon supporters at the Silver tier or higher](https://www.patreon.com/Vhonowslend/join). The funds raised through this approach will go directly towards the continued development of StreamFX. Thank you for your understanding and support.​
