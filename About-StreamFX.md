@@ -7,13 +7,13 @@ This project was initially developed to meet the needs of my friends, family, an
 
 # Frequently Asked Questions
 ## Is StreamFX free?
-No. We offer both source code and binary releases exclusively to [our Patreon supporters at the Silver tier or higher](https://patreon.com/xaymar/join). 
+No. We offer both source code and binary releases exclusively to [our Patreon supporters at the Silver tier or higher](https://patreon.com/vhonowslend/join). 
 
 ## Do I need an active subscription to use StreamFX?
 No, you can cancel at any time, and any binaries or source code you’ve downloaded prior to cancellation are yours to keep forever. There are no restrictions requiring an active subscription to use the software—once you’ve downloaded it, it’s yours to keep.
 
 ## How can I download StreamFX?
-If you have an [active Patreon subscription at the Silver tier or higher](https://patreon.com/xaymar/join), simply [link your Patreon and Discord accounts](https://support.patreon.com/hc/en-us/articles/212052266-Getting-Discord-access). This will grant you access to our Discord, where the latest releases are available for download. This system is temporary while we work on developing our new website.
+If you have an [active Patreon subscription at the Silver tier or higher](https://patreon.com/vhonowslend/join), simply [link your Patreon and Discord accounts](https://support.patreon.com/hc/en-us/articles/212052266-Getting-Discord-access). This will grant you access to our Discord, where the latest releases are available for download. This system is temporary while we work on developing our new website.
 
 ## Why is StreamFX no longer free?
 ##### Will StreamFX be free again eventually?
@@ -23,7 +23,7 @@ Due to an unexpected surge in users and limited funding, we have transitioned th
 Our subscription model operates like a perpetual SLA licensing system. You can subscribe for a month to receive updates and support during that period, and cancel at any time. When you want to update again, simply resubscribe. There are no restrictions requiring an active subscription to continue using the software—once you've downloaded it, it’s yours to keep.
 
 ## What features are planned for the future? What will be fixed when?
-Unfortunately crystal balls and fortunetelling do not work as imagined, so we quite literally don't know - it'll be done when it's done. We've attempted to publish a roadmap [here on GitHub](https://github.com/users/Xaymar/projects/1/views/1), however this is currently unreadable due to Github limitations. Just check the discord channel #commits for changes.
+Unfortunately crystal balls and fortunetelling do not work as imagined, so we quite literally don't know - it'll be done when it's done. We've attempted to publish a roadmap [here on GitHub](https://github.com/users/Vhonowslend/projects/1/views/1), however this is currently unreadable due to Github limitations. Just check the discord channel #commits for changes.
 
 ## What libOBS software is supported by StreamFX?
 ##### What OBS software is supported by StreamFX?
