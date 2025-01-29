@@ -7,13 +7,13 @@ This project was initially developed to meet the needs of my friends, family, an
 
 # Frequently Asked Questions
 ## Is StreamFX free?
-No. We offer both source code and binary releases exclusively to [our Patreon supporters at the Silver tier or higher](https://patreon.com/vhonowslend/join). 
+No. We offer both source code and binary releases exclusively to [our Patreon supporters](https://patreon.com/vhonowslend/join). We offer multiple tiers based on which feature set you need, keeping the basic feature set affordable.
 
 ## Do I need an active subscription to use StreamFX?
 No, you can cancel at any time, and any binaries or source code you’ve downloaded prior to cancellation are yours to keep forever. There are no restrictions requiring an active subscription to use the software—once you’ve downloaded it, it’s yours to keep.
 
 ## How can I download StreamFX?
-If you have an [active Patreon subscription at the Silver tier or higher](https://patreon.com/vhonowslend/join), simply [link your Patreon and Discord accounts](https://support.patreon.com/hc/en-us/articles/212052266-Getting-Discord-access). This will grant you access to our Discord, where the latest releases are available for download. This system is temporary while we work on developing our new website.
+If you have an [active Patreon subscription](https://patreon.com/vhonowslend/join), simply [link your Patreon and Discord accounts](https://support.patreon.com/hc/en-us/articles/212052266-Getting-Discord-access). This will grant you access to our Discord, where the latest releases are available for download. This system is temporary while we work on developing our new website.
 
 ## Why is StreamFX no longer free?
 ##### Will StreamFX be free again eventually?
