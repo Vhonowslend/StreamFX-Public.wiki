@@ -32,19 +32,19 @@ It is also now possible to clone from anywhere in the filter chain due to each S
 Provides Audio data via the Producer component to the Spout/Sink network.
 
 #### Settings
-See [Producer](#Producer).
+See [Producer](#Spout-Producer).
 
 ### Spout (Video Frame)
 Provides Video Frame data via the Producer component to the Spout/Sink network.
 
 #### Settings
-See [Producer](#Producer).
+See [Producer](#Spout-Producer).
 
 ### Spout (Video Texture)
 Provides Video Texture data via the Producer component to the Spout/Sink network.
 
 #### Settings
-See [Producer](#Producer).
+See [Producer](#Spout-Producer).
 
 ## Sources
 ### Sink (Audio & Video Frame)
@@ -52,23 +52,26 @@ Consumes Audio and/or Video Frame data via the Consumer component from the Spout
 
 #### Settings
 ##### Audio Sink
-See [Consumer](#Consumer).
+See [Consumer](#Sink-Consumer).
 
 ##### Video Frame Sink
-See [Consumer](#Consumer).
+See [Consumer](#Sink-Consumer).
 
 ### Sink (Audio & Video Texture)
 Consumes Audio and/or Video Texture data via the Consumer component from the Spout/Sink network.
 
+- If the Video Texture Producer has yet to render an attempt will be made at forcing it to render, which may incur a tiny performance penalty similar to that of Source Mirror. This penalty can be avoided by ensuring the last filter in the filter chain is also a Spout.
+- Due to buggy code in built-in and third-party filters we had to limit the minimum size of this to 1x1 even though it is technically legal to have a size of 0x0. 
+
 #### Settings
 ##### Audio Sink
-See [Consumer](#Consumer).
+See [Consumer](#Sink-Consumer).
 
 ##### Video Texture Sink
-See [Consumer](#Consumer).
+See [Consumer](#Sink-Consumer).
 
 ## Components
-### Producer
+### Spout Producer
 Producers produce data to be consumed by a consumer.
 
 #### Settings
@@ -78,10 +81,12 @@ The unique identifier assigned to the Producer which may be identical to the UUI
 ##### Name
 The human readable name that should be shown to the user in selection lists. It supports token replacements based on tokens provided to it.
 
-### Consumer
-Consumers consume data produced by a producer.
+### Sink Consumer
+Consumers consume a specific type of data produced by a producer.
 
 #### Settings
 ##### Spout
-##### Delay
+Which Producer should be cloned to here? This will only list producers with matching type.
 
+##### Delay
+How delayed should the cloned resource be? The accuracy of this is tied to the system clock resolution, which in most streaming cases will either be 1ms or 500µs. 
