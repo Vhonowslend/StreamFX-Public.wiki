@@ -17,76 +17,101 @@ It is also now possible to clone from anywhere in the filter chain due to each S
 
 </details>
 
-#### Features
+### Features
 - Audio, Video Frame, and Video Texture cloning from anywhere in the filter chain.
 - Built-in Delay option, removing the need for an additional filter on cloned resources.
 - Out of the box support for sRGB rendering and HDR color.
 - Detection and handling of recursion with automatic delay insertion to resolve the issue.
 - Resource deduplication where possible, freeing up a significant chunk of CPU and GPU time and memory for complex effect chains.
 
-#### Media
+### Media
 [![YouTube](https://img.youtube.com/vi/bYdmYnl_KL0/mqdefault.jpg)](https://www.youtube.com/watch?v=bYdmYnl_KL0)
 
-## Filters
-### Spout (Audio)
+# Filters
+## Spout (Audio)
 Provides Audio data via the Producer component to the Spout/Sink network.
 
-#### Settings
+### Settings
 See [Producer](#Spout-Producer).
 
-### Spout (Video Frame)
+### Name Tokens
+- `${source}`: The name of the source this filter is attached to.
+- `${filter}`: The name of the filter itself.
+
+## Spout (Video Frame)
 Provides Video Frame data via the Producer component to the Spout/Sink network.
 
-#### Settings
+### Settings
 See [Producer](#Spout-Producer).
 
-### Spout (Video Texture)
+### Name Tokens
+- `${source}`: The name of the source this filter is attached to.
+- `${filter}`: The name of the filter itself.
+- `${width}`: Width of the video data at the point of the filter.
+- `${height}`: Height of the video data at the point of the filter.
+- `${base_width}`: Width of the original video data.
+- `${base_height}`: Height of the original video data.
+
+## Spout (Video Texture)
 Provides Video Texture data via the Producer component to the Spout/Sink network.
 
-#### Settings
+### Settings
 See [Producer](#Spout-Producer).
 
-## Sources
-### Sink (Audio & Video Frame)
+### Name Tokens
+- `${source}`: The name of the source this filter is attached to.
+- `${filter}`: The name of the filter itself.
+- `${width}`: Width of the video data at the point of the filter.
+- `${height}`: Height of the video data at the point of the filter.
+- `${base_width}`: Width of the original video data.
+- `${base_height}`: Height of the original video data.
+
+# Sources
+## Sink (Audio & Video Frame)
 Consumes Audio and/or Video Frame data via the Consumer component from the Spout/Sink network.
 
-#### Settings
-##### Audio Sink
+### Settings
+#### Audio Sink
 See [Consumer](#Sink-Consumer).
 
-##### Video Frame Sink
+#### Video Frame Sink
 See [Consumer](#Sink-Consumer).
 
-### Sink (Audio & Video Texture)
+## Sink (Audio & Video Texture)
 Consumes Audio and/or Video Texture data via the Consumer component from the Spout/Sink network.
 
 - If the Video Texture Producer has yet to render an attempt will be made at forcing it to render, which may incur a tiny performance penalty similar to that of Source Mirror. This penalty can be avoided by ensuring the last filter in the filter chain is also a Spout.
 - Due to buggy code in built-in and third-party filters we had to limit the minimum size of this to 1x1 even though it is technically legal to have a size of 0x0. 
 
-#### Settings
-##### Audio Sink
+### Settings
+#### Audio Sink
 See [Consumer](#Sink-Consumer).
 
-##### Video Texture Sink
+#### Video Texture Sink
 See [Consumer](#Sink-Consumer).
 
-## Components
-### Spout Producer
+# Components
+## Spout Producer
 Producers produce data to be consumed by a consumer.
 
-#### Settings
-##### Identifier
+### Settings
+#### Identifier
 The unique identifier assigned to the Producer which may be identical to the UUID of the filter that contains this component. It is used to identify which Producer is being used by which Consumer, and is guaranteed to be locally unique within the scene collection. 
 
-##### Name
-The human readable name that should be shown to the user in selection lists. It supports token replacements based on tokens provided to it.
+#### Name
+The human readable name that should be shown to the user in selection lists. It supports token replacements based on tokens provided to it by the feature that uses it in addition to the built in tokens.
 
-### Sink Consumer
+### Name Tokens
+- `${uuid}`: The unique identifier this Producer has.
+- `${samplerate}`: (Audio only) What sample rate does the audio data have? *Always identical to the one provided by libOBS.*
+- `${layout}`: (Audio only) What channel layout does the audio data have? *Always identical to the one provided by libOBS.*
+
+## Sink Consumer
 Consumers consume a specific type of data produced by a producer.
 
-#### Settings
-##### Spout
+### Settings
+#### Spout
 Which Producer should be cloned to here? This will only list producers with matching type.
 
-##### Delay
+#### Delay
 How delayed should the cloned resource be? The accuracy of this is tied to the system clock resolution, which in most streaming cases will either be 1ms or 500µs. 
