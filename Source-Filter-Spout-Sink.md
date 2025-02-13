@@ -1,5 +1,6 @@
-# Spout/Sink
-The Spout and Sink feature is a new resource cloning system included in all versi
+# Spout/Sink (Source, Filter)
+
+The Spout and Sink feature is a new resource cloning system that provides a much more versatile and efficient system for simple and complex effects. 
 
 
 | Status       | Version |
