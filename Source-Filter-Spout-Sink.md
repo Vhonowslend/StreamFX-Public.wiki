@@ -136,3 +136,13 @@ Which Producer should be cloned to here? This will only list producers with matc
 
 #### Delay
 How delayed should the cloned resource be? The accuracy of this is tied to the system clock resolution, which in most streaming cases will either be 1ms or 500µs. 
+
+# Frequently Asked Questions
+## Why was Source Mirror replaced with Spout/Sink?
+It is true that Source Mirror was a great system that was easy to use, but that ease-of-use brought with it many hidden issues. It was not possible to clone Scenes or Groups properly, you would always clone with all filters being rendered, audio cloning was barely functional with no possible stable fix. So a replacement needed to be made that could do what Source Mirror did with less issues while also being more versatile to enable even more complex effects.
+
+## The hell is a libOBS? I use OBS Studio!
+libOBS is the library that all plugins and frontends use, including OBS Studio. It defines what is and isn't possible within the box that is OBS and is as such a critical part of every plugin. It's why plugins can't support all versions of OBS Studio, as the API we interface with changes over time to improve on problematic things.
+
+## Why do I need to know about data types?
+While you don't need to know everything about them, it is important to be aware of what they are. Especially the difference between Video Frames and Video Textures is important, which is unfortunately unclear in the User Interface of OBS Studio. 
