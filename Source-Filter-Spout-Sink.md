@@ -27,6 +27,27 @@ It is also now possible to clone from anywhere in the filter chain due to each S
 ### Media
 [![YouTube](https://img.youtube.com/vi/bYdmYnl_KL0/mqdefault.jpg)](https://www.youtube.com/watch?v=bYdmYnl_KL0)
 
+# Usage
+To efficiently use Spout/Sink you need to understand that libOBS internally handles three data types when generating the final output: Audio data, which is what you hear, Video Frame data, which is raw video data from a webcam or mp4 file, and Video Texture data, which can be the result of video frame data; game capture; or similar. Based on which you want to clone the process differs.
+
+## Audio Cloning
+1. Add a _Spout (Audio)_ to the Source you want to clone.
+2. Add a _Sink (Audio & Video Texture)_ or _Sink (Audio & Video Frame)_ to the Scene in which you want to clone it.
+3. Check the checkbox for _Video Texture Sink_, then select the correct Spout
+4. Click Ok/Apply, and you're done. You can now proceed as you would with Source Mirror or Source Clone.
+
+## Video Frame Cloning
+1. Add a _Spout (Video Frame)_ to the Source you want to clone.
+2. Add a _Sink (Audio & Video Frame)_ to the Scene in which you want to clone it.
+3. Check the checkbox for _Video Frame Sink_, then select the correct Spout
+4. Click Ok/Apply, and you're done. You can now proceed as you would with Source Mirror or Source Clone.
+
+## Video Texture Cloning
+1. Add a _Spout (Video Texture)_ to the Source you want to clone.
+2. Add a _Sink (Audio & Video Texture)_ to the Scene in which you want to clone it.
+3. Check the checkbox for _Video Texture Sink_, then select the correct Spout.
+4. Click Ok/Apply, and you're done. You can now proceed as you would with Source Mirror or Source Clone.
+
 # Filters
 ## Spout (Audio)
 Provides Audio data via the Producer component to the Spout/Sink network.
