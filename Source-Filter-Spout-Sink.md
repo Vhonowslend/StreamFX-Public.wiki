@@ -27,16 +27,29 @@ It is also now possible to clone from anywhere in the filter chain due to each S
 #### Media
 [![YouTube](https://img.youtube.com/vi/bYdmYnl_KL0/mqdefault.jpg)](https://www.youtube.com/watch?v=bYdmYnl_KL0)
 
-## Components
-### Consumer
-#### Spout
-#### Delay
+## Filters
+### Spout (Audio)
+Provides Audio data via the Producer component to the Spout/Sink network.
 
-### Producer
-#### Identifier
-#### Name
+#### Settings
+See [Producer](#Producer).
 
+### Spout (Video Frame)
+Provides Video Frame data via the Producer component to the Spout/Sink network.
+
+#### Settings
+See [Producer](#Producer).
+
+### Spout (Video Texture)
+Provides Video Texture data via the Producer component to the Spout/Sink network.
+
+#### Settings
+See [Producer](#Producer).
+
+## Sources
 ### Sink (Audio & Video Frame)
+Consumes Audio and/or Video Frame data via the Consumer component from the Spout/Sink network.
+
 #### Settings
 ##### Audio Sink
 See [Consumer](#Consumer).
@@ -44,7 +57,9 @@ See [Consumer](#Consumer).
 ##### Video Frame Sink
 See [Consumer](#Consumer).
 
-### Sink (Audio & Video Texture) [Source]
+### Sink (Audio & Video Texture)
+Consumes Audio and/or Video Texture data via the Consumer component from the Spout/Sink network.
+
 #### Settings
 ##### Audio Sink
 See [Consumer](#Consumer).
@@ -52,16 +67,21 @@ See [Consumer](#Consumer).
 ##### Video Texture Sink
 See [Consumer](#Consumer).
 
-### Spout (Audio) [Filter]
-#### Settings
-See [Producer](#Producer).
-
-### Spout (Video Frame) [Filter]
-#### Settings
-See [Producer](#Producer).
-
-### Spout (Video Texture) [Filter]
+## Components
+### Producer
+Producers produce data to be consumed by a consumer.
 
 #### Settings
-See [Producer](#Producer).
+##### Identifier
+The unique identifier assigned to the Producer which may be identical to the UUID of the filter that contains this component. It is used to identify which Producer is being used by which Consumer, and is guaranteed to be locally unique within the scene collection. 
+
+##### Name
+The human readable name that should be shown to the user in selection lists. It supports token replacements based on tokens provided to it.
+
+### Consumer
+Consumers consume data produced by a producer.
+
+#### Settings
+##### Spout
+##### Delay
 
