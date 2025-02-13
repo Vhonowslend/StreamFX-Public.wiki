@@ -17,25 +17,51 @@ It is also now possible to clone from anywhere in the filter chain due to each S
 
 </details>
 
-## Features
+#### Features
 - Audio, Video Frame, and Video Texture cloning from anywhere in the filter chain.
 - Built-in Delay option, removing the need for an additional filter on cloned resources.
 - Out of the box support for sRGB rendering and HDR color.
 - Detection and handling of recursion with automatic delay insertion to resolve the issue.
 - Resource deduplication where possible, freeing up a significant chunk of CPU and GPU time and memory for complex effect chains.
 
-## Media
+#### Media
 [![YouTube](https://img.youtube.com/vi/bYdmYnl_KL0/mqdefault.jpg)](https://www.youtube.com/watch?v=bYdmYnl_KL0)
 
 ## Components
+### Consumer
+#### Spout
+#### Delay
 
-### Sink (Audio & Video Frame) [Source]
+### Producer
+#### Identifier
+#### Name
+
+### Sink (Audio & Video Frame)
+#### Settings
+##### Audio Sink
+See [Consumer](#Consumer).
+
+##### Video Frame Sink
+See [Consumer](#Consumer).
 
 ### Sink (Audio & Video Texture) [Source]
+#### Settings
+##### Audio Sink
+See [Consumer](#Consumer).
+
+##### Video Texture Sink
+See [Consumer](#Consumer).
 
 ### Spout (Audio) [Filter]
+#### Settings
+See [Producer](#Producer).
 
 ### Spout (Video Frame) [Filter]
+#### Settings
+See [Producer](#Producer).
 
 ### Spout (Video Texture) [Filter]
+
+#### Settings
+See [Producer](#Producer).
 
