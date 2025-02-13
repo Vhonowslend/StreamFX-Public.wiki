@@ -1,9 +1,9 @@
-# Source Mirror Source ⚠️ ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
-Clone any Source or Scene and apply completely new and different filters to both audio and video again - without touching the original! 
+# Source Mirror Source
+Clone any Source or Scene and apply completely new and different filters to both audio and video again - without touching the original! **Note:** Audio may be delayed by as much as `(1 / SampleRate) * 1024` due to how Audio capturing works.
 
-**Note:** Audio may be delayed by as much as `(1 / SampleRate) * 1024` due to how Audio capturing works.
+⚠️ **Attention:** As of version 1.0.0 Beta 678 all Source Mirrors are automatically migrated to the [new Spout/Sink system](Source-Filter-Spout-Sink)
 
-**Attention:** As of version 1.0.0 Beta 678 all Source Mirrors are automatically migrated to the [new Spout/Sink system](Source-Filter-Spout-Sink)
+![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 
 <details><summary>Version Information</summary>
 
