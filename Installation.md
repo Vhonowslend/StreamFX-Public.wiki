@@ -1,22 +1,16 @@
-<h1>Installation Guide</h1>
-
+# Installation Guide
 Please make sure you have read and understand the [About StreamFX and FAQ](https://github.com/Xaymar/obs-StreamFX/wiki/About-StreamFX#is-streamfx-free) page.
 
-<h2><img src="https://streamfx.xaymar.com/assets/platforms/platform-windows.svg"> Windows</h2>
-
-#### Conflicting Software
-* Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
-* Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
-* Multiple different installations of StreamFX may conflict with each other. You should avoid using a System-wide install if a user has a User-only install, and avoid both System-wide and User-only install in case of a Portable installation.
-
-0. Close all instances of OBS Studio.
-1. Download the `.exe` Installer of either the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://www.patreon.com/collection/119635) for Windows.
-2. Run the Installer once it is downloaded. Depending on your System settings, you may be greeted by multiple warning meant to get your attention:
+## Windows
+1. Close all open or hidden instances of OBS Studio including third-party forks (Streamlabs, Streamelements, etc.).
+2. Download and run the Installer with "Windows" in the name.
+    * We do not sign our binaries which may result in a "malicious binary" warning from Mozilla Firefox. This warning can be safely ignored if you downloaded StreamFX from [official sources](https://www.patreon.com/collection/119635).
     * Microsoft SmartScreen may warn you that the file is unsigned and as such can't be verified. This warning can be bypassed by clicking `More info` and then `Run anyway`.
     * Windows Defender may warn you about a Security Warning, with a similar reason as above. This can be bypassed by clicking `Run`.
 3. The Installer will now ask you if you wish to install for just you (User-only) or all users (System-wide).
     * User-only: Allows installation as User-only and Portable, and will not require Administrator rights for installing, uninstalling or updating StreamFX.
     * System-wide: Allows installation as System-wide and Portable to restricted locations, but will require Administrator rights for installing, uninstalling or updating StreamFX.
+    * This selection will eventually go away and default to User-only unless it is ran as Administrator.
 4. Read and then agree to the License Terms.
 5. Select which Installation Mode you wish to use. See 3 for an explanation.
     * System-wide: StreamFX will be available to any user on this System, as long as they are using a compatible OBS Studio version. Updating and uninstalling will require Administrator rights.
@@ -25,33 +19,33 @@ Please make sure you have read and understand the [About StreamFX and FAQ](https
 6. This page differs depending on the choice in step 5:
     - **Portable:** Select the directory to which StreamFX will be extracted.
     - **System-wide and User-only**: Select if and where the Start Menu entries will be placed.
-7. Click `Install` to complete the installation.
-5. Click `Finish` to be done.
+7. Click `Install` to continue the installation.
+8. Click `Finish` to be done.
+9. Done. You can now launch OBS Studio and StreamFX should be available.
 
-<h2><img src="https://streamfx.xaymar.com/assets/platforms/platform-linux.svg"> Linux (Ubuntu, Debian, ...)</h2>
+#### Known Conflicting Software
+* Windows Defender: Due to the binaries not being signed, Windows Defender warns about running them. You can bypass this warning by clicking "More Info" and then "Run anyway".
+* Norton/Avira/Avast AntiVirus: May not like the use of InnoSetup and prevents writing files, resulting in corrupted installations. Please ensure that you temporarily disable your AntiVirus or whitelist the installer file.
+* A System-wide install will conflict with a User-only install, while both will conflict with a Portable installation. You can only pick one!
 
-0. Close all instances of OBS Studio.
-1. Download the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://www.patreon.com/collection/119635) release of your choice for Linux.
-2. Extract the archive to `~/.config/obs-studio/`.
-3. Done, you can now launch OBS Studio and StreamFX should load.
+## Linux (Ubuntu-like)
+1. Close all open or hidden instances of OBS Studio including third-party forks (Streamlabs, Streamelements, etc.).
+2. Download the archive with "Ubuntu" in the name and select which compiler it should have been built with:
+    - **GCC**: Allows for debugging and tracing but sacrifices some performance and space for it. If anything goes wrong, OBS Studio will display the "OBS has crashed" dialog.
+    - **Clang**: Higher performance and compatibility by sacrificing debugging and tracing for it. If anything goes wrong, OBS Studio will simply disappear with a SEGFAULT.
+3. Extract the archive to `~/.config/obs-studio/`.
+    - We do not support Flatpak due to its unusual restrictions which disallows or restricts core functionality with no way to adjust it.
+4. Done. You can now launch OBS Studio and StreamFX should be available.
 
-<h2><img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg"> MacOS</h2>
-
-⚠ Due to a bug in the MacOS Package Installer, extra caution needs to be paid to these steps. Failure to adhere to them will cause the plugin to not install correctly.
-
-0. Close all instances of OBS Studio.
-1. Download the `.pkg` Installer of the [latest Production](https://github.com/Xaymar/obs-StreamFX/releases/latest) or [Testing](https://www.patreon.com/collection/119635) release of your choice for MacOS.
-2. Option Click (or Right Click) on the .pkg file.
-3. Select `Open`, which will bypass an annoying safety warning.
-   * A window will pop up asking if you trust this file. To continue you have to select `Open`.
-4. A Package Installer window will now appear, which you can follow until the `Installation Type` step.
-5. On the `Installation Type` step, click the `Change Install Location...` button.
-   * This may now ask you for permission to access your files, however this permission is not needed.
-6. Select `Install for me only` and click `Continue`.
-7. Click `Install` to install StreamFX.
-8. Click `Close` to finish installing.
-9. Done.
-
-<h1>Building from Source</h1>
-
-If all other options failed, you can always attempt to [build the project from source](Building). While this option is much more difficult for beginners, it allows you to mess with many more things. Perhaps it is your entry into a world of wondering why the code doesn't compile despite it looking correct, and parsing cryptic errors and warnings.
+## MacOS
+1. Close all open or hidden instances of OBS Studio including third-party forks (Streamlabs, Streamelements, etc.).
+2. Download the `.pkg` Installer with "Mac" in the name.
+    * We do not sign our binaries which may result in a "malicious binary" warning. This warning can be safely ignored if you downloaded StreamFX from [official sources](https://www.patreon.com/collection/119635).
+3. Run the installer by Option-Clicking (Right Click) on the `.pkg` file and selecting _Open_.
+    * A dialog will open because of this and you are required to press "Open" to continue with installation.
+4. Follow the *Package Installer* until it asks for _Installation Type_.
+5. On the _Installation Type_ page you need to click _Change Install Location..._ and select _Install for me only_ then click _Continue_.
+    * If the *Package Installer* asks for permission to access your files you can safely decline it as System-wide installs aren't supported.
+6. Click _Install_ to continue with installation.
+7. Finish the installation by clicking _Close_.
+8. Done. You can now launch OBS Studio and StreamFX should be available.
