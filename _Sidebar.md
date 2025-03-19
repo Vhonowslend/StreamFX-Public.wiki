@@ -10,9 +10,6 @@
 # Guides & More
 * [Installing](Installation)
     * [Uninstalling](Uninstallation)
-* [Contributing](https://github.com/Vhonowslend/StreamFX-Public/blob/root/CONTRIBUTING.md)
-    * [Building](https://github.com/Vhonowslend/StreamFX-Public/blob/root/BUILDING.md)
-    * [Translating](https://crowdin.com/project/obs-stream-effects)
 * [OBS Shading Language](OBS-Shading-Language)
 * [Upgrading FFmpeg in OBS Studio](Guide-OBS-Studio-FFmpeg-Upgrade)
 
