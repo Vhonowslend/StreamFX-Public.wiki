@@ -33,13 +33,13 @@
 * 🟢 [Dynamic Mask](Filter-Dynamic-Mask)
 * ⚠️ [SDF Effects](Filter-SDF-Effects)
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
-* 🟢 [Spout](Source-Filter-Spout-Sink)
+* 🟢 [Spout](Source-Filter-Spout-Sink) (from Spout/Sink)
 * 🔴 [Upscaling](Filter-Upscaling)
 * 🔴 [Virtual Greenscreen](Filter-Virtual-Greenscreen)
 
 ### Sources
 * 🔴 [Shaders](Source-Filter-Transition-Shader)
-* 🟢 [Sink](Source-Filter-Spout-Sink)
+* 🟢 [Sink](Source-Filter-Spout-Sink) (from Spout/Sink)
 * ❌ [Source Mirror](Source-Mirror)
 
 ### Transitions
