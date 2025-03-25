@@ -3,7 +3,7 @@ The Spout/Sink feature is a new way to clone resources (like audio, video, and t
 
 It is also now possible to clone from anywhere in the filter chain due to each Spout being a filter - before, during or after is now your choice! No need to plan out complex filter chains where each branch is carefully selected, just split it whenever by adding a Spout filter in the right place.
 
-**Notice:** As of v1.0.0 Beta 678, all Source Mirrors are automatically migrated to Spout/Sink behind the scenes, adding new filters where needed.
+ℹ️ **Notice:** As of v1.0.0 Beta 678, all Source Mirrors are automatically migrated to Spout/Sink behind the scenes, adding new filters where needed.
 
 <details><summary>Version Information</summary>
 
