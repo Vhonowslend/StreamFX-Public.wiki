@@ -12,6 +12,7 @@
     * [Uninstalling](Uninstallation)
 * [OBS Shading Language](OBS-Shading-Language)
 * [Upgrading FFmpeg in OBS Studio](Guide-OBS-Studio-FFmpeg-Upgrade)
+* [All NVIDIA Maxine Redistributables](NVIDIA-Maxine-Redistributables)
 
 # Features
 ### Encoders
