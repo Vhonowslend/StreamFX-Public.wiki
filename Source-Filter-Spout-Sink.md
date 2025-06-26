@@ -61,8 +61,7 @@ Provides Audio data via the Producer component to the Spout/Sink network.
 See [Producer](#Spout-Producer).
 
 ### Name Tokens
-- `${source}`: The name of the source this filter is attached to.
-- `${filter}`: The name of the filter itself.
+- See [Producer](#Spout-Producer).
 
 ## Spout (Video Frame)
 Provides Video Frame data via the Producer component to the Spout/Sink network.
@@ -71,8 +70,7 @@ Provides Video Frame data via the Producer component to the Spout/Sink network.
 See [Producer](#Spout-Producer).
 
 ### Name Tokens
-- `${source}`: The name of the source this filter is attached to.
-- `${filter}`: The name of the filter itself.
+- See [Producer](#Spout-Producer).
 - `${width}`: Width of the video data at the point of the filter.
 - `${height}`: Height of the video data at the point of the filter.
 - `${base_width}`: Width of the original video data.
@@ -85,8 +83,7 @@ Provides Video Texture data via the Producer component to the Spout/Sink network
 See [Producer](#Spout-Producer).
 
 ### Name Tokens
-- `${source}`: The name of the source this filter is attached to.
-- `${filter}`: The name of the filter itself.
+- See [Producer](#Spout-Producer).
 - `${width}`: Width of the video data at the point of the filter.
 - `${height}`: Height of the video data at the point of the filter.
 - `${base_width}`: Width of the original video data.
@@ -129,6 +126,8 @@ The human readable name that should be shown to the user in selection lists. It 
 
 ### Name Tokens
 - `${uuid}`: The unique identifier this Producer has.
+- `${source}`: The name of the source *or* the name of the source this filter is attached to.
+- `${filter}`: (Filter only) The name of the filter itself.
 - `${samplerate}`: (Audio only) What sample rate does the audio data have? *Always identical to the one provided by libOBS.*
 - `${layout}`: (Audio only) What channel layout does the audio data have? *Always identical to the one provided by libOBS.*
 
