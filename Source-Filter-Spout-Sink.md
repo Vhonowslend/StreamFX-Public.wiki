@@ -28,7 +28,7 @@ It is also now possible to clone from anywhere in the filter chain due to each S
 [![YouTube](https://img.youtube.com/vi/bYdmYnl_KL0/mqdefault.jpg)](https://www.youtube.com/watch?v=bYdmYnl_KL0)
 
 # Usage
-It is imperative to understand that Spout/Sink works by cloning data instead of Sources, unlike Source Mirror which cloned Sources instead. This means that when you want to clone anything, you now have explicit control over _what_ and _when_ is being cloned, not just _that_ it is being cloned. That means you will need to have an understanding of the three basic data types that OBS Studio (libOBS) deals with:
+It is imperative to understand that Spout/Sink works by cloning data instead of Sources, unlike Source Mirror which cloned Sources (including their rendering cost) instead. This means that when you want to clone anything, you now have explicit control over _what_ and _when_ is being cloned, not just _that_ it is being cloned. That means you will need to have an understanding of the three basic data types that OBS Studio (libOBS) deals with:
 
 - Audio: Your basic waveform audio on the CPU side. Always has the format that libOBS decided on when started.
 - Video Frame: Raw video frames after decoding and deinterlacing, but prior to upload to the GPU, and as such allows for CPU effects to be applied. This is what Video Capture Device and Media Source generates.
