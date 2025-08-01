@@ -36,19 +36,19 @@ It is imperative to understand that Spout/Sink works by cloning data instead of 
 - There are additional internal formats that you do not need to worry about for now.
 
 ## Audio Cloning
-1. Add a _Spout (Audio)_ to the Source you want to clone. If you have already done this in the past, you do not need an additional filter and can reuse that one.
+1. Add a _Spout (Audio)_ filter to the Source you want to clone. If you have already done this in the past, you do not need an additional filter and can reuse that one.
 2. Add a _Sink (Audio & Video Texture)_ or _Sink (Audio & Video Frame)_ to the Scene in which you want to clone it.
 3. Check the checkbox for _Video Texture Sink_, then select the correct Spout
 4. Click Ok/Apply, and you're done. You can now proceed as you would with Source Mirror or Source Clone.
 
 ## Video Frame Cloning
-1. Add a _Spout (Video Frame)_ to the Source you want to clone. If you have already done this in the past, you do not need an additional filter and can reuse that one.
+1. Add a _Spout (Video Frame)_ filter to the Source you want to clone. If you have already done this in the past, you do not need an additional filter and can reuse that one.
 2. Add a _Sink (Audio & Video Frame)_ to the Scene in which you want to clone it.
 3. Check the checkbox for _Video Frame Sink_, then select the correct Spout
 4. Click Ok/Apply, and you're done. You can now proceed as you would with Source Mirror or Source Clone.
 
 ## Video Texture Cloning
-1. Add a _Spout (Video Texture)_ to the Source you want to clone. If you have already done this in the past, you do not need an additional filter and can reuse that one.
+1. Add a _Spout (Video Texture)_ filter to the Source you want to clone. If you have already done this in the past, you do not need an additional filter and can reuse that one.
 2. Add a _Sink (Audio & Video Texture)_ to the Scene in which you want to clone it.
 3. Check the checkbox for _Video Texture Sink_, then select the correct Spout.
 4. Click Ok/Apply, and you're done. You can now proceed as you would with Source Mirror or Source Clone.
