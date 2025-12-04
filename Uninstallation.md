@@ -9,8 +9,6 @@
 4. Follow through with the Uninstaller.
 5. Done.
 
-</details>
-
 ### Portable (v0.12.0 Alpha 134 and newer)
 
 0. Close all instances of OBS Studio.
@@ -18,6 +16,16 @@
 2. Run the StreamFX uninstaller (one of the `unins###.exe` files) located inside it.
 3. Follow through with the Uninstaller.
 4. Done.
+
+
+<details><summary>Did the above not work?</summary>
+
+##### Try manually deleting the following directories:
+- `%LocalAppdata%\Programs\Common\obs-studio\StreamFX`
+- `%CommonProgramFiles%\obs-studio\plugins\StreamFX`
+- `C:\ProgramData\obs-studio\plugins\StreamFX`
+
+</details>
 
 ## <img src="https://streamfx.xaymar.com/assets/platforms/platform-macos.svg"> MacOS
 
