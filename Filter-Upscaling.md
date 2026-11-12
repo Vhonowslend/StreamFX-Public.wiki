@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # Upscaling (Filter) 🔴 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
 Supercharge your content with high quality upscaling with many different algorithms! Whether it's a cheap Camera, low res game content, old stream recordings or even Art, this filter can help you achieve that extra bit of High Definition in your scenes. 
 
