@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # NVIDIA Maxine Redistributables
 Over the years NVIDIA has made many improvements to their NVIDIA Maxine featureset requiring many updates. This page attempts to list every version that is still or used to be available for download. Due to the nature of software development no guarantees can be made about compatibility with any of the listed versions. **Please always read the latest release notes!**
 
