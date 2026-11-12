@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # Installation Guide
 Please make sure you have read and understand the [About StreamFX and FAQ](https://github.com/Xaymar/obs-StreamFX/wiki/About-StreamFX#is-streamfx-free) page.
 
