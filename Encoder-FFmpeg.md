@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # FFmpeg Encoders 🟢![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg) ![MacOS](https://streamfx.xaymar.com/assets/platforms/platform-macos.svg)
 Originally released as a separate plugin, the FFmpeg Encoder feature allows you to use any FFmpeg video or audio encoder directly in the Streaming or Recording tab of OBS Studio. It implements interfaces to both software and hardware encoders and attempts to minimize the overhead FFmpeg has where possible.
 
