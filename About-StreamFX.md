@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # About StreamFX
 ## What is StreamFX?
 StreamFX - or 'Stream Effects' in earlier days - is a collection of Sources, Filters, Transitions, Encoders and other Features. From simple effects like Blur, all the way to advanced effects like Shaders, StreamFX aims to provide features that can be used to achieve higher complexity and more fancy scene layouts in OBS Studio. It does so by extending from OBS Studio, and replaces no original OBS Studio functionality.
