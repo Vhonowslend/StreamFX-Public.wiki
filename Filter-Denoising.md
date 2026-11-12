@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # Denoising Filter 🔴 ![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg)
 Tired of noisy output from your Camera? Then look no further than this filter! It reduces noise while leaving most of the details in tact, perfect for your no-light streams, IRL walks or any other kind of noisy footage.
 
