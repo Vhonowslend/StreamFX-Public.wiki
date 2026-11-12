@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # Source Mirror Source
 Clone any Source or Scene and apply completely new and different filters to both audio and video again - without touching the original! **Note:** Audio may be delayed by as much as `(1 / SampleRate) * 1024` due to how Audio capturing works.
 
