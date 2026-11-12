@@ -1,5 +1,11 @@
 [<img alt="Patreon" src="https://user-images.githubusercontent.com/437395/106462708-bd602980-6496-11eb-8f35-038577cf8fd7.jpg" height="auto"/>](https://www.patreon.com/Vhonowslend/join)
 
+> [!WARNING]
+> ### ⚠️ NOT ABANDONED ⚠️
+> StreamFX has moved to a paid-only release. **[Get it here](https://www.patreon.com/collection/119635?view=expanded)**
+
+---
+
 # [Home](Home)
 * [About StreamFX](About-StreamFX)
   * [Frequently Asked Questions](About-StreamFX#frequently-asked-questions)
