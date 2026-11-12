@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # Upgrade/Update FFmpeg in OBS Studio
 It is no secret that software will progress and improve, and this applies to OBS Studio's dependencies too. Therefore it is in every power-users interest to update or replace FFmpeg with a newer or more optimized version when possible. While updating is restricted to a certain version range, it is still a worthwhile upgrade at times. Note that this guide is only applicable to Windows, other platforms have to find their own way. 
 
