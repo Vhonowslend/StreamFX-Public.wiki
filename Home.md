@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # ![StreamFX](https://raw.githubusercontent.com/Vhonowslend/StreamFX-Public/root/media/logo.png)  
 StreamFX is a powerful plugin for the popular OBS Studio streaming platform, packed with cutting-edge effects and game-changing features that will elevate your stream to new heights. With a range of high-performance tools and flexible options, you'll unlock endless creative possibilities to transform your scenes. Dive into dynamic 3D layouts, enhance your visuals with glowing effects and shadows, blur content for dramatic flair, or even write your own custom shaders. Whether you're refining your stream or experimenting with fresh looks, StreamFX opens up a world of potential for every creative streamer.
 
