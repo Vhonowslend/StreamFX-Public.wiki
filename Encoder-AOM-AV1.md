@@ -1,3 +1,11 @@
+> [!WARNING]
+> # ⚠️ StreamFX is NOT abandoned or defunct! ⚠️
+> **Development continues.** StreamFX has moved to a paid-only release. This wiki only describes the older free version.
+>
+> **➡️ [Get the current release](https://www.patreon.com/collection/119635?view=expanded) ⬅️**
+
+---
+
 # AV1 (via AOM) ⚠️![Windows](https://streamfx.xaymar.com/assets/platforms/platform-windows.svg) ![Linux](https://streamfx.xaymar.com/assets/platforms/platform-linux.svg)
 Provides AV1 encoding via the standard AOMedia AV1 library directly in OBS Studio.
 
