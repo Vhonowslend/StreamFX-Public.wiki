@@ -34,6 +34,8 @@ You can always find the latest versions [here on the official website](https://w
   - 30 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.7_ampere.exe
   - 40 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.7_ada.exe
   - 50 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/AR/nvidia_ar_sdk_installer_v0.8.7_blackwell.exe
+- 1.2.0.0
+  - Only available to NGC Enterprise customers. Not compatible with Open Source software.
 
 ## Audio Effects
 - 0.5.0
@@ -65,6 +67,8 @@ You can always find the latest versions [here on the official website](https://w
   - 30 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/AFX/2025-01-21_NVIDIA_AFX_SDK_Win_v1.6.1.2-GA_Ampere.exe
   - 40 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/AFX/2025-01-21_NVIDIA_AFX_SDK_Win_v1.6.1.2-GA_Ada.exe
   - 50 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/AFX/2025-01-21_NVIDIA_AFX_SDK_Win_v1.6.1.2-GA_Blackwell.exe
+- 3.0.0.50
+  - Only available to NGC Enterprise customers. Not compatible with Open Source software.
 
 ## Video Effects
 - 0.6.0
@@ -86,3 +90,5 @@ You can always find the latest versions [here on the official website](https://w
   - 30 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/VFX/nvidia_video_effects_sdk_installer_v0.7.6_ampere.exe
   - 40 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/VFX/nvidia_video_effects_sdk_installer_v0.7.6_ada.exe
   - 50 Series: https://international.download.nvidia.com/Windows/broadcast/sdk/VFX/nvidia_video_effects_sdk_installer_v0.7.6_blackwell.exe
+- 1.3.0.0
+  - Only available to NGC Enterprise customers. Not compatible with Open Source software.
