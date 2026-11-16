@@ -149,14 +149,15 @@ Specifies the ratio of I-Frame bits to P-Frame bits for single frame VBV and CBR
 ### NVENC Generations
 There is conflicting information from NVIDIA and NVIDIA on this. Their own documentation lists only 6 different generations, but their own website says that Turing and Ampere are 7th Generation.
 
-1. CUDA-based (any GPU)
-2. Kepler
-3. Maxwell
-4. Maxwell 2nd Generation
-5. Pascal
-6. Volta & GTX 1650
-7. GTX 1650 Super and up, Turing, Ampere
-8. 4000 Series
+1. Kepler (likely CUDA based on any NVIDIA GPU)
+2. Unlisted by NVIDIA, but history suggests some Kepler GPUs.
+3. Unlisted by NVIDIA, but history suggests some Maxwell GPUs.
+4. Maxwell 1st Generation (700 Series, 800 Series, some 900 Series)
+5. Maxwell 2nd Generation (900 Series, some 700 Series, Titan X)
+6. Pascal (1000 Series, Titan X/Xp), Volta (Titan V), some GTX 1650
+7. Turing (2000 Series, Titan RTX), Ampere (3000 Series), GTX 1650 Super and up
+8. Ada (4000 Series)
+9. Blackwell (5000 Series)
 
 **Sources:** [1](https://en.wikipedia.org/wiki/Nvidia_NVENC#Versions) [2](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix)
 
